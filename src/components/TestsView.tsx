@@ -105,6 +105,8 @@ export interface LaunchTestRequest {
   block?: BlockId;
   questionIds?: string[];
   immediateFeedback?: boolean;
+  customLabel?: string;
+  timeLimitMin?: number | null;
 }
 
 interface TestsViewProps {
@@ -155,6 +157,25 @@ export const TestsView: React.FC<TestsViewProps> = ({
       .sort((a, b) => a.nextReviewAt - b.nextReviewAt || b.failCount - a.failCount);
   }, [mistakes]);
 
+  const chguv25Ids = useMemo(
+    () => ALL_QUESTIONS.filter((q) => q.id.startsWith('q_chguv25_')).map((q) => q.id),
+    []
+  );
+  const chguv24Ids = useMemo(
+    () => ALL_QUESTIONS.filter((q) => q.id.startsWith('q_chguv24_')).map((q) => q.id),
+    []
+  );
+  const updates2026Ids = useMemo(
+    () =>
+      ALL_QUESTIONS.filter(
+        (q) =>
+          q.updatedOfficial &&
+          !q.id.startsWith('q_chguv25_') &&
+          !q.id.startsWith('q_chguv24_')
+      ).map((q) => q.id),
+    []
+  );
+
   const startSession = (req: LaunchTestRequest) => {
     let pool: Question[] = [];
     let label = '';
@@ -166,8 +187,9 @@ export const TestsView: React.FC<TestsViewProps> = ({
       pool = req.questionIds
         .map((id) => QUESTIONS_BY_ID[id])
         .filter((q): q is Question => Boolean(q));
-      label = 'Refuerzo de fallos de este test';
-      immediateFeedback = true;
+      label = req.customLabel ?? 'Refuerzo de fallos de este test';
+      immediateFeedback = req.immediateFeedback ?? true;
+      timeLimitSec = req.timeLimitMin ? req.timeLimitMin * 60 : null;
     } else if (req.mode === 'simulacro') {
       const cfg = getExamConfig(examTurn);
       const genPool = shuffle(
@@ -870,6 +892,103 @@ export const TestsView: React.FC<TestsViewProps> = ({
           </p>
         </button>
       </div>
+
+      {/* Real Official CHGUV Past Exams + 2025-2026 Updates */}
+      <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
+          <strong style={{ fontSize: '0.96rem' }}>Exámenes oficiales CHGUV (reales)</strong>
+          <span className="badge badge-teal">100 % oficial</span>
+        </div>
+        <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--text-secondary)', lineHeight: 1.4 }}>
+          Los cuestionarios reales del tribunal del CHGUV con sus plantillas definitivas y justificación en cada pregunta (en orden oficial).
+        </p>
+
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+          <button
+            type="button"
+            id="btn-launch-chguv-2025"
+            className="btn btn-soft btn-sm"
+            style={{ justifyContent: 'space-between', textAlign: 'left', padding: '11px 13px' }}
+            onClick={() =>
+              startSession({
+                mode: 'simulacro',
+                questionIds: chguv25Ids,
+                customLabel: 'Examen Oficial CHGUV CO/76/22 (Junio 2025)',
+                timeLimitMin: 63,
+                immediateFeedback: immediatePref,
+              })
+            }
+          >
+            <div>
+              <div style={{ fontWeight: 700, fontSize: '0.88rem' }}>
+                CO/76/22 · Junio 2025 (CHGUV)
+              </div>
+              <div style={{ fontSize: '0.74rem', opacity: 0.85 }}>
+                {chguv25Ids.length} preg. válidas · Plantilla definitiva (2 anuladas)
+              </div>
+            </div>
+            <span className="badge badge-teal">63 min</span>
+          </button>
+
+          <button
+            type="button"
+            id="btn-launch-chguv-2024"
+            className="btn btn-outline btn-sm"
+            style={{ justifyContent: 'space-between', textAlign: 'left', padding: '11px 13px' }}
+            onClick={() =>
+              startSession({
+                mode: 'simulacro',
+                questionIds: chguv24Ids,
+                customLabel: 'Examen Oficial CHGUV CO/32/22 (Febrero 2024)',
+                timeLimitMin: 63,
+                immediateFeedback: immediatePref,
+              })
+            }
+          >
+            <div>
+              <div style={{ fontWeight: 700, fontSize: '0.88rem' }}>
+                CO/32/22 · Febrero 2024 (Estabilización)
+              </div>
+              <div style={{ fontSize: '0.74rem', color: 'var(--text-secondary)' }}>
+                {chguv24Ids.length} preg. válidas · Con avisos de actualización 2026
+              </div>
+            </div>
+            <span className="badge badge-neutral">63 min</span>
+          </button>
+
+          <button
+            type="button"
+            id="btn-launch-updates-2026"
+            className="btn btn-outline btn-sm"
+            style={{
+              justifyContent: 'space-between',
+              textAlign: 'left',
+              padding: '11px 13px',
+              borderColor: 'var(--warm)',
+            }}
+            onClick={() =>
+              startSession({
+                mode: 'bloque',
+                questionIds: shuffle(updates2026Ids).slice(0, 20),
+                customLabel: 'Novedades Oficiales 2025–2026 (20 preg.)',
+                timeLimitMin: null,
+                immediateFeedback: true,
+              })
+            }
+          >
+            <div>
+              <div style={{ fontWeight: 700, fontSize: '0.88rem', display: 'flex', alignItems: 'center', gap: 5 }}>
+                <Sparkles size={15} color="var(--warm)" />
+                Novedades oficiales 2025–2026
+              </div>
+              <div style={{ fontSize: '0.74rem', color: 'var(--text-secondary)' }}>
+                Vacunas CV 2026, ERC 2025, GNEAUPP 2024, D.22/2025, D.81/82… ({updates2026Ids.length} preg.)
+              </div>
+            </div>
+            <span className="badge badge-warm">20 preg.</span>
+          </button>
+        </div>
+      </section>
 
       {/* Topic Selector Test */}
       <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>

@@ -208,14 +208,14 @@ export const TOPICS: TopicDefinition[] = [
       'Real Decreto Legislativo 5/2015, de 30 de octubre, texto refundido de la Ley del Estatuto Básico del Empleado Público (Títulos I y II). Clases de personal, derechos, deberes y código de conducta.',
     priority: 'alta',
     keyPoints: [
-      '4 clases de empleados públicos (art. 8): funcionarios de carrera, funcionarios interinos, personal laboral (fijo, indefinido o temporal) y personal eventual.',
-      'Funcionarios interinos (art. 10): plazas vacantes (máx. 3 años), sustitución transitoria, programas temporales (máx. 3 años + 12 meses), exceso/acumulación de tareas (máx. 9 meses en un periodo de 18 meses).',
-      'Acceso al empleo público (art. 55): principios constitucionales de igualdad, mérito y capacidad (+ publicidad, transparencia, imparcialidad). Cupo reserva discapacidad >= 7 % (grado >= 33 %).',
-      'Requisitos generales (art. 56): nacionalidad española/UE, capacidad funcional, 16 años cumplidos sin exceder edad máxima de jubilación, no estar inhabilitado, titulación exigida.',
-      'Deberes y Código de Conducta (arts. 52–54): principios éticos y principios de conducta; secreto profesional, diligencia y trato respetuoso.',
+      'Ámbito laboral (art. 7): el personal laboral (como TCAE del CHGUV) se rige por legislación laboral, convenio y preceptos del TREBEP; pero permisos de nacimiento, adopción, lactancia, violencia de género y parental se rigen directamente por el TREBEP.',
+      '4 clases de empleados públicos (art. 8.2): funcionarios de carrera, funcionarios interinos, personal laboral (fijo, indefinido o temporal) y personal eventual.',
+      'Funcionarios interinos (art. 10, Ley 20/2021): plazas vacantes (máx. 3 años), sustitución transitoria, programas temporales (máx. 3 años + 12 meses) y exceso/acumulación de tareas (máx. 9 meses en un periodo de 18 meses).',
+      'Personal eventual (art. 12): carácter no permanente, confianza/asesoramiento especial, nombramiento y cese libres, nunca constituye mérito. Personal directivo profesional (art. 13): evaluado por resultados y sus condiciones NO son objeto de negociación colectiva.',
+      'Personal estatutario SNS (art. 2.3): se rige por su legislación específica (Estatuto Marco) y por el TREBEP salvo excepciones tasadas (Cap. II T. III salvo art. 20, y arts. 22.3, 24 y 84).',
     ],
     examTraps: [
-      'Atención a la bibliografía oficial: el foco del Tema 10 son los Títulos I y II del EBEP (RDL 5/2015).',
+      'Bibliografía oficial CO/30/24: el examen acota el Tema 10 a los Títulos I y II del TREBEP (arts. 1 a 13). ¡Memoriza el art. 7 (laborales) y los plazos de interinos del art. 10!',
     ],
   },
   {
@@ -228,17 +228,18 @@ export const TOPICS: TopicDefinition[] = [
       'Decreto 22/2025, de 11 de febrero, del Consell, por el que se aprueba el Reglamento orgánico y funcional de la Conselleria de Sanidad (DOGV 13/02/2025).',
     priority: 'esencial',
     updateAlert:
-      '¡ACTUALIZACIÓN CRÍTICA 2025! El vídeo y test de CEISAL eran del derogado Decreto 185/2020. Estudia SOLO el nuevo Decreto 22/2025 (ya incluido en nuestras preguntas y fichas actualizadas).',
+      '¡ACTUALIZACIÓN CRÍTICA 2025! El vídeo y test de CEISAL (y el examen CHGUV 2024) eran del derogado Decreto 185/2020. En CO/30/24 rige SOLO el Decreto 22/2025 (ya integrado en nuestras preguntas y fichas).',
     keyPoints: [
       'Decreto 22/2025 (DOGV 13/02/2025): aprueba el vigente ROF de la Conselleria de Sanidad (2 Secretarías Autonómicas + 1 Subsecretaría + 9 Direcciones Generales en total).',
-      'Titular de la Conselleria: asistido por el Gabinete (art. 5) y el Consejo de Dirección (art. 6, órgano colegiado de asesoramiento).',
-      '1) Secretaría Autonómica de Sanidad (art. 8) — 5 DGs: Atención Primaria (art. 9), Atención Hospitalaria (art. 10), Salud Pública (art. 11), Salud Mental y Adicciones (art. 12) y Farmacia (art. 13).',
-      '2) Secretaría Autonómica de Planificación, Información y Transformación Digital (art. 14) — 2 DGs: Información Sanitaria, Calidad y Evaluación (art. 15) e Investigación e Innovación (art. 16).',
-      '3) Subsecretaría (art. 17) — 2 DGs: Dirección General de Personal (art. 18) y Dirección General de Gestión Económica, Contratación e Infraestructuras (art. 19).',
+      'Titular de la Conselleria (art. 4): asistido por el Gabinete (art. 5) y el Consejo de Dirección (art. 6, órgano colegiado). Sustituciones (art. 7): una DG vacante/ausente la sustituye la Secretaría Autonómica o Subsecretaría de la que depende.',
+      '1) Secretaría Autonómica de Sanidad (art. 8) — 5 DGs: Atención Primaria (art. 9), Atención Hospitalaria (art. 10 — asume conciertos y concesiones en 2025), Salud Pública (art. 11), Salud Mental y Adicciones (art. 12) y Farmacia (art. 13).',
+      '2) Secretaría Autonómica de Planificación, Información y Transformación Digital (art. 14 — coordina protección de datos) — 2 DGs: Información Sanitaria, Calidad y Evaluación (art. 15) e Investigación e Innovación (art. 16).',
+      '3) Subsecretaría (art. 17 — inspección sanitaria, responsabilidad patrimonial y potestad disciplinaria salvo separación) — 2 DGs: Personal (art. 18 — incluye PRL) y Gestión Económica, Contratación e Infraestructuras (art. 19).',
+      'Disposición Adicional 2.ª: 7 entes del sector público instrumental adscritos a Sanidad — 5 Fundaciones (La Fe, INCLIVA, FISABIO, ISABIAL, FOM) + 2 Consorcios (¡CHGUV y Consorcio Provincial Castellón!).',
     ],
     examTraps: [
-      '¡Memoriza la fórmula 5 + 2 + 2 = 9 Direcciones Generales! Atención Primaria y Atención Hospitalaria ahora están SEPARADAS en dos DGs distintas.',
-      'Personal y Gestión Económica dependen de la SUBSECRETARÍA, no de las Secretarías Autonómicas.',
+      '¡Memoriza la fórmula 5 + 2 + 2 = 9 Direcciones Generales! Atención Hospitalaria asume en 2025 el seguimiento de conciertos y concesiones.',
+      'Personal (con PRL) y Gestión Económica dependen de la SUBSECRETARÍA, y el CHGUV figura expresamente en la D.A. 2.ª.',
     ],
   },
   {
@@ -248,17 +249,20 @@ export const TOPICS: TopicDefinition[] = [
     title: 'Carrera Profesional (D.81/2020) y Desarrollo Profesional (D.82/2020)',
     shortTitle: 'Carrera y Desarrollo Prof.',
     officialDescription:
-      'Decreto 81/2020, de 24 de julio (Carrera Profesional personal estatutario sanitario) y Decreto 82/2020, de 24 de julio (Desarrollo Profesional personal estatutario de gestión y servicios).',
+      'Decreto 81/2020, de 24 de julio (Carrera Profesional personal sanitario con titulación universitaria A1/A2) y Decreto 82/2020, de 24 de julio (Desarrollo Profesional personal sanitario de FP C1/C2 —incluido TCAE— y gestión y servicios).',
     priority: 'alta',
+    updateAlert:
+      '¡CORRECCIÓN OFICIAL DOGV! Como TCAE (Subgrupo C2, FP sanitario), te aplica el Decreto 82/2020 (Desarrollo Profesional), NO el 81/2020 (solo titulaciones sanitarias universitarias A1/A2). Además, la permanencia es 5-5-6-6 años (no 5 en todos).',
     keyPoints: [
-      'Decreto 81/2020 (DOGV 31/07/2020): regula el sistema de Carrera Profesional para personal estatutario SANITARIO (licenciados, diplomados/grado y técnicos sanitarios como TCAE).',
-      'Decreto 82/2020 (DOGV 31/07/2020): regula el sistema de Desarrollo Profesional para personal estatutario de GESTIÓN Y SERVICIOS (no sanitario).',
-      'Principios comunes: voluntario, individualizado, progresivo, irreversible (salvo excepciones previstas) y evaluable.',
-      'Estructura de grados: Grado 0 (acceso sin retribución) + 4 grados retribuidos (Grados 1, 2, 3 y 4).',
-      'Tiempo mínimo entre grados: 5 años de servicios efectivos en el grado inmediatamente anterior + superación de evaluación de competencias, formación, docencia/investigación y compromiso.',
+      'Decreto 81/2020 (DOGV 31/07/2020): Carrera Profesional SOLO para profesiones sanitarias universitarias (grupos A1 y A2, arts. 6 y 7 LOPS). Grados: G1 Adjunto/a, G2 Experto/a, G3 Referente, G4 Consultor/a.',
+      'Decreto 82/2020 (DOGV 31/07/2020): Desarrollo Profesional para personal sanitario de FP sin titulación universitaria (C1 y C2 —¡incluido TCAE!—) y personal de gestión y servicios. Grados: G0 a G4 (sin denominaciones especiales).',
+      'Permanencia y créditos mínimos (arts. 14 y 16 de ambos decretos): G0→G1 = 5 años (50 cr.) · G1→G2 = 5 años (55 cr.) · G2→G3 = 6 años (60 cr.) · G3→G4 = 6 años (65 cr.). Total: 22 años.',
+      'Áreas de evaluación para TCAE (Subgrupo C2, art. 8 D.82/2020): 3 áreas (Actividad profesional, Compromiso con la organización y Adquisición de conocimientos y docencia), frente a 4 áreas en A1/A2.',
+      'Claves procedimentales: personal temporal con >5 años puede solicitar reconocimiento económico (art. 5.2); solicitud en 3 meses da retroactividad; resolución en 3 meses con silencio desestimatorio (D.A. 5.ª); período exento de evaluación hasta 30/06/2014 (D.A. 1.ª).',
     ],
     examTraps: [
-      'Truco de examen: 81 = Carrera (Sanitario) · 82 = Desarrollo (Gestión y Servicios). 4 grados retribuidos × 5 años cada salto.',
+      '¡Trampa nº 1! TCAE (C2) pertenece al Decreto 82/2020 (Desarrollo Profesional), con 3 áreas de evaluación y sin títulos Adjunto/Experto.',
+      '¡Trampa nº 2! Los saltos de permanencia son 5-5-6-6 años (22 años en total), NO 5 años en todos los grados.',
     ],
   },
   {
@@ -293,15 +297,18 @@ export const TOPICS: TopicDefinition[] = [
     officialDescription:
       'Calendario vacunal de la Conselleria de Sanidad. Concepto de salud y enfermedad. Historia natural de la enfermedad. Determinantes e indicadores de salud. Etapas del Proceso de Atención de Enfermería (PAE).',
     priority: 'esencial',
+    updateAlert:
+      '¡ACTUALIZADO 2026 (DOGV 13/03/2026 y 06/10/2026)! Calendario Vacunal CV 2026: MenACWY sustituye a MenC a los 4 y 12 m, NUEVO recuerdo MenB a los 12 años, SRPV a los 2–4 años, gripe infantil hasta 71 m (intranasal ≥24 m), VPH rescate (varones 2001–2010 y mujeres ≤25 a), VRS adultos y registro SIV obligatorio (D.99/2024).',
     keyPoints: [
+      'Calendario Vacunal CV 2026 (DOGV 13/03/2026 y 06/10/2026): MenACWY a los 4 m, 12 m y 12 a (captación hasta 18 a); MenB a los 2, 4, 12 m + NUEVO recuerdo a los 12 años; 1.ª SRP (12 m), 1.ª Varicela (15 m) y 2.ª SRPV tetravírica (2–4 años); rotavirus oral en lactantes.',
+      'Gripe, VPH, VRS y SIV (CV 2026): gripe infantil ampliada a 6–71 meses (24–71 m preferentemente intranasal atenuada); VPH 1 dosis universal a los 12 a + captación varones 2001–2010 y rescate mujeres ≤25 a; VRS en lactantes (mAb), ≥60 a en residencias y ≥18 a de muy alto riesgo; registro SIV obligatorio en tiempo real (Decreto 99/2024).',
       'Definición OMS (1946): estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades. Milton Terris añade el continuo salud-enfermedad.',
       'Determinantes de salud de Marc Lalonde (1974): Estilos de vida (43 %, mayor impacto), Biología humana (27 %), Medio ambiente (19 %) y Sistema de asistencia sanitaria (11 %, mayor gasto económico).',
       'Historia natural de la enfermedad (Leavell y Clark): periodo prepatogénico (prevención primaria: vacunas, educación) -> periodo patogénico subclínico/clínico (prevención secundaria: cribado/diagnóstico precoz) -> resultados (prevención terciaria: rehabilitación).',
-      'Vacunas: inmunidad activa artificial. Vivas atenuadas (triple vírica SRP, varicela, rotavirus — contraindicadas en embarazo e inmunodeprimidos) vs inactivadas/muertas (DTPa, VPI, Hib, Hep B, MenC/MenB, VPH). Cadena de frío: +2 °C a +8 °C.',
-      'PAE (5 etapas en orden estricto): 1) Valoración, 2) Diagnóstico (NANDA), 3) Planificación (NOC), 4) Ejecución (NIC — donde colabora activamente el TCAE), 5) Evaluación.',
-      'Virginia Henderson: 14 necesidades básicas humanas; Marjory Gordon: 11 patrones funcionales de salud; Dorothea Orem: teoría del autocuidado.',
+      'Cadena de frío vacunal: +2 °C a +8 °C (sin congelar). PAE (5 etapas en orden estricto): 1) Valoración, 2) Diagnóstico (NANDA), 3) Planificación (NOC), 4) Ejecución (NIC — donde colabora activamente el TCAE), 5) Evaluación.',
     ],
     examTraps: [
+      'Calendario CV 2026: MenC ya NO se pone a los 4 y 12 m (ahora es MenACWY) y MenB añade recuerdo a los 12 años (Resolución oct 2026).',
       'Lalonde: el determinante que MÁS influye en la salud es el estilo de vida (43 %), aunque el que MÁS dinero recibe es el sistema sanitario.',
       'Orden del PAE: Valoración → Diagnóstico → Planificación → Ejecución → Evaluación (¡nunca confundir orden!).',
     ],
@@ -441,17 +448,19 @@ export const TOPICS: TopicDefinition[] = [
     officialDescription:
       'Definición de UPP. Localizaciones más frecuentes según decúbito. Factores intrínsecos y extrínsecos. Escalas de valoración del riesgo (Norton, Braden). Estadios I–IV y prevención.',
     priority: 'esencial',
+    updateAlert:
+      '¡ACTUALIZADO GUÍA GNEAUPP / SNS 2024! Braden <24 h (ideal <8 h; reevaluar 24 h alto / 72 h moderado / 7 d bajo), inspección bajo dispositivos cada 12 h, cabecero y lateral máx. 30°, espuma de poliuretano en talón (13× menos LPP, máx. 72 h) y óxido de zinc ≥10 % con retirada oleosa.',
     keyPoints: [
-      'Mecanismo: isquemia tisular por presión capilar mantenida (>20–32 mmHg) + fuerzas de cizallamiento y fricción + humedad.',
+      'Mecanismo: isquemia tisular por presión capilar mantenida (>20–32 mmHg) + cizallamiento, fricción y humedad (>95 % prevenibles).',
       'Localizaciones frecuentes: Supino (occipucio, omóplatos, codos, sacro, talones); Lateral (oreja, acromion, costillas, trocánter mayor, cóndilos rodilla, maléolos); Prono (mejillas, acromion, mamas/genitales, rodillas, dedos pies).',
-      'Estadios UPP: Estadio I (eritema cutáneo que NO palidece a la presión, piel íntegra); Estadio II (pérdida parcial epidermis/dermis: ampolla, flictena o abrasión); Estadio III (pérdida total grosor piel afectando tejido subcutáneo/grasa sin llegar a fascia); Estadio IV (necrosis extensa hasta músculo, hueso o tendón).',
-      'Escala de NORTON (5 ítems, 1–4 pts -> rango 5–20): Estado físico, Estado mental, Actividad, Movilidad, Incontinencia. Riesgo <= 14 (muy alto <= 12). ¡A MENOR puntuación, MAYOR riesgo!',
-      'Escala de BRADEN (6 ítems -> rango 6–23): Percepción sensorial, Exposición humedad, Actividad, Movilidad, Nutrición, Fricción/cizalla. Riesgo <= 16 (alto <= 12).',
-      'Prevención: cambios posturales cada 2–3 h en encamados (cada 15–30 min en sedestación), AGHO (ácidos grasos hiperoxigenados) en piel íntegra, NO dar masajes sobre prominencias óseas, NO usar flotadores/roscos (aumentan isquemia), dieta hiperproteica e hidratación.',
+      'Categorías UPP: Cat. I (eritema no blanqueante en piel íntegra); Cat. II (pérdida parcial epidermis/dermis: ampolla/flictena o abrasión); Cat. III (pérdida total grosor hasta subcutáneo sin músculo/hueso); Cat. IV (necrosis hasta músculo, hueso o tendón).',
+      'Escalas NORTON (5–20, riesgo ≤14) y BRADEN (6–23, riesgo ≤16; valoración <24 h / ideal <8 h, reevaluar 24 h alto · 72 h moderado · 7 d bajo). ¡A MENOR puntuación, MAYOR riesgo!',
+      'Guía GNEAUPP / SNS 2024: inspeccionar piel bajo dispositivos clínicos cada 12 h; cambios posturales cada 2 h (4 h con SEMP) y sillón cada 1 h (15 min autónomo); cabecero y lateral MÁXIMO 30°; descarga talones apoyando pantorrilla (rodilla 5–10°) y espuma de poliuretano (13× menos riesgo, máx. 72 h).',
+      'Piel y nutrición (GNEAUPP 2024): AGHO sin frotar; óxido de zinc ≥10 % solo en piel íntegra y retirar con ACEITE (prohibido si sospecha infección); PBNI aptas en piel dañada; aporte 30–35 kcal/kg/d, 1,2–1,5 g proteínas/kg/d y 30 mL agua/kg/d.',
     ],
     examTraps: [
-      'NUNCA masajear prominencias óseas enrojecidas ni usar flotadores en forma de rosco (empeoran la isquemia).',
-      'En Norton y Braden: MENOR puntuación = MAYOR riesgo de UPP.',
+      'NUNCA masajear prominencias óseas enrojecidas ni usar flotadores en rosco. El óxido de zinc se retira con aceite (nunca frotando con agua).',
+      'En Norton y Braden: MENOR puntuación = MAYOR riesgo. SEMP dinámica contraindicada inicialmente en lesión medular inestable.',
     ],
   },
   {
@@ -614,17 +623,19 @@ export const TOPICS: TopicDefinition[] = [
     officialDescription:
       'Protocolo de conducta PAS. Urgencia y Emergencia. Traumatismos físicos (fracturas, esguinces, luxaciones). Quemaduras (profundidad y regla de los 9 de Wallace), lesiones por frío, electricidad y radiaciones.',
     priority: 'esencial',
+    updateAlert:
+      '¡ACTUALIZADO GUÍAS ERC 2025 OFICIALES! Cambio clave SVB: llamar al 112 INMEDIATAMENTE si no responde (ANTES de confirmar respiración), 3 pasos (Compruebe, Llame, RCP), NO bajar al paciente de la cama al suelo, retiradas las modificaciones COVID-19 y nuevos objetivos de O₂, anafilaxia y golpe de calor.',
     keyPoints: [
-      'Conducta PAS (en orden estricto): 1) Proteger (a ti mismo, entorno y víctima), 2) Avisar (112), 3) Socorrer.',
-      'Urgencia vs Emergencia: Emergencia implica riesgo vital INMEDIATO (PCR, hemorragia masiva, asfixia); Urgencia precisa atención rápida sin compromiso vital inmediato.',
-      'RCP Básica adulto (ERC): comprobar conciencia y respiración -> 112/DEA -> 30 compresiones : 2 ventilaciones; ritmo 100–120/min; profundidad 5–6 cm en centro del tórax. PLS (Posición Lateral de Seguridad) si inconsciente pero respira normal.',
-      'Obstrucción vía aérea (OVACE): incompleta/tos efectiva -> animar a toser; completa/no habla -> 5 golpes interescapulares + 5 compresiones abdominales (maniobra de Heimlich).',
-      'Quemaduras por profundidad: 1er grado (epidermis, eritema, dolorosa, sin ampollas); 2º grado (dermis, FLICTENAS/ampollas, muy dolorosa — nunca pinchar ampollas!); 3er grado (espesor total, escara blanquecina/negruzca, INDOLORA por destrucción nerviosa).',
+      'Conducta PAS (en orden estricto): 1) Proteger (a ti mismo, entorno y víctima), 2) Avisar (112), 3) Socorrer. Emergencia = riesgo vital inmediato; Urgencia = atención pronta sin riesgo vital inmediato.',
+      'SVB Adulto (Guías ERC 2025): 3 pasos (Compruebe → Llame al 112 ya si no responde → RCP 30:2 · 100–120/min · 5–6 cm). NO bajar al paciente de la cama al suelo (comprimir más profundo); gasping/convulsiones breves ocurren en 30–60 % de paradas; obesos = RCP estándar; sin modificaciones COVID-19.',
+      'Primeros Auxilios ERC 2025: ABCDE + ACVDN; SpO₂ objetivo 94–98 % (EPOC 88–92 %, pero <88 % = O₂ máximo flujo siempre); anafilaxia = adrenalina IM muslo externo (0,5 mg adulto, repetir 5 min); hipoglucemia (<70) = 15–20 g glucosa oral (nunca si inconsciente); golpe de calor (>40 °C) = «enfriar primero, trasladar después»; ahogamiento = 5 ventilaciones rescate + RCP.',
+      'Amputaciones y víbora (ERC 2025): parte amputada en gasa estéril húmeda + bolsa sellada dentro de bolsa con agua y hielo (sin contacto directo) + nombre y hora. Víbora europea: reposo e inmovilizar, NUNCA torniquete, hielo, incisión ni succión.',
+      'Quemaduras por profundidad: 1er grado (epidermis, eritema, dolorosa, sin ampollas); 2º grado (dermis, FLICTENAS/ampollas, muy dolorosa — ¡nunca pinchar ampollas!); 3er grado (espesor total, escara, INDOLORA por destrucción nerviosa).',
       'Regla de los 9 de Wallace (adulto): Cabeza y cuello 9 %, cada brazo 9 % (×2 = 18 %), tronco anterior 18 %, tronco posterior 18 %, cada pierna 18 % (×2 = 36 %), periné/genitales 1 % -> Total 100 %. Palma de la mano = 1 %.',
     ],
     examTraps: [
-      'Quemadura de 3er grado es INDOLORA (destruye terminaciones nerviosas); 2º grado tiene FLICTENAS (nunca romperlas).',
-      'En la regla de Wallace adulto: periné = 1 %, cada extremidad inferior = 18 %, cabeza = 9 %.',
+      'ERC 2025 vs 2021: ahora se LLAMA AL 112 en cuanto compruebas que no responde (antes de valorar respiración) y NO se baja al paciente de la cama al suelo.',
+      'Quemadura de 3er grado es INDOLORA (destruye terminaciones nerviosas); en Wallace adulto: periné = 1 %, tronco anterior + 2 brazos + genitales = 37 % (cayó en CHGUV 2025).',
     ],
   },
   {

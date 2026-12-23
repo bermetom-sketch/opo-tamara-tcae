@@ -4,6 +4,8 @@ import {
   ArrowLeft,
   BookOpen,
   CheckCircle2,
+  ChevronDown,
+  ChevronUp,
   Clock,
   ExternalLink,
   FileText,
@@ -15,7 +17,7 @@ import {
   Star,
   Video,
 } from 'lucide-react';
-import { BLOCK_META } from '../data/convocatoria';
+import { BLOCK_META, OFFICIAL_BIBLIOGRAPHY } from '../data/convocatoria';
 import driveCatalogRaw from '../data/driveCatalog.json';
 import { FLASHCARDS } from '../data/flashcards';
 import questionsRaw from '../data/questions.json';
@@ -76,6 +78,7 @@ export const SyllabusView: React.FC<SyllabusViewProps> = ({
   const [notesDraft, setNotesDraft] = useState('');
   const [notesTopicId, setNotesTopicId] = useState<number | null>(null);
   const [saving, setSaving] = useState(false);
+  const [showBibliography, setShowBibliography] = useState(false);
 
   const selectedTopic = selectedTopicId ? TOPICS_BY_ID[selectedTopicId] : null;
 
@@ -568,6 +571,157 @@ export const SyllabusView: React.FC<SyllabusViewProps> = ({
         </h1>
         <span className="section-meta">CO/30/24 CHGUV</span>
       </div>
+
+      {/* Collapsible Official Bibliography CO/30/24 (published 12/11/2026) */}
+      <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10, padding: '12px 14px' }}>
+        <button
+          type="button"
+          id="btn-toggle-bibliography"
+          onClick={() => setShowBibliography((v) => !v)}
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            gap: 10,
+            background: 'none',
+            border: 'none',
+            padding: 0,
+            width: '100%',
+            textAlign: 'left',
+            cursor: 'pointer',
+            color: 'inherit',
+          }}
+        >
+          <div style={{ display: 'flex', alignItems: 'center', gap: 9, minWidth: 0 }}>
+            <BookOpen size={19} color="var(--teal)" style={{ flexShrink: 0 }} />
+            <div style={{ minWidth: 0 }}>
+              <div style={{ fontWeight: 800, fontSize: '0.9rem', lineHeight: 1.25 }}>
+                Bibliografía oficial CO/30/24 ({OFFICIAL_BIBLIOGRAPHY.publishedDate})
+              </div>
+              <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}>
+                8 libros FP con ISBN · Alcance legal exacto · Guías 2025–2026
+              </div>
+            </div>
+          </div>
+          {showBibliography ? (
+            <ChevronUp size={18} color="var(--text-muted)" style={{ flexShrink: 0 }} />
+          ) : (
+            <ChevronDown size={18} color="var(--text-muted)" style={{ flexShrink: 0 }} />
+          )}
+        </button>
+
+        {showBibliography && (
+          <div
+            id="official-bibliography-panel"
+            style={{
+              display: 'flex',
+              flexDirection: 'column',
+              gap: 12,
+              paddingTop: 8,
+              borderTop: '1px solid var(--border)',
+              fontSize: '0.8rem',
+              lineHeight: 1.45,
+            }}
+          >
+            <a
+              href={OFFICIAL_BIBLIOGRAPHY.pdfUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-soft btn-sm"
+              style={{ justifyContent: 'space-between' }}
+            >
+              <span>Abrir PDF oficial de bibliografía CHGUV</span>
+              <ExternalLink size={15} />
+            </a>
+
+            <div>
+              <strong style={{ display: 'block', marginBottom: 6, color: 'var(--teal)' }}>
+                Manuales FP oficiales del Temario Específico (86 % del examen)
+              </strong>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+                {OFFICIAL_BIBLIOGRAPHY.specificBooks.map((b, i) => (
+                  <div
+                    key={i}
+                    style={{
+                      padding: '8px 10px',
+                      borderRadius: 10,
+                      background: 'var(--bg-subtle)',
+                    }}
+                  >
+                    <div style={{ fontWeight: 700 }}>
+                      {b.title} ({b.editorial}, {b.year})
+                    </div>
+                    <div style={{ fontSize: '0.74rem', color: 'var(--text-secondary)' }}>
+                      {b.authors} · <span className="mono">ISBN {b.isbn}</span>
+                    </div>
+                    <div style={{ fontSize: '0.73rem', color: 'var(--text-muted)', marginTop: 2 }}>
+                      {b.scope}
+                    </div>
+                  </div>
+                ))}
+                <div
+                  style={{
+                    padding: '8px 10px',
+                    borderRadius: 10,
+                    background: 'var(--bg-subtle)',
+                  }}
+                >
+                  <div style={{ fontWeight: 700 }}>
+                    {OFFICIAL_BIBLIOGRAPHY.generalBook.title} ({OFFICIAL_BIBLIOGRAPHY.generalBook.editorial},{' '}
+                    {OFFICIAL_BIBLIOGRAPHY.generalBook.year})
+                  </div>
+                  <div style={{ fontSize: '0.74rem', color: 'var(--text-secondary)' }}>
+                    {OFFICIAL_BIBLIOGRAPHY.generalBook.authors} ·{' '}
+                    <span className="mono">ISBN {OFFICIAL_BIBLIOGRAPHY.generalBook.isbn}</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <strong style={{ display: 'block', marginBottom: 6, color: 'var(--teal)' }}>
+                Alcance normativo exacto por tema (Bloques General y Normativa)
+              </strong>
+              <ul style={{ margin: 0, paddingLeft: 18, display: 'flex', flexDirection: 'column', gap: 4 }}>
+                {OFFICIAL_BIBLIOGRAPHY.exactLegalScope.map((item, idx) => (
+                  <li key={idx} style={{ color: 'var(--text-secondary)' }}>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div>
+              <strong style={{ display: 'block', marginBottom: 6, color: 'var(--warm)' }}>
+                Guías y resoluciones oficiales 2024–2026 integradas en la app
+              </strong>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+                {OFFICIAL_BIBLIOGRAPHY.official2026Guidelines.map((g, idx) => (
+                  <a
+                    key={idx}
+                    href={g.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="resource-item"
+                    style={{ alignItems: 'flex-start' }}
+                  >
+                    <div style={{ minWidth: 0 }}>
+                      <div style={{ fontWeight: 700, fontSize: '0.82rem' }}>{g.title}</div>
+                      <div style={{ fontSize: '0.72rem', color: 'var(--teal)' }}>
+                        {g.organismo} · {g.date}
+                      </div>
+                      <div style={{ fontSize: '0.74rem', color: 'var(--text-secondary)', marginTop: 2 }}>
+                        {g.summary}
+                      </div>
+                    </div>
+                    <ExternalLink size={15} color="var(--text-muted)" style={{ flexShrink: 0, marginTop: 2 }} />
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+        )}
+      </section>
 
       <div className="search-box">
         <Search size={18} />

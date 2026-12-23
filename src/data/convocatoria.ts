@@ -18,10 +18,145 @@ export const CONVOCATORIA = {
   penaltyRatio: 3, // 3 errores restan 1 acierto
   salaryBaseAnual: '22.613,56 €',
   salaryEspecialesAnual: '23.099,22 €',
-  estadoActual: 'Comisión de Selección nombrada (DOGV 24/11/2026) · Pendiente fecha de examen',
+  estadoActual:
+    'Listado definitivo (09/09/2026) · Bibliografía oficial (12/11/2026) · Comisión de Selección (24/11/2026) · Pendiente fecha de examen',
   portalUrl: 'https://chguv.san.gva.es/empleopublico',
+  bibliographyPdfUrl: 'https://chguv.san.gva.es/documents/d/chguv/co-30-24_tcae',
   driveFolderUrl: 'https://drive.google.com/drive/folders/1HhMx8WYqR_VzVVebHIT-FjGZ6tUkekaW',
 } as const;
+
+export interface OfficialBookRef {
+  title: string;
+  editorial: string;
+  year: string;
+  isbn: string;
+  authors: string;
+  scope: string;
+}
+
+export interface OfficialGuidelineRef {
+  title: string;
+  organismo: string;
+  date: string;
+  summary: string;
+  url: string;
+}
+
+export const OFFICIAL_BIBLIOGRAPHY = {
+  publishedDate: '12/11/2026',
+  pdfUrl: 'https://chguv.san.gva.es/documents/d/chguv/co-30-24_tcae',
+  specificBooks: [
+    {
+      title: 'Técnicas Básicas de Enfermería',
+      editorial: 'McGraw-Hill',
+      year: '2017',
+      isbn: '978-84-486-0961-0',
+      authors: 'A. M. Fernández Espinosa & E. Pérez de la Plaza',
+      scope: 'Temario Específico (E6–E15 · piel, movilización, UPP, constantes, respiración, eliminación, nutrición, fármacos, termoterapia)',
+    },
+    {
+      title: 'Técnicas Básicas de Enfermería',
+      editorial: 'Editex',
+      year: '2021',
+      isbn: '978-84-1321-572-3',
+      authors: 'Gómez Arribas & Blasco Colmenarejo',
+      scope: 'Temario Específico (técnicas asistenciales, cuidados básicos y protocolos clínicos)',
+    },
+    {
+      title: 'Higiene del Medio Hospitalario y Limpieza del Material',
+      editorial: 'McGraw-Hill',
+      year: '2017',
+      isbn: '978-84-486-1216-0',
+      authors: 'A. M. Fernández Espinosa & E. Pérez de la Plaza',
+      scope: 'Temario Específico (E3 residuos, E17–E19 infecciones, aislamiento, esterilización y muestras biológicas)',
+    },
+    {
+      title: 'Higiene del Medio Hospitalario y Limpieza del Material',
+      editorial: 'Editex',
+      year: '2021',
+      isbn: '978-84-1321-574-7',
+      authors: 'Editex Sanidad',
+      scope: 'Temario Específico (limpieza, desinfección, asepsia, esterilización y residuos)',
+    },
+    {
+      title: 'Operaciones Administrativas y Documentación Sanitaria',
+      editorial: 'McGraw-Hill',
+      year: '2017',
+      isbn: '978-84-486-1202-3',
+      authors: 'McGraw-Hill Sanidad',
+      scope: 'Temario Específico (E2 niveles asistenciales, E4 documentación/historia clínica y E5 almacén sanitario)',
+    },
+    {
+      title: 'Operaciones Administrativas y Documentación Sanitaria',
+      editorial: 'Editex',
+      year: '2021',
+      isbn: '978-84-1321-578-5',
+      authors: 'Editex Sanidad',
+      scope: 'Temario Específico (estructura SNS, gestión documental y existencias)',
+    },
+    {
+      title: 'Primeros Auxilios',
+      editorial: 'McGraw-Hill',
+      year: '2017',
+      isbn: '978-84-486-1186-6',
+      authors: 'A. M. Fernández Espinosa, E. Pérez de la Plaza et al.',
+      scope: 'Temario Específico (E16 · PAS, SVB, traumatismos, hemorragias y quemaduras)',
+    },
+    {
+      title: 'Promoción de la Salud y Apoyo Psicológico al Paciente',
+      editorial: 'McGraw-Hill',
+      year: '2017',
+      isbn: '978-84-486-1204-7',
+      authors: 'Benito Lahuerta et al.',
+      scope: 'Temario Específico (E1 salud-enfermedad y E20 ancianidad, apoyo psicológico y duelo)',
+    },
+  ] as OfficialBookRef[],
+  generalBook: {
+    title: 'Introducción a la informática. Guía visual (Caps. 1–6) + Documentación oficial Microsoft 365 / Windows 11',
+    editorial: 'Anaya Multimedia',
+    year: '2022',
+    isbn: '978-84-415-4557-1',
+    authors: 'J. D. Pérez Villa',
+    scope: 'Temas 5 y 6 (hardware, Windows 11, Word, Excel, PowerPoint, Outlook, OneDrive, Teams y Edge)',
+  } as OfficialBookRef,
+  exactLegalScope: [
+    'T1–T2: CE 1978 · LO 5/1982 Estatut d’Autonomia CV · Ley 5/1983 del Consell.',
+    'T3: LO 1/2004 Violencia de Género (T. Preliminar y T. I) · Guía Evaluación de Políticas Públicas (Cap. II, Min. Hacienda) · Ley 1/2022 Transparencia CV (T. Preliminar, T. I y T. III) · Ley 39/2006 Dependencia (T. Preliminar y T. I Caps. I–III) · II Plan de Igualdad CHGUV (BOP 29/09/2023).',
+    'T4: LO 3/2018 LOPDGDD (Títulos II y III) · Decreto 54/2025 Simplificación Administrativa CV.',
+    'T7: Historia CHGUV · Estatutos Refundidos CHGUV (DOGV 09/07/2024) · ROEF CHGUV (DOGV 31/01/2024) · V Convenio Colectivo CHGUV (BOP 16/07/2020).',
+    'T8–T13: RD 1030/2006 (arts. 1–3) · Ley 10/2014 Salud CV (Títulos I, II, III y V) · Decreto 74/2007 (Cap. I) · RDL 5/2015 TREBEP (Títulos I y II) · Decreto 22/2025 ROF Sanidad · Decretos 81/2020 y 82/2020 · Ley 31/1995 PRL (Caps. I, II y III).',
+  ],
+  official2026Guidelines: [
+    {
+      title: 'Calendario de Vacunación Sistemática CV 2026',
+      organismo: 'DOGV · Conselleria de Sanidad',
+      date: '13/03/2026 y 06/10/2026',
+      summary: 'MenACWY (4 y 12 m), recuerdo MenB (12 a), SRPV (2–4 a), gripe infantil hasta 71 m (intranasal ≥24 m), VPH rescate (varones 2001–2010 / mujeres ≤25 a), VRS adultos y SIV (D.99/2024).',
+      url: 'https://www.sp.san.gva.es/sscc/opciones4.jsp?CodPunto=3193&Opcion=SANMS119&MenuSup=SANMS11&Nivel=2',
+    },
+    {
+      title: 'Guías ERC 2025 (Soporte Vital Básico y Primeros Auxilios)',
+      organismo: 'European Resuscitation Council (traducción oficial español)',
+      date: '2025–2026',
+      summary: 'Llamar al 112 antes de confirmar respiración, 3 pasos, no bajar de la cama al suelo, retirada mod. COVID, SpO₂ 94–98 % (EPOC 88–92 %, <88 % alto flujo) y adrenalina 0,5 mg IM.',
+      url: 'https://aesp-rcp.es/Documentos_web_AESP/Guias_ERC_2025/ERC_Guidelines_BLS_2025%20ESP.pdf',
+    },
+    {
+      title: 'Guía Rápida de Prevención de Lesiones por Presión (LPP)',
+      organismo: 'GNEAUPP / SNS',
+      date: '2024',
+      summary: 'Braden <8–24 h (reevaluar 24 h / 72 h / 7 d), dispositivos cada 12 h, cambios 2 h (4 h SEMP), máx. 30°, espuma poliuretano talón 13×/72 h y óxido zinc ≥10 % con retirada oleosa.',
+      url: 'https://gneaupp.info/wp-content/uploads/2024/05/guia-rapida-prevencion-de-lesiones-por-presion-digital-pagina-gaigu.pdf',
+    },
+    {
+      title: 'Portal Empleo Público CHGUV · Convocatoria CO/30/24',
+      organismo: 'Consorcio Hospital General Universitario de València',
+      date: 'Actualizado Nov 2026',
+      summary: 'Bases, bibliografía oficial, comisión de selección y exámenes oficiales anteriores (CO/76/22 de 2025 y CO/32/22 de 2024 ya integrados en la app).',
+      url: 'https://chguv.san.gva.es/empleopublico',
+    },
+  ] as OfficialGuidelineRef[],
+};
 
 export const BLOCK_META: Record<
   BlockId,

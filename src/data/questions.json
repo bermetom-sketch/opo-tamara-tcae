@@ -4107,7 +4107,7 @@
     "correctIndex": 3,
     "source": "CEISAL NSC T6 Carrera/Jornada",
     "updatedOfficial": false,
-    "explanation": "En el art. 4 del Decreto 82/2020 (Desarrollo Profesional del personal de gestión y servicios) los grados no usan los nombres de Carrera sanitaria (Adjunto/Experto/Referente/Consultor), sino Grado 1, Grado 2, Grado 3 y Grado 4 (Grado 4 = máximo nivel)."
+    "explanation": "En el art. 4 del Decreto 82/2020 (Desarrollo Profesional, aplicable al personal sanitario de FP sin titulación universitaria —incluidos TCAE C2— y al personal de gestión y servicios) los grados no usan denominaciones especiales (Adjunto/Experto/Referente/Consultor), sino únicamente Grado 0 a Grado 4."
   },
   {
     "id": "q_12_0275",
@@ -12812,46 +12812,46 @@
   {
     "id": "q_12_off_0855",
     "topicId": 12,
-    "question": "¿Qué norma regula el sistema de Carrera Profesional y qué norma regula el sistema de Desarrollo Profesional del personal estatutario de la Conselleria de Sanidad?",
+    "question": "¿Qué norma regula la Carrera Profesional y cuál el Desarrollo Profesional del personal estatutario de la Conselleria de Sanidad, y cuál se aplica a la categoría de TCAE (Subgrupo C2)?",
     "options": [
-      "Decreto 81/2020 (Carrera Profesional) y Decreto 82/2020 (Desarrollo Profesional), ambos de 24 de julio",
-      "Decreto 82/2020 (Carrera) y Decreto 81/2020 (Desarrollo)",
-      "Decreto 137/2003 ambos sistemas",
-      "Decreto 22/2025 ambos sistemas"
+      "Decreto 81/2020 (Carrera Profesional, titulaciones sanitarias universitarias A1/A2) y Decreto 82/2020 (Desarrollo Profesional, aplicable a TCAE C2 y gestión y servicios)",
+      "Decreto 81/2020 (Carrera Profesional, aplicable a TCAE) y Decreto 82/2020 (exclusivamente celadores)",
+      "Decreto 82/2020 (Carrera Profesional A1/A2) y Decreto 81/2020 (Desarrollo Profesional C1/C2)",
+      "Decreto 137/2003 regula conjuntamente la Carrera y el Desarrollo Profesional"
     ],
     "correctIndex": 0,
-    "source": "Decretos 81/2020 y 82/2020 (DOGV 31/07/2020)",
-    "explanation": "Regla fácil: 81 = Carrera (personal sanitario licenciado/diplomado/técnico) · 82 = Desarrollo (personal de gestión y servicios).",
+    "source": "DOGV Decretos 81/2020 y 82/2020, de 24 de julio (Oficial)",
+    "explanation": "Según el art. 1 de ambos decretos (DOGV 24/07/2020): el Decreto 81/2020 regula la Carrera Profesional del personal sanitario con titulación universitaria (grupos A1 y A2, arts. 6 y 7 LOPS), mientras que el Decreto 82/2020 regula el Desarrollo Profesional del personal sanitario de FP (grupos C1 y C2, ¡incluido TCAE!) y del personal de gestión y servicios.",
     "updatedOfficial": true
   },
   {
     "id": "q_12_off_0856",
     "topicId": 12,
-    "question": "En el sistema de Carrera Profesional regulado por el Decreto 81/2020, ¿cuántos grados retribuidos existen y cuántos años de servicios efectivos se requieren como mínimo para progresar de un grado al siguiente?",
+    "question": "Según los Decretos 81/2020 y 82/2020 del Consell, ¿cuántos años de permanencia mínima de servicios prestados se requieren para progresar entre los sucesivos grados retribuidos (G0→G1, G1→G2, G2→G3 y G3→G4)?",
     "options": [
-      "3 grados, requiriendo 3 años por grado",
-      "4 grados (Grado 1 a Grado 4), requiriendo 5 años de servicios prestados en el grado inmediatamente anterior (más evaluación de méritos)",
-      "5 grados, requiriendo 4 años por grado",
-      "4 grados automáticos sin evaluación de méritos"
+      "5 años en todos los tramos (20 años en total hasta Grado 4)",
+      "5 años para Grado 1, 5 años para Grado 2, 6 años para Grado 3 y 6 años para Grado 4 (22 años en total)",
+      "3 años para Grado 1, 4 para Grado 2, 5 para Grado 3 y 6 para Grado 4",
+      "6 años en cada uno de los cuatro tramos (24 años en total)"
     ],
     "correctIndex": 1,
-    "source": "Decreto 81/2020 Carrera Profesional",
-    "explanation": "Grado 0 (acceso sin retribución) + Grados 1, 2, 3 y 4: 5 años mínimos de servicios efectivos por cada grado + superación de evaluación.",
+    "source": "DOGV Decretos 81/2020 y 82/2020, arts. 14 y 16 (Oficial)",
+    "explanation": "Literal de los arts. 14 y 16 de ambos decretos: el período mínimo de permanencia es de 5 años (G0→G1, 50 créditos), 5 años (G1→G2, 55 créditos), 6 años (G2→G3, 60 créditos) y 6 años (G3→G4, 65 créditos). ¡Trampa clásica de examen: los grados 3 y 4 exigen 6 años, no 5!",
     "updatedOfficial": true
   },
   {
     "id": "q_12_off_0857",
     "topicId": 12,
-    "question": "¿A qué colectivo de personal estatutario se aplica el sistema de Desarrollo Profesional del Decreto 82/2020 frente al de Carrera Profesional del Decreto 81/2020?",
+    "question": "¿A qué colectivos se aplica exactamente el sistema de Desarrollo Profesional regulado por el Decreto 82/2020, de 24 de julio, del Consell?",
     "options": [
-      "Al personal estatutario sanitario exclusivamente (médicos, enfermeras y TCAE)",
-      "Al personal estatutario de gestión y servicios (no sanitario)",
-      "Solo al personal directivo de hospitales",
-      "Exclusivamente al personal en formación (EIR/MIR)"
+      "Exclusivamente al personal sanitario universitario (médicos y enfermeras A1/A2)",
+      "Al personal sanitario de Formación Profesional (subgrupos C1 y C2, incluidos TCAE) y al personal de gestión y servicios de todos los grupos",
+      "Únicamente al personal directivo de departamentos de salud",
+      "Exclusivamente al personal en formación sanitaria especializada (MIR/EIR)"
     ],
     "correctIndex": 1,
-    "source": "Decretos 81/2020 y 82/2020",
-    "explanation": "Decreto 81/2020 = Carrera Profesional (personal sanitario, incluido TCAE) · Decreto 82/2020 = Desarrollo Profesional (gestión y servicios).",
+    "source": "DOGV Decreto 82/2020, art. 1 (Oficial)",
+    "explanation": "El art. 1 del Decreto 82/2020 incluye expresamente en el Desarrollo Profesional tanto al personal sanitario de formación profesional (C1 y C2, por tanto a los/as TCAE) como al personal de gestión y servicios (A1, A2, C1, C2 y Agrupaciones Profesionales). El Decreto 81/2020 queda reservado a profesiones sanitarias universitarias (A1 y A2).",
     "updatedOfficial": true
   },
   {
@@ -12868,5 +12868,2510 @@
     "source": "Decreto 81/2020 Carrera Profesional",
     "explanation": "La carrera profesional es voluntaria, individual, progresiva, evaluable y retribuida mediante el complemento de carrera profesional.",
     "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_01",
+    "topicId": 2,
+    "question": "Según la Ley 5/1983, de 30 de diciembre, del Consell:",
+    "options": [
+      "La responsabilidad penal y civil del president de la Generalitat y de los miembros del Consell se exigirá ante la Audiencia Nacional.",
+      "La responsabilidad patrimonial de la Administración Pública de la Generalitat será exigible por toda lesión que, como consecuencia del funcionamiento de los servicios públicos, sufran los ciudadanos en cualquiera de sus bienes y derechos, en casos de fuerza mayor.",
+      "Las responsabilidades de orden penal y civil de las autoridades y funcionarios de la Generalitat no serán exigidas en ningún caso.",
+      "Todas las respuestas anteriores son incorrectas."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Todas son incorrectas conforme a la Ley 5/1983 del Consell: la responsabilidad penal y civil del president y consellers se exige ante el TSJCV o Tribunal Supremo (no Audiencia Nacional), la responsabilidad patrimonial excluye los casos de fuerza mayor y las autoridades y funcionarios sí responden civil y penalmente.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_02",
+    "topicId": 7,
+    "question": "Según el artículo 16 del Convenio colectivo del CHGUV, “de la permuta”, indique la respuesta incorrecta:",
+    "options": [
+      "Se exigirá un período de carencia mínimo de dos años con destino provisional o definitivo en la plaza.",
+      "Las permutas no darán derecho a indemnización alguna, ni a consolidación de las retribuciones que se vinieran percibiendo.",
+      "Las plazas implicadas concurrirán necesariamente en el siguiente proceso de provisión.",
+      "En el plazo de cinco años a partir de la concesión de una permuta no podrá autorizarse otra a cualquiera de las personas interesadas."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Es incorrecta la A porque el art. 16 del V Convenio Colectivo del CHGUV exige un período de carencia mínimo de UN año (no dos) con destino provisional o definitivo en la plaza para autorizar una permuta. Las demás condiciones (sin indemnización, concurrencia en el siguiente proceso y carencia de 5 años para otra permuta) son literales del art. 16.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_03",
+    "topicId": 1,
+    "question": "Según el Estatuto de Autonomía de la Comunidad Valenciana, entre las instituciones consultivas y normativas de la Generalitat, no encontramos:",
+    "options": [
+      "L'Acadèmia Valenciana de la Llengua.",
+      "La Sindicatura de Comptes.",
+      "El Consell Jurídic Consultiu.",
+      "El Consell Valencià de Cultura."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Según el Estatut d'Autonomia de la Comunitat Valenciana (art. 20.3 y Título III), la Sindicatura de Comptes es el órgano externo de control económico y presupuestario, mientras que las instituciones consultivas y normativas son el Consell Valencià de Cultura, l'Acadèmia Valenciana de la Llengua, el Comité Econòmic i Social y el Consell Jurídic Consultiu.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_04",
+    "topicId": 8,
+    "question": "Según el Real decreto 1030/2006, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización, indique la respuesta incorrecta:",
+    "options": [
+      "La cartera de servicios comunes del Sistema Nacional de Salud debe garantizar la atención integral.",
+      "Los servicios contenidos en esta cartera son los necesarios para llevar a cabo una atención sanitaria adecuada, integral y continuada a todos los usuarios del Sistema Nacional de Salud.",
+      "La cartera de servicios comunes del Sistema Nacional de Salud debe garantizar la continuidad de la asistencia prestada a los usuarios, teniendo en cuenta siempre la zona geográfica en la que se les atienda en cada momento.",
+      "Este real decreto establece el contenido de la cartera de servicios comunes de las prestaciones sanitarias de salud pública, atención primaria, atención especializada, atención de urgencia, prestación farmacéutica, ortoprotésica, de productos dietéticos y de transporte sanitario."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Es incorrecta la C porque el art. 2 del RD 1030/2006 establece que la cartera de servicios comunes garantiza la atención integral y la continuidad de la asistencia a los usuarios con independencia del lugar del territorio nacional en el que se encuentren (no condicionada a la zona geográfica).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_05",
+    "topicId": 9,
+    "question": "Según el artículo 52 de la Ley 10/2014, de salud de la Comunitat Valenciana, entre los deberes del personal de los centros, servicios y establecimientos sanitarios no encontramos:",
+    "options": [
+      "Prestar una adecuada atención sanitaria a los pacientes y personas usuarias y darles un trato humano, comprensivo y respetuoso, aún sin hacer un buen uso de los recursos sanitarios.",
+      "Gestionar y custodiar la documentación clínica que guarden cuando desarrollen su actividad de manera individual.",
+      "Guardar secreto sobre toda la información y documentación clínica sobre las personas pacientes o usuarias derivadas de su actuación profesional o de aquella a la que tengan acceso.",
+      "Prestar sus servicios cumpliendo de forma rigurosa las obligaciones contenidas en sus respectivos códigos deontológicos."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Es incorrecta la A porque el art. 52 de la Ley 10/2014 de Salud de la Comunitat Valenciana incluye expresamente entre los deberes del personal sanitario hacer un uso adecuado y racional de los recursos sanitarios, nunca prescindir de ello.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_06",
+    "topicId": 13,
+    "question": "Según el artículo 15 de la Ley 31/1995, de prevención de riesgos laborales, el empresario aplicará las medidas que integran el deber general de prevención previsto con arreglo a los siguientes principios generales, entre los que no se encuentra:",
+    "options": [
+      "Evaluar los riesgos que no se puedan evitar.",
+      "Combatir los riesgos en su origen.",
+      "Tener en cuenta la evolución de la técnica.",
+      "Adoptar medidas que antepongan la protección individual a la colectiva."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Es incorrecta la D porque el art. 15.1.h de la Ley 31/1995 de Prevención de Riesgos Laborales exige exactamente lo contrario: adoptar medidas que antepongan la protección colectiva a la individual.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_07",
+    "topicId": 9,
+    "question": "Según el artículo 9 del Decreto 74/2007, por el que se aprueba el Reglamento sobre estructura, organización y funcionamiento de la atención sanitaria en la Comunitat Valenciana, entre las comisiones clínicas de garantía de calidad que deberán existir, como mínimo, en cada departamento, no encontramos:",
+    "options": [
+      "Historias clínicas.",
+      "Uso irracional de productos farmacéuticos.",
+      "Comités éticos de investigación clínica.",
+      "Mortalidad."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Es incorrecta la B porque el art. 9 del Decreto 74/2007 establece entre las comisiones clínicas mínimas la Comisión de Farmacia y Uso Racional (no 'irracional') de los productos farmacéuticos, junto con historias clínicas, infecciones, mortalidad, docencia/investigación y comités éticos.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_08",
+    "topicId": 14,
+    "question": "En la fase subclínica de una enfermedad:",
+    "options": [
+      "El paciente experimenta de forma subjetiva cierto grado de malestar y aparecen manifestaciones sintomáticas inespecíficas.",
+      "Es anterior a que la enfermedad se manifieste en el organismo. El agente provoca síntomas y signos específicos.",
+      "El paciente tiene primeras manifestaciones de la enfermedad hasta su finalización.",
+      "El paciente tiene plena conciencia de su enfermedad."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "En la historia natural de la enfermedad (bibliografía oficial FP), durante la fase subclínica o de incubación del periodo patogénico el agente ya ha iniciado cambios orgánicos y el paciente puede referir malestar subjetivo o síntomas inespecíficos antes de la aparición de signos y síntomas clínicos propios.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_09",
+    "topicId": 15,
+    "question": "La clasificación de los hospitales permite determinar:",
+    "options": [
+      "Su ámbito territorial, su titularidad y su capacidad investigadora.",
+      "Cuál es su cartera de servicios, en concepto de qué reciben financiación y de qué patologías son centro de referencia.",
+      "Su ámbito territorial, su organigrama y su cartera de servicios.",
+      "Ninguna respuesta de las anteriores es correcta."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Conforme a la bibliografía oficial de Operaciones Administrativas y Documentación Sanitaria, clasificar un hospital permite conocer su cartera de servicios, en concepto de qué recibe financiación y de qué patologías actúa como centro de referencia.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_10",
+    "topicId": 18,
+    "question": "Respecto a los guantes que utilizamos para la asistencia clínica, son material:",
+    "options": [
+      "Fungible desechable.",
+      "Fungible reutilizable.",
+      "Inventariable.",
+      "Específico sanitario."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Los guantes de exploración o asistencia clínica se consumen en un único uso y se desechan tras la atención al paciente, por lo que pertenecen al material fungible desechable (frente al fungible reutilizable o al material inventariable).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_11",
+    "topicId": 16,
+    "question": "¿Cómo se clasifican los residuos según el riesgo asociado al tipo de residuo?",
+    "options": [
+      "En residuos generales asimilables a urbanos, residuos sanitarios y residuos tipificados en normativas específicas.",
+      "En residuos asimilables a urbanos, residuos sanitarios no específicos, residuos cortantes o punzantes y residuos químicos y citotóxicos.",
+      "En residuos asimilables a urbanos, residuos sanitarios no infecciosos, residuos sanitarios infecciosos y residuos químicos y radioactivos.",
+      "En residuos generales asimilables a urbanos, residuos sanitarios no específicos, residuos sanitarios específicos y residuos tipificados en normativas específicas."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Según el criterio de riesgo (Decreto 240/1994 CV y bibliografía oficial), los residuos sanitarios se dividen en 4 grupos: Tipo I (generales asimilables a urbanos), Tipo II (sanitarios no específicos), Tipo III (sanitarios específicos o de riesgo) y Tipo IV (tipificados en normativas específicas: citotóxicos, radiactivos, químicos, restos anatómicos).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_12",
+    "topicId": 16,
+    "question": "Los riesgos biológicos aparecen como consecuencia:",
+    "options": [
+      "De la manipulación directa de agentes vivos, o de materiales contaminados por estos agentes, que pueden desencadenar enfermedades infectocontagiosas.",
+      "De la manipulación de agentes químicos, que se utilizan en la atención y tratamiento de pacientes hospitalizados con enfermedades infecciosas.",
+      "De la manipulación de residuos de productos utilizados en diagnóstico y tratamiento de patologías en hospitales.",
+      "Ninguna respuesta de las anteriores es correcta."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Los riesgos biológicos derivan de la exposición o manipulación directa de agentes vivos (bacterias, virus, hongos, parásitos) o materiales/fluidos contaminados por ellos que pueden originar enfermedades infectocontagiosas, alergias o toxicidad.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_13",
+    "topicId": 19,
+    "question": "¿Qué lesión es la inflamación de los tejidos que rodean las uñas de origen infeccioso?",
+    "options": [
+      "Paroniquia.",
+      "Onicomicosis.",
+      "Onicólisis.",
+      "Uña encarnada."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "La paroniquia (o panadizo periungueal) es la inflamación de origen infeccioso de los tejidos blandos que rodean la uña. En cambio, la onicomicosis es infección fúngica de la lámina ungueal, la onicólisis su despegamiento y la uña encarnada (onicocriptosis) la penetración del borde ungueal en la piel.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_14",
+    "topicId": 19,
+    "question": "¿Cuál sería el protocolo de actuación en la higiene de genitales en una mujer? Indique la respuesta incorrecta:",
+    "options": [
+      "Preservar la intimidad de la paciente.",
+      "Colocar a la paciente decúbito supino y colocarle la cuña.",
+      "Lavar siempre de arriba abajo, de fuera hacia dentro, utilizando una gasa o torunda.",
+      "Al finalizar, quitarse los guantes y lavarse las manos. Anotar cualquier incidencia."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Es incorrecta la C porque en la higiene genital femenina debe lavarse siempre de arriba abajo (de pubis a ano) y de DENTRO hacia FUERA (nunca de fuera hacia dentro ni de ano a vulva), empleando una gasa o torunda distinta en cada pasada para evitar arrastrar flora perianal hacia el meato urinario.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_15",
+    "topicId": 20,
+    "question": "Si queremos trasladar a un paciente que no colabora de la cama al sillón:",
+    "options": [
+      "Para realizar este procedimiento, se necesitan dos TCAES.",
+      "Debemos desplazar al paciente a la orilla de la cama y colocarlo en posición de seguridad.",
+      "Un/a TCAE se situará detrás del respaldo de la silla o el sillón y el otro/a frente a él, en el mismo lado de la cama.",
+      "Las respuestas A y C son correctas."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Para transferir de la cama al sillón a un paciente que no colabora se requieren dos TCAE (A): tras sentar o desplazar al paciente al borde de la cama, uno se coloca detrás del respaldo del sillón y el otro frente a él en el mismo lado de la cama (C) para sujetarlo con seguridad.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_17",
+    "topicId": 21,
+    "question": "Indique la respuesta incorrecta. De las siguientes medidas para prevenir las úlceras por presión (UPP):",
+    "options": [
+      "Deben protegerse con productos barrera las zonas de la piel sometidas a humedad excesiva.",
+      "Tras el aseo, debe utilizarse crema hidratante para masajear la piel friccionando en los puntos donde puede producirse más contacto en pacientes encamados.",
+      "Deben cambiarse de posición las sondas urinarias, nasogástricas y de oxigenación, al menos, cada 24 horas.",
+      "Si es necesario, en pacientes incontinentes con UPP en zona sacra deben utilizarse colectores de orina o valorar la necesidad de sondaje vesical."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Es incorrecta la B porque jamás debe masajearse ni friccionarse la piel sobre prominencias óseas o zonas de presión (puede causar rotura capilar y agravar la isquemia tisular); la crema hidratante o ácidos grasos hiperoxigenados se aplican suavemente sin frotar.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_18",
+    "topicId": 21,
+    "question": "Una UPP por causa iatrogénica puede haberse producido por:",
+    "options": [
+      "No cambiar de posición una sonda nasogástrica en 48 horas.",
+      "No proteger los pabellones auriculares de un paciente que ha de llevar mucho tiempo una mascarilla de oxígeno.",
+      "No colocar correctamente una sonda vesical tras la higiene.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Las úlceras por presión iatrogénicas (o relacionadas con dispositivos clínicos) se originan por la presión mantenida de material sanitario como sondas nasogástricas sin rotar, gomas de mascarillas de oxígeno sin proteger el pabellón auricular o sondas vesicales mal fijadas.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_19",
+    "topicId": 22,
+    "question": "De los siguientes factores, uno no influye en la variación de la frecuencia cardíaca:",
+    "options": [
+      "La edad.",
+      "El ejercicio físico.",
+      "La hora del día.",
+      "La temperatura corporal."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Según la bibliografía oficial de Técnicas Básicas de Enfermería, la frecuencia cardíaca varía con la edad, el ejercicio físico, la temperatura corporal (fiebre), el estrés o fármacos, mientras que la hora del día se considera factor característico de variación de la temperatura corporal (ritmo circadiano), no de la frecuencia cardíaca.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_20",
+    "topicId": 22,
+    "question": "Respecto a la tensión arterial:",
+    "options": [
+      "La sistólica es la mínima.",
+      "La diastólica es la máxima.",
+      "La sistólica es la máxima.",
+      "La diastólica debe estar entre 120 – 140 mmHg."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "La tensión arterial sistólica (PAS) corresponde a la presión máxima alcanzada en las arterias durante la sístole ventricular (valores normales adultos aprox. 100-140 mmHg), mientras que la diastólica (PAD) es la mínima durante la diástole (60-90 mmHg).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_21",
+    "topicId": 23,
+    "question": "¿Mediante qué procedimientos se puede determinar el oxígeno en sangre?",
+    "options": [
+      "Pulsioximetría.",
+      "Analítica ordinaria.",
+      "Gasometría arterial.",
+      "Las respuestas A y C son correctas."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "La oxigenación sanguínea se determina de forma no invasiva mediante pulsioximetría (saturación periférica de O₂, SpO₂) y de forma directa e invasiva mediante gasometría arterial (PaO₂, SaO₂, PaCO₂ y pH).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_22",
+    "topicId": 23,
+    "question": "Indique la respuesta incorrecta. La actuación del equipo de enfermería en el paciente traqueostomizado debe estar siempre encaminada a cumplir los siguientes objetivos:",
+    "options": [
+      "Asegurar una vía aérea siempre limpia y permeable.",
+      "Asegurar una vía aérea siempre limpia e impermeable.",
+      "Cuidar adecuadamente el estoma para evitar complicaciones.",
+      "Ayudar al paciente y sus familiares a adaptarse a su nueva situación."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Es incorrecta la B porque el objetivo prioritario en el paciente traqueostomizado es mantener la vía aérea limpia y PERMEABLE (que permita el paso libre de aire), nunca 'impermeable'.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_23",
+    "topicId": 24,
+    "question": "Entre los diferentes tipos de enemas de limpieza, no encontramos:",
+    "options": [
+      "Enemas jabonosos.",
+      "Enemas medicamentosos.",
+      "Enemas salinos.",
+      "Enemas de agua."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Los enemas de limpieza o evacuadores buscan eliminar heces del colon (enemas de agua, salinos o jabonosos); el enema medicamentoso es un enema de RETENCIÓN cuyo fin es que la mucosa rectal absorba un fármaco, no limpiar el intestino.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_24",
+    "topicId": 24,
+    "question": "Respecto al enema carminativo y su uso:",
+    "options": [
+      "Su finalidad es diagnóstica, pues permite, mediante la introducción del enema, visualizar el intestino grueso.",
+      "Contiene fármacos disueltos en una solución. La mucosa rectal absorbe estas sustancias y las incorpora al torrente sanguíneo.",
+      "Se utiliza para irrigar la parte inferior del colon y el recto, facilitando la expulsión de gases.",
+      "Es eficaz para lubricar la mucosidad intestinal y reblandecer las heces."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "El enema carminativo (o lavativa de Harris) irriga el recto y la parte inferior del colon para estimular el peristaltismo y facilitar la expulsión de gases intestinales (flatulencia).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_25",
+    "topicId": 25,
+    "question": "Indique la respuesta correcta:",
+    "options": [
+      "La alimentación es un proceso involuntario e inconsciente.",
+      "La nutrición es el conjunto de procesos voluntarios y conscientes mediante los cuales el organismo utiliza, transforma e incorpora los alimentos para obtener energía.",
+      "La alimentación es el modo voluntario y consciente en que se proporciona al organismo las sustancias necesarias para su mantenimiento y desarrollo.",
+      "La alimentación y nutrición es un proceso único consciente y voluntario."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "La alimentación es un proceso voluntario, consciente y educable por el que elegimos e ingerimos alimentos; la nutrición, en cambio, es el conjunto de procesos involuntarios e inconscientes mediante los cuales el organismo digiere, absorbe y utiliza los nutrientes.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_26",
+    "topicId": 25,
+    "question": "Indique la respuesta incorrecta. Respecto a la administración de nutrición enteral mediante goteo gravitatorio:",
+    "options": [
+      "Elevaremos la cabeza del paciente de 45º a 90º, si no hay contraindicación y mantendremos esta posición hasta una hora después de finalizar la comida.",
+      "Comprobaremos por aspiración el residuo gástrico en cada toma.",
+      "La pauta habitual de perfusión suele comenzar con un ritmo alto e iremos bajando de forma progresiva según tolerancia.",
+      "Comprobaremos la permeabilidad de la sonda antes de introducir el alimento."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Es incorrecta la C porque en la administración de nutrición enteral siempre se comienza a un ritmo LENTO o bajo de perfusión y se va aumentando progresivamente según la tolerancia digestiva del paciente, nunca al revés.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_27",
+    "topicId": 26,
+    "question": "Los procesos de la farmacocinética son:",
+    "options": [
+      "Liberación, absorción, metabolización y reacción adversa.",
+      "Liberación, absorción, durabilidad, metabolización y excreción.",
+      "Liberación, absorción, distribución, metabolización y excreción.",
+      "Toma de la medicación, reacción adversa y eliminación."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "La farmacocinética estudia el recorrido del fármaco por el organismo mediante el acrónimo LADME: Liberación, Absorción, Distribución, Metabolización (o biotransformación) y Excreción.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_28",
+    "topicId": 27,
+    "question": "¿Qué es el ‘Hot-pack’?",
+    "options": [
+      "Es un medio terapéutico de calor húmedo.",
+      "Es un chorro de aire caliente obtenido por vaporización de nitrógeno líquido.",
+      "Es un envoltorio especial relleno de una sustancia gelatinosa o semillas que acumulan calor.",
+      "Ninguna respuesta de las anteriores es correcta."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "El 'hot-pack' es una bolsa o envoltorio relleno de gel silicato o semillas capaz de retener calor y aplicarse localmente (habitualmente envuelto en toalla) como técnica de termoterapia superficial.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_30",
+    "topicId": 28,
+    "question": "¿Qué es la ergometría?",
+    "options": [
+      "Es una prueba consistente en someter a un paciente a un esfuerzo físico controlado.",
+      "Es una prueba de agudeza visual en la que se valora la capacidad de los ojos para identificar imágenes de manera nítida.",
+      "Es una prueba diagnóstica que permite medir la capacidad pulmonar.",
+      "Es una prueba que mide la capacidad del paciente para escuchar sonidos."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "La ergometría (o prueba de esfuerzo) evalúa la respuesta cardiovascular y electrocardiográfica del paciente sometiéndolo a un esfuerzo físico controlado y progresivo en tapiz rodante o bicicleta ergométrica.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_31",
+    "topicId": 29,
+    "question": "Una quemadura que afecta al tronco anterior, miembros superiores y genitales, según la regla de Wallace correspondería a un porcentaje de:",
+    "options": [
+      "54 %",
+      "37 %",
+      "36 %",
+      "27 %"
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Aplicando la regla de los 9 de Wallace en el adulto: tronco anterior = 18 %, ambos miembros superiores = 9 % + 9 % = 18 %, y genitales/periné = 1 %. Suma total: 18 + 18 + 1 = 37 %.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_32",
+    "topicId": 29,
+    "question": "Los pasos a seguir en un procedimiento PAS son:",
+    "options": [
+      "Alertar o avisar, proteger, socorrer.",
+      "Proteger, alertar o avisar, socorrer.",
+      "Prevenir, alertar o avisar, socorrer.",
+      "Proteger, alertar o avisar, solucionar."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "La conducta PAS en primeros auxilios sigue siempre el orden estricto: 1.º Proteger (a uno mismo, entorno y víctima), 2.º Alertar o avisar (112) y 3.º Socorrer.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_33",
+    "topicId": 30,
+    "question": "Respecto a la clasificación de enfermedades transmisibles, cuando aumenta el número de casos (incidencia) de una enfermedad transmisible con respecto a la frecuencia prevista, esta se denomina:",
+    "options": [
+      "Esporádica.",
+      "Endemoepidémica.",
+      "Endémica.",
+      "Epidémica."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Se denomina epidemia (enfermedad epidémica) al aumento inusual de la incidencia de una enfermedad transmisible en una población y tiempo concretos por encima de los casos esperados. Endémica es la presencia habitual constante y esporádica son casos aislados.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_34",
+    "topicId": 30,
+    "question": "Indique la respuesta incorrecta. Respecto al aislamiento respiratorio:",
+    "options": [
+      "La habitación será individual con presión positiva, lavabo y señalización de aislamiento.",
+      "Debe usarse mascarilla.",
+      "Deben usarse guantes desechables.",
+      "El paciente usará pañuelos desechables para recoger las secreciones."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Es incorrecta la A porque el aislamiento respiratorio (o aéreo) requiere habitación individual con presión NEGATIVA (para impedir que el aire contaminado salga al pasillo), nunca presión positiva (que se usa en el aislamiento protector o inverso para inmunodeprimidos).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_35",
+    "topicId": 31,
+    "question": "La esterilización de un material extremadamente sensible al calor se realiza en la central de esterilización en:",
+    "options": [
+      "Autoclave a 134º C.",
+      "Estufa Poupinel.",
+      "Gas plasma.",
+      "Autoclave en programa para priones."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "El gas plasma de peróxido de hidrógeno esteriliza a baja temperatura (≈45-55 °C), por lo que es el método de elección en la central de esterilización para material altamente termosensible que se dañaría en autoclave (121-134 °C) o estufa Poupinel.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_36",
+    "topicId": 31,
+    "question": "La limpieza de material sensible de odontología, oftalmología, microcirugía, etc., se limpia en:",
+    "options": [
+      "Lavadora ultrasónica, siempre que no lo contraindique el fabricante.",
+      "Generador de ondas sonoras.",
+      "Lavadora semiautomática.",
+      "Cubeta con solución desinfectante anticorrosiva."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "El instrumental delicado, articulado o con microcavidades de odontología, oftalmología y microcirugía se limpia mediante lavadora ultrasónica (cavitación), respetando siempre las indicaciones del fabricante.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_37",
+    "topicId": 32,
+    "question": "Respecto al hemocultivo:",
+    "options": [
+      "Se toma para la identificación de gérmenes no infecciosos.",
+      "Los frascos se conservan en nevera a 4º C.",
+      "La sangre se recoge en un frasco con medio aeróbio y en otro con medio anaeróbio.",
+      "Los frascos aeróbio y anaeróbio no llevan ningún medio de cultivo."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "La extracción para hemocultivo se distribuye en dos frascos con medio de cultivo (uno aerobio y otro anaerobio) para detectar ambos tipos de microorganismos, y se mantiene a temperatura ambiente o en estufa (35-37 °C), nunca refrigerado a 4 °C.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_38",
+    "topicId": 32,
+    "question": "Después de la obtención de una muestra de líquido cefalorraquídeo (LCR), se dejará descansar al paciente:",
+    "options": [
+      "Sin moverse hasta el día siguiente.",
+      "En decúbito supino de 2 a 3 horas.",
+      "Puede hacer vida normal inmediatamente y no es necesario descansar.",
+      "Se puede incorporar y levantar pasada media hora."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Tras una punción lumbar para obtener LCR se recomienda reposo en decúbito supino durante 2 a 3 horas (con hidratación adecuada) para prevenir la cefalea postpunción dural.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_39",
+    "topicId": 33,
+    "question": "La hipotensión ortostática se caracteriza por lo siguiente:",
+    "options": [
+      "Cursa con sensación de mareo al moverse e incorporarse rápidamente para cambiar de posición. Es debida a un cambio de presión.",
+      "Es un tipo de hipertensión que se presenta únicamente tras actividad física intensa.",
+      "Se produce por un aumento súbito del gasto cardiaco al estar mucho tiempo en reposo.",
+      "Se caracteriza por una disminución de la frecuencia cardíaca al incorporarse rápidamente."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "La hipotensión ortostática (o postural) es el descenso brusco de la tensión arterial al pasar de decúbito a bipedestación rápida, causando mareo, inestabilidad y riesgo elevado de caídas en el paciente anciano.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_40",
+    "topicId": 17,
+    "question": "La petición de transporte sanitario debe estar firmada por:",
+    "options": [
+      "Un facultativo.",
+      "Un facultativo o un graduado en enfermería.",
+      "Un trabajador social.",
+      "Las respuestas B y C son correctas."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "La solicitud o prescripción de transporte sanitario no urgente y urgente asistido es un documento clínico que debe cumplimentar y firmar obligatoriamente un facultativo (médico) responsable de la asistencia.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_41",
+    "topicId": 15,
+    "question": "Indique la respuesta incorrecta:",
+    "options": [
+      "La atención especializada comprende actividades asistenciales, diagnósticas, terapéuticas y de rehabilitación y cuidados.",
+      "Las actividades de promoción de la salud y prevención de la enfermedad son exclusivas de atención primaria.",
+      "La asistencia en régimen de hospitalización es exclusiva de la atención especializada.",
+      "Los consultorios pertenecen a atención primaria."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Es incorrecta la B porque, aunque la Atención Primaria tiene un papel central en promoción y prevención, estas actividades NO son exclusivas de Primaria: la Atención Especializada también realiza promoción de la salud, prevención secundaria/terciaria y rehabilitación.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_42",
+    "topicId": 17,
+    "question": "¿Cuál es el documento que debe conocer y firmar un paciente antes de cualquier intervención quirúrgica o de cualquier procedimiento diagnóstico o terapéutico invasivo?",
+    "options": [
+      "Informe de quirófano.",
+      "Informe de anestesia.",
+      "Consentimiento informado.",
+      "Consentimiento clínico."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "El consentimiento informado (Ley 41/2002 y Ley 10/2014 CV) es la conformidad libre, voluntaria y consciente del paciente, recabada por escrito antes de intervenciones quirúrgicas y procedimientos diagnósticos o terapéuticos invasivos.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_43",
+    "topicId": 19,
+    "question": "Respecto a los corpúsculos de Meissner:",
+    "options": [
+      "Son receptores del tacto suave y presión.",
+      "Son receptores del frío.",
+      "Son receptores del calor y estiramiento de la piel.",
+      "Ninguna respuesta de las anteriores es correcta."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Los corpúsculos de Meissner, situados en las papilas dérmicas (abundantes en yemas de dedos y palmas), son mecanorreceptores especializados en el tacto fino/suave y presión ligera. Krause detecta frío y Ruffini calor/estiramiento.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_44",
+    "topicId": 21,
+    "question": "Indique la respuesta incorrecta. En un paciente que debe permanecer en decúbito supino, deberemos revisar las siguientes zonas de presión para evitar la aparición de úlceras por presión (UPP):",
+    "options": [
+      "Acromion (hombros).",
+      "Hueso occipital.",
+      "Sacro.",
+      "Talones."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Es incorrecta la A porque el acromion (hombro lateral) es una zona típica de presión en decúbito LATERAL, no en decúbito supino (donde las zonas de riesgo son occipucio, escápulas, codos, sacro, cóccix y talones).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_45",
+    "topicId": 21,
+    "question": "La categoría I de UPP se corresponde con:",
+    "options": [
+      "La aparición de vesículas o flictenas con signos de erosión y pérdida de espesor parcial de la dermis.",
+      "La pérdida de continuidad de la piel que se manifiesta con una escara y que produce necrosis o muerte celular.",
+      "La pérdida total del grosor de la piel que implica lesión o necrosis.",
+      "La alteración observable de la piel que se manifiesta por un eritema y afecta a la epidermis y la dermis."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "La categoría I de úlcera por presión corresponde a piel intacta con eritema no blanqueante en un área localizada (afecta a epidermis y dermis sin pérdida de continuidad ni flictenas).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_46",
+    "topicId": 23,
+    "question": "Indique la respuesta incorrecta. Respecto a la administración de oxígeno mediante gafas nasales:",
+    "options": [
+      "Las gafas nasales se utilizan con flujos de oxígeno de 1 a 4 litros/minuto.",
+      "Las gafas nasales se utilizan con flujos de oxígeno de 6 a 15 litros/minuto.",
+      "Cuando se utilizan gafas nasales, se tendrá en cuenta que pueden causar sequedad e irritación en fosas nasales.",
+      "Se utilizan cuando no son necesarias muy altas concentraciones de oxígeno."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Es incorrecta la B porque las gafas o cánulas nasales son sistemas de bajo flujo que administran entre 1 y 4 L/min (FiO₂ aprox. 24-36 %); flujos de 6-15 L/min corresponderían a mascarillas simples, tipo Venturi o con reservorio.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_47",
+    "topicId": 26,
+    "question": "No es una vía de administración de fármaco:",
+    "options": [
+      "Oftálmica.",
+      "Transdérmica.",
+      "Encefálica.",
+      "Vaginal."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Las vías oftálmica, transdérmica y vaginal son vías reconocidas de administración tópica/mucosa de medicamentos; no existe ninguna vía denominada 'encefálica' (en el SNC se emplea la vía intratecal o epidural).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_48",
+    "topicId": 29,
+    "question": "Se considera emergencia a:",
+    "options": [
+      "Una situación que exige una actuación y una asistencia inmediata para mantener la vida del individuo o evitar secuelas graves que requiere la realización de maniobras por personal especializado.",
+      "Cualquier malestar leve que genera ansiedad en el paciente y que debe ser atendido en las próximas 48 horas.",
+      "Una sensación subjetiva e incómoda que no representa riesgo vital, pero que puede empeorar si no se trata en el plazo de 48 horas.",
+      "Una situación clínica y estable que puede esperar la valoración médica, sin comprometer la vida del individuo."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Una emergencia implica riesgo vital inmediato o secuelas irreversibles si no se actúa de forma instantánea con maniobras especializadas, diferenciándose así de una urgencia (requiere atención pronta pero sin compromiso vital inmediato).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_49",
+    "topicId": 31,
+    "question": "¿Cuál es la diferencia entre desinfectantes y antisépticos?",
+    "options": [
+      "Los desinfectantes pueden eliminar cualquier microorganismo y el antiséptico no lo elimina.",
+      "Los desinfectantes se utilizan para materiales inanimados, mientras que los antisépticos se utilizan para la desinfección de tejidos vivos como la piel.",
+      "Los antisépticos se utilizan para eliminar todas las formas de vida microbiana, incluida esporas, en los instrumentos médicos.",
+      "La desinfección se aplica solo en la piel antes de una cirugía, mientras que los antisépticos se usan en instrumentos quirúrgicos."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "La diferencia esencial es el sustrato: los desinfectantes son sustancias químicas aplicadas sobre objetos inanimados y superficies, mientras que los antisépticos se aplican sobre tejidos vivos (piel intacta, mucosas o heridas) sin dañarlos.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv25_50",
+    "topicId": 26,
+    "question": "Indique cuál de los siguientes fármacos no actúa sobre el sistema nervioso:",
+    "options": [
+      "Analgésicos.",
+      "Antiepilépticos.",
+      "Anestésicos.",
+      "Antihipertensivos."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/76/22 (07/06/2025)",
+    "explanation": "Los analgésicos, antiepilépticos y anestésicos actúan sobre el sistema nervioso central/periférico; los antihipertensivos pertenecen a la farmacología del aparato cardiovascular.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_01",
+    "topicId": 1,
+    "question": "Según la Constitución Española, el derecho al \"habeas corpus\" podrá suspenderse:",
+    "options": [
+      "Cuando se declare el estado de sitio.",
+      "En ningún caso.",
+      "Cuando se declare el estado de excepción o de sitio.",
+      "Cuando se declare el estado de excepción."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Conforme al art. 55.1 de la Constitución Española de 1978, los derechos del art. 17 (incluyendo el procedimiento de 'habeas corpus' del art. 17.4) pueden suspenderse cuando se acuerde la declaración del estado de excepción o de sitio.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_02",
+    "topicId": 2,
+    "question": "Según el artículo 10 de la Ley 5/1983, de 30 de diciembre, de Gobierno Valenciano, no es una función del president de la Generalitat, como más alto representante de la Comunitat Valenciana:",
+    "options": [
+      "Proponer, en el marco de la legislación estatal, la celebración de consultas populares en el ámbito de la Comunitat Valenciana, sobre cuestiones de interés general en materias autonómicas o locales.",
+      "Firmar los Convenios y Acuerdos de cooperación con la Administración del Estado y las demás Comunidades Autónomas.",
+      "Fomentar las peculiaridades del pueblo valenciano y solicitar la participación de los valencianos en la vida política, económica, cultural y social.",
+      "Representar a la Comunitat Valenciana en el Comité de las Regiones de la Unión Europea, de conformidad con lo previsto en el artículo 61.3.c) del Estatut d’Autonomia."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Es correcta la A (no corresponde al art. 10): el art. 10 de la Ley 5/1983 del Consell recoge las funciones del president como más alto representante de la Comunitat Valenciana (convenios, fomento de peculiaridades, Comité de las Regiones); proponer consultas populares pertenece a sus funciones como presidente de la Generalitat/Consell en otro precepto.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_03",
+    "topicId": 4,
+    "question": "Según el artículo 5 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, respecto del deber de confidencialidad, es cierto que:",
+    "options": [
+      "Únicamente los responsables y encargados del tratamiento de datos están sujetos al deber de confidencialidad.",
+      "La obligación general de confidencialidad será complementaria de los deberes de secreto profesional de conformidad con su normativa aplicable.",
+      "Las obligaciones respecto al deber de confidencialidad se mantendrán hasta que finalice la relación del obligado con el responsable o encargado del tratamiento.",
+      "Todas las anteriores son correctas."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "El art. 5.2 de la LO 3/2018 (LOPDGDD) establece literalmente que la obligación general de confidencialidad es complementaria de los deberes de secreto profesional, afecta a todas las personas que intervengan en cualquier fase del tratamiento y se mantiene incluso tras finalizar la relación.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_04",
+    "topicId": 9,
+    "question": "En relación con la garantía de no demora en la asistencia del artículo 11 de la Ley 10/2014, de 29 de diciembre, de Salud de la Comunitat Valenciana:",
+    "options": [
+      "En los servicios sanitarios públicos, las pruebas diagnósticas y los tratamientos se realizarán en el plazo máximo de 6 meses determinado por el Consejo Interterritorial del Sistema Nacional de Salud.",
+      "Los pacientes y personas usuarias en todo momento tendrán derecho a conocer su situación en las listas de espera, únicamente cuando se trate de tratamientos quirúrgicos.",
+      "Los pacientes y sus familiares en todo momento tendrán derecho a conocer su situación en las listas de espera.",
+      "En los servicios sanitarios públicos, las pruebas diagnósticas y los tratamientos se realizarán en el plazo máximo que se determine atendiendo a los criterios del Consejo Interterritorial del Sistema Nacional de Salud."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "El art. 11 de la Ley 10/2014 de Salud de la CV garantiza que en los servicios públicos las pruebas diagnósticas y tratamientos se realicen en el plazo máximo fijado conforme a los criterios del Consejo Interterritorial del SNS (no un plazo único fijo de 6 meses) y otorga al paciente derecho a conocer su situación en lista de espera.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_05",
+    "topicId": 10,
+    "question": "Según el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, señale la respuesta correcta respecto del personal eventual:",
+    "options": [
+      "Es el que, en virtud de nombramiento y con carácter permanente, sólo realiza funciones expresamente calificadas como de confianza o asesoramiento especial.",
+      "El nombramiento y cese serán libres.",
+      "La condición de personal eventual no podrá constituir mérito para el acceso a la Función Pública, pero sí para la promoción interna.",
+      "Al personal eventual no le será aplicable, en lo que sea adecuado a la naturaleza de su condición, el régimen general de los funcionarios de carrera."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Según el art. 12 del RDL 5/2015 (TREBEP), el personal eventual tiene carácter NO permanente, su nombramiento y cese son libres, su condición nunca constituye mérito para acceso ni promoción interna y se le aplica el régimen general de funcionarios de carrera en lo adecuado.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_06",
+    "topicId": 11,
+    "question": "Según el Decreto 185/2020, de 16 de noviembre, del Consell, de aprobación del Reglamento orgánico y funcional de la Conselleria de Sanitat Universal i Salut Pública, la persona titular de la Conselleria de Sanitat Universal i Salut Pública:",
+    "options": [
+      "Es el máximo órgano superior del departamento.",
+      "Asume la representación orgánica de la Conselleria de Sanidad Universal y Salud Pública ante toda clase de instituciones públicas y privadas.",
+      "Está bajo la superior autoridad del Consell.",
+      "Todas son correctas."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Clave oficial CO/32/22: todas son correctas porque la persona titular de la Conselleria es el órgano superior del departamento bajo la autoridad del Consell y ejerce su representación orgánica. NOTA ACTUALIZACIÓN CO/30/24: el Decreto 185/2020 está hoy derogado por el vigente Decreto 22/2025 (DOGV 13/02/2025), que mantiene estas mismas funciones en su art. 4.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_07",
+    "topicId": 13,
+    "question": "Según la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, se considerarán “daños derivados del trabajo”:",
+    "options": [
+      "La exposición a agentes susceptibles de causar daños graves a la salud de los trabajadores.",
+      "Las lesiones no patológicas sufridas en el trabajo.",
+      "Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo.",
+      "Las enfermedades o patologías congénitas."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "El art. 4.3 de la Ley 31/1995 de Prevención de Riesgos Laborales define literalmente 'daños derivados del trabajo' como las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_08",
+    "topicId": 29,
+    "question": "¿Cuál será la actitud ante una quemadura?",
+    "options": [
+      "Curar con alcohol.",
+      "Aplicar pasta dentífrica.",
+      "Pinchar las ampollas para drenar el líquido.",
+      "Recortar la ropa sobre la lesión y dejar caer abundante agua fría y cubrir con apósitos estériles."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Ante una quemadura se debe retirar con cuidado o recortar la ropa no adherida, enfriar la zona con abundante agua fresca corriente (15-20 min) y cubrir con apósitos estériles sin comprimir. Nunca aplicar alcohol ni pasta dentífrica ni pinchar ampollas.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_09",
+    "topicId": 30,
+    "question": "La fuente de infección puede ser de procedencia:",
+    "options": [
+      "Endógena o exógena.",
+      "Bacteriana.",
+      "Vírica.",
+      "Fúngica."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "La fuente de infección (reservorio u origen del microorganismo) se clasifica según su procedencia en endógena (flora habitual del propio paciente) o exógena (proveniente del entorno, personal sanitario, instrumental u otros pacientes).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_10",
+    "topicId": 23,
+    "question": "La respiración laboriosa y difícil producida por un déficit del aporte de O2 se denomina:",
+    "options": [
+      "Apnea.",
+      "Disnea.",
+      "Polipnea.",
+      "Disuria."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "La disnea es la sensación subjetiva y objetiva de dificultad o esfuerzo para respirar. Apnea es ausencia de respiración, polipnea es respiración rápida y superficial, y disuria es dolor o dificultad al orinar.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_11",
+    "topicId": 20,
+    "question": "Señale la respuesta correcta respecto de las normas de la mecánica corporal:",
+    "options": [
+      "El peso del objeto no influye en la movilización, solo la forma.",
+      "La distancia entre el terapeuta y la persona a movilizar debe ser lo más cercana posible.",
+      "Los músculos de la espalda son potentes y, por eso, se deben usar en la movilización del paciente.",
+      "Ninguna es correcta."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "En mecánica corporal, mantener la carga o al paciente lo más cerca posible del propio cuerpo reduce el brazo de palanca y el esfuerzo sobre la columna lumbar. La fuerza debe hacerse con los músculos de las piernas (cuádriceps), nunca con la espalda.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_12",
+    "topicId": 23,
+    "question": "¿Cuál de las siguientes no forma parte de la vía aérea superior?",
+    "options": [
+      "Laringe.",
+      "Faringe.",
+      "Esófago.",
+      "Fosas nasales."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "El esófago pertenece al aparato digestivo, no a la vía aérea superior (que integran las fosas nasales, la faringe y la laringe).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_14",
+    "topicId": 19,
+    "question": "¿Cuál de las siguientes acciones no es un objetivo cuando se realiza el aseo del paciente encamado?",
+    "options": [
+      "Facilitar la proliferación bacteriana excesiva.",
+      "Estimular la circulación sanguínea.",
+      "Observar la piel y todo lo que pueda ser relevante para el estado general del paciente.",
+      "Mantener la piel limpia para que realice todas sus funciones."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "El aseo del paciente encamado tiene por objetivos limpiar la piel, estimular la circulación, observar posibles lesiones y REDUCIR la flora bacteriana (nunca facilitar su proliferación excesiva).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_15",
+    "topicId": 30,
+    "question": "Las IRAS más frecuentes son:",
+    "options": [
+      "Otitis.",
+      "Quemaduras.",
+      "Endometritis.",
+      "Todas son correctas."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Según la bibliografía oficial de Higiene del Medio Hospitalario (McGraw-Hill/Editex), además de las infecciones urinarias, quirúrgicas, respiratorias y bacteriemias, también figuran entre las IRAS las otitis, infecciones de quemaduras y endometritis puerperales.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_16",
+    "topicId": 14,
+    "question": "Toda enfermedad presenta:",
+    "options": [
+      "Medio ambiente, estilo de vida y estrés.",
+      "Agente causal, estilo de vida y medio ambiente.",
+      "Agente causal que la provoca, mecanismos que alteran las funciones vitales y huésped.",
+      "Fuente, estilo de vida y agente causal."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "En el concepto clásico de proceso morboso (bibliografía oficial FP), toda enfermedad consta de tres elementos esenciales: un agente causal que la desencadena, mecanismos fisiopatológicos que alteran las funciones vitales y un huésped susceptible.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_17",
+    "topicId": 21,
+    "question": "¿Dónde aparecen las úlceras por presión?",
+    "options": [
+      "En zonas anatómicas sometidas a un exceso de presión en decúbito.",
+      "En zonas de apoyo de sondas y tubos.",
+      "En zonas de compresión por férulas.",
+      "Todas son correctas."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Las úlceras por presión se desarrollan tanto en prominencias óseas sometidas a presión prolongada en decúbito como por mecanismos iatrogénicos bajo sondas, tubos endotraqueales o férulas/yesos.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_18",
+    "topicId": 14,
+    "question": "Los signos de una enfermedad son:",
+    "options": [
+      "Signos subjetivos que siente el paciente.",
+      "Un conjunto de síntomas que refiere el paciente.",
+      "Expresiones objetivas y medibles por parte del médico u observador.",
+      "Una manifestación y evolución de la enfermedad."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Los signos son manifestaciones objetivas, observables y medibles por el profesional (fiebre, eritema, taquicardia), a diferencia de los síntomas, que son percepciones subjetivas referidas por el paciente (dolor, náuseas).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_19",
+    "topicId": 15,
+    "question": "Los hospitales pueden clasificarse según sus funciones en los siguientes tipos:",
+    "options": [
+      "Generales y territoriales.",
+      "Comarcales, provinciales y especializados.",
+      "General y especial.",
+      "Privados y públicos."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Según la bibliografía oficial de Operaciones Administrativas y Documentación Sanitaria, atendiendo a sus funciones o tipo de patologías atendidas los hospitales se clasifican en hospitales generales y hospitales especiales (monográficos).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_20",
+    "topicId": 20,
+    "question": "Señale la respuesta incorrecta. La posición corporal del profesional sanitario al realizar toda movilización:",
+    "options": [
+      "Las piernas deben estar separadas para tener una amplia base de sustentación.",
+      "Una pierna queda más adelantada y flexionada. La otra pierna se coloca detrás estirada.",
+      "Al arrastrar al paciente, se traslada el peso del cuerpo de la pierna adelantada a la pierna que queda atrás, sin doblar la cintura.",
+      "La fuerza se debe realizar con los músculos de la espalda, no con los de las piernas."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Es incorrecta la D porque la fuerza en toda movilización debe realizarse con los músculos grandes de las piernas (flexionando rodillas y caderas), manteniendo la espalda recta y contrayendo abdomen y glúteos para evitar lesiones lumbares.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_21",
+    "topicId": 28,
+    "question": "Señale cuál de las siguientes es una pinza de hemostasia:",
+    "options": [
+      "Pinza Duval.",
+      "Pinza Foerster.",
+      "Pinza Halsted-Mosquito.",
+      "Pinza Adson."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "La pinza Halsted-Mosquito (recta o curva) es una pinza típica de hemostasia para ocluir pequeños vasos sangrantes. Duval y Foerster son de aprehensión/campo y Adson es de disección.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_22",
+    "topicId": 22,
+    "question": "¿Qué valores indica una bradicardia?",
+    "options": [
+      "Frecuencia cardíaca inferior a 50-60 latidos por minuto.",
+      "Frecuencia cardíaca 0 a 80 latidos por minuto.",
+      "Frecuencia cardíaca superior a 80-90 latidos por minuto.",
+      "Superior a 100 latidos por minuto."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Se denomina bradicardia a la disminución de la frecuencia cardíaca en reposo por debajo de 50-60 latidos por minuto en el adulto (la taquicardia supera los 100 lpm).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_23",
+    "topicId": 28,
+    "question": "En las medidas postquirúrgicas:",
+    "options": [
+      "El procedimiento de la cura no es necesario que se realice asépticamente.",
+      "No se detecta de forma precoz la aparición de la infección.",
+      "Es necesario el uso de bata, mascarilla, si procede, y doble guante estéril en la cura de heridas sucias.",
+      "El lavado de manos es innecesario."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "En las curas postquirúrgicas de heridas sucias o infectadas debe aplicarse rigurosa asepsia: lavado de manos, uso de bata, mascarilla si procede y doble guante estéril para minimizar contaminación y detectar signos precoces de infección.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_24",
+    "topicId": 20,
+    "question": "Señale la respuesta correcta. En el traslado de un paciente en silla de ruedas:",
+    "options": [
+      "Para bajar una rampa, el TCAE tirará de la silla hacia atrás y de espaldas a la rampa.",
+      "Para subir una rampa, el TCAE debe subir la rampa de espaldas. La silla se debe inclinar hacia atrás, de forma que solamente se apoye en las ruedas posteriores.",
+      "Para entrar y salir del ascensor, entrará primero el TCAE de espaldas tirando de la silla hacia atrás, y una vez dentro, se debe dar la vuelta a la silla para salir también de espaldas.",
+      "Todas son correctas."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "En el manejo seguro de silla de ruedas (bibliografía oficial Técnicas Básicas), tanto para bajar una rampa como para entrar y salir de un ascensor el TCAE camina de espaldas tirando de la silla para frenar o salvar el desnivel con control, y para subir inclinaciones fuertes/bordillos se inclina sobre las ruedas posteriores.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_25",
+    "topicId": 30,
+    "question": "Los mecanismos de transmisión directa de microorganismos se pueden realizar por:",
+    "options": [
+      "Fómites.",
+      "Contacto físico directo.",
+      "Sin contacto físico.",
+      "B y C son correctas."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "La transmisión directa de microorganismos puede darse por contacto físico directo (piel, mucosas, relaciones sexuales, manos) o sin contacto físico directo a corta distancia (gotitas de Flügge al toser o estornudar). Los fómites corresponden a transmisión indirecta.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_26",
+    "topicId": 28,
+    "question": "Señale cuál de las siguientes clasificaciones de las suturas es correcta:",
+    "options": [
+      "Según su material: sintéticos o naturales.",
+      "Según su origen: absorbibles o no absorbibles.",
+      "Según las hebras: monofilamentos o multifilamentos.",
+      "Según su origen: traumáticas o atraumáticas."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Atendiendo al número de hebras, las suturas se clasifican en monofilamentos y multifilamentos (trenzadas o torcidas). En las demás opciones están cruzados los criterios (absorbible/no absorbible es por comportamiento; natural/sintético es por origen; traumática/atraumática es por la aguja).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_28",
+    "topicId": 22,
+    "question": "Cuando midamos la respiración de un paciente, debemos valorar lo siguiente:",
+    "options": [
+      "Auscultación, palpación, frecuencia y ritmo.",
+      "Observación, auscultación, frecuencia y ritmo.",
+      "Frecuencia, ritmo, observación y simetría.",
+      "Frecuencia, ritmo, profundidad y simetría."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Al valorar la respiración del paciente se observan cuatro características fundamentales: frecuencia (rpm), ritmo (regularidad), profundidad (superficial o profunda) y simetría de los movimientos torácicos.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_29",
+    "topicId": 20,
+    "question": "¿En qué posición colocaremos a un paciente que yace tendido en el suelo inconsciente?",
+    "options": [
+      "Decúbito supino.",
+      "Posición de Sims.",
+      "Decúbito prono.",
+      "Decúbito lateral."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "La posición de Sims (semiprono o posición lateral de seguridad modificada) es la posición de seguridad indicada para un paciente inconsciente que respira espontáneamente, pues evita la caída de la lengua y la broncoaspiración.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_30",
+    "topicId": 30,
+    "question": "Indique la respuesta incorrecta. Respecto al aislamiento empírico:",
+    "options": [
+      "Se utiliza en pacientes con sospecha de enfermedades infecciosas respiratorias no específicas.",
+      "La habitación puede ser compartida.",
+      "Uso de mascarilla de alta eficacia si se sospecha de tuberculosis activa.",
+      "La habitación debe ser individual."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Es incorrecta la B porque el aislamiento empírico (aplicado ante sospecha clínica antes de confirmación microbiológica) exige habitación INDIVIDUAL, nunca compartida, además de mascarilla de alta eficacia si se sospecha tuberculosis.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_31",
+    "topicId": 33,
+    "question": "El índice de Barthel mide el grado de dependencia en las actividades de la vida diaria. Un Barthel con cero puntos indica:",
+    "options": [
+      "Que la persona mayor es independiente, pero precisa alguna ayuda.",
+      "Que la persona mayor es totalmente independiente en sus actividades de la vida diaria.",
+      "Que la persona mayor es totalmente dependiente en sus actividades de la vida diaria.",
+      "Que es incontinente y precisa ayuda para deambular."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "El índice de Barthel puntúa de 0 a 100 las Actividades Básicas de la Vida Diaria (ABVD): 0 puntos refleja dependencia total y 100 puntos independencia total.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_32",
+    "topicId": 14,
+    "question": "¿De cuántas etapas consta el PAE?",
+    "options": [
+      "3.",
+      "4.",
+      "5.",
+      "6."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "El Proceso de Atención de Enfermería (PAE) consta de 5 etapas secuenciales e interrelacionadas: Valoración, Diagnóstico, Planificación, Ejecución y Evaluación.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_33",
+    "topicId": 29,
+    "question": "¿Cuál es la lesión típica que se produce en las quemaduras de 2º grado?",
+    "options": [
+      "Eritema.",
+      "Ampollas.",
+      "Necrosis.",
+      "Escara."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Las quemaduras de 2.º grado (dérmicas) se caracterizan clásicamente por la aparición de flictenas o ampollas exudativas y dolor intenso. El 1.er grado presenta eritema sin ampollas y el 3.er grado escara/necrosis indolora.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_34",
+    "topicId": 16,
+    "question": "Las vendas, gasas o pañales se clasifican como residuos tipo:",
+    "options": [
+      "Tipo I.",
+      "Urbanos.",
+      "No específicos.",
+      "Tipo III."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Las vendas, gasas, empapadores y pañales manchados de sangre o secreciones de pacientes sin enfermedades infecciosas de riesgo especial son residuos sanitarios no específicos (Tipo II).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_35",
+    "topicId": 29,
+    "question": "La escala AVDN se lleva a cabo para valorar:",
+    "options": [
+      "Estado circulatorio.",
+      "Estado respiratorio.",
+      "Estado neurológico.",
+      "Estado de la vía aérea."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "La escala AVDN (Alerta, respuesta Verbal, respuesta al Dolor, No responde) permite una valoración neurológica rápida del nivel de consciencia en urgencias y primeros auxilios (actualizada a ACVDN con 'Confusión' en ERC 2025).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_36",
+    "topicId": 19,
+    "question": "En el aseo del recién nacido deben tomarse una serie de precauciones. Señale la incorrecta:",
+    "options": [
+      "No utilizar jabón en el aseo de la cara.",
+      "El baño no debe durar más de cinco minutos.",
+      "El baño por inmersión está prohibido.",
+      "Se recomienda bañar al bebé inmediatamente después del parto."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Es incorrecta la D porque no debe bañarse al recién nacido inmediatamente tras el parto (para preservar la vérnix caseosa y evitar hipotermia); se espera al menos 24 horas y se evita el baño por inmersión hasta la caída y cicatrización del cordón umbilical.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_37",
+    "topicId": 30,
+    "question": "Orden de colocación de las prendas de barrera:",
+    "options": [
+      "Se debe realizar un lavado de manos higiénico antes de proceder a la colocación de las prendas de aislamiento.",
+      "En primer lugar, se coloca la mascarilla.",
+      "La A y B son correctas.",
+      "Lo primero de todo es la colocación de la bata y guantes, sin necesidad de lavado de manos higiénico."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Antes de colocarse cualquier prenda de aislamiento o EPI es imprescindible realizar siempre lavado higiénico de manos. (Nota: el orden habitual de colocación de prendas es calzas/gorro si aplica, bata, mascarilla, gafas y por último guantes).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_38",
+    "topicId": 21,
+    "question": "¿Cuál de los siguientes no es un factor intrínseco en las úlceras por presión?",
+    "options": [
+      "Fricción.",
+      "Estado nutricional.",
+      "Nivel de consciencia.",
+      "Incontinencia."
+    ],
+    "correctIndex": 0,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "La fricción (junto con la presión, cizallamiento y humedad) es un factor EXTRÍNSECO de las úlceras por presión. El estado nutricional, el nivel de consciencia y la incontinencia son factores intrínsecos o propios del paciente.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_39",
+    "topicId": 16,
+    "question": "Los residuos citotóxicos se clasifican como:",
+    "options": [
+      "Tipo I.",
+      "Tipo II.",
+      "Tipo III.",
+      "Tipo IV."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Los residuos citotóxicos y medicamentos citostáticos se clasifican como residuos Tipo IV (tipificados en normativas específicas) por su potencial cancerígeno, mutagénico o teratogénico, y se eliminan en contenedores rígidos específicos (habitualmente azules/etiquetados).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_40",
+    "topicId": 29,
+    "question": "En la conducta PAS, ¿cuál es la primera medida a realizar?",
+    "options": [
+      "Avisar para comunicar un suceso.",
+      "Socorrer a las víctimas.",
+      "Proteger al socorrista, víctima y entorno.",
+      "Ninguna es correcta."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "La primera medida de la conducta PAS (Proteger, Avisar, Socorrer) es siempre Proteger al socorrista, la víctima y el entorno para evitar nuevos accidentes.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_41",
+    "topicId": 14,
+    "question": "La fase subclínica de la enfermedad se engloba en:",
+    "options": [
+      "Periodo prepatogénico.",
+      "Periodo patogénico.",
+      "Fase clínica.",
+      "Fase de resolución."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "En la historia natural de la enfermedad (modelo de Leavell y Clark), el periodo patogénico comprende primero la fase subclínica (o presintomática) y después la fase clínica.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_43",
+    "topicId": 14,
+    "question": "Se le llama enfermedad a:",
+    "options": [
+      "Cualquier estado donde haya un deterioro de la salud en el organismo humano.",
+      "La manifestación de un desequilibrio en la naturaleza.",
+      "La modificación de la salud que atenta contra el bienestar de la persona.",
+      "Una alteración orgánica o funcional que afecta a la salud de una persona."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Se define enfermedad como toda alteración orgánica o funcional (física, psíquica o social) que afecta al equilibrio y la salud de una persona.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_44",
+    "topicId": 29,
+    "question": "Ante la sospecha de una víctima adulta con parada cardíaca, ¿qué debemos hacer justo después de averiguar que no responde?",
+    "options": [
+      "Llamar al 112.",
+      "Iniciar la RCP 30:2.",
+      "Abrir la vía aérea.",
+      "Enviar a alguien a buscar un DEA."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Clave definitiva CO/32/22 (febrero 2024, basada en ERC 2021): tras comprobar que no responde, se abría la vía aérea para valorar respiración. ATENCIÓN ACTUALIZACIÓN ERC 2025: las nuevas Guías ERC 2025 cambian este orden y mandan LLAMAR AL 112 INMEDIATAMENTE al detectar que la víctima no responde, ANTES de valorar la respiración.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_45",
+    "topicId": 29,
+    "question": "En un esguince:",
+    "options": [
+      "La fractura separa los dos fragmentos óseos de tal manera que pierden el contacto.",
+      "La línea de la fractura no ocupa toda la sección del hueso.",
+      "Es la distensión o desgarro de uno o más ligamentos que forman parte de una articulación.",
+      "El foco de fractura está en contacto con el exterior."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Un esguince es la distensión o rotura parcial/total de uno o más ligamentos que estabilizan una articulación tras un movimiento forzado, sin pérdida permanente de la congruencia articular (que sería luxación) ni rotura ósea (fractura).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_46",
+    "topicId": 22,
+    "question": "La taquipnea es una aceleración del ritmo respiratorio entre:",
+    "options": [
+      "22 y 24 rpm.",
+      "30 y 40 rpm.",
+      "20 y 24 rpm.",
+      "20 y 30 rpm."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Según la bibliografía oficial FP de Técnicas Básicas de Enfermería, la frecuencia respiratoria normal del adulto es de 12-18/20 rpm y la taquipnea comienza a partir de 20-24 rpm (respiración acelerada).",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_47",
+    "topicId": 14,
+    "question": "La fase subclínica de la enfermedad:",
+    "options": [
+      "Es anterior a que la enfermedad se inicie en el organismo.",
+      "Es cuando el paciente tiene plena conciencia de la enfermedad.",
+      "Es cuando el paciente experimenta de manera subjetiva cierto grado de malestar y aparecen manifestaciones sintomáticas inespecíficas.",
+      "Es la fase aguda de la enfermedad."
+    ],
+    "correctIndex": 2,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "En la bibliografía oficial FP (pregunta repetida también en el examen CHGUV CO/76/22 de 2025), la fase subclínica se describe como aquella en la que el paciente experimenta de manera subjetiva cierto malestar y aparecen manifestaciones sintomáticas inespecíficas.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_48",
+    "topicId": 17,
+    "question": "Es una característica de la Historia Clínica Electrónica (HCE):",
+    "options": [
+      "La accesibilidad.",
+      "La disponibilidad.",
+      "La continuidad asistencial.",
+      "Todas son correctas."
+    ],
+    "correctIndex": 3,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "La Historia Clínica Electrónica (HCE) aporta como ventajas clave la accesibilidad controlada para profesionales autorizados, la disponibilidad inmediata desde cualquier punto asistencial y la continuidad de cuidados.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_49",
+    "topicId": 19,
+    "question": "¿En cuál de las siguientes capas de la piel se encuentran los folículos pilosos y nervios?",
+    "options": [
+      "Epidermis.",
+      "Dermis.",
+      "Hipodermis.",
+      "En todas las anteriores."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "Los folículos pilosos, glándulas sudoríparas y sebáceas, vasos sanguíneos y terminaciones nerviosas se localizan en la DERMIS (capa media conjuntiva). La epidermis es avascular y la hipodermis es tejido adiposo subcutáneo.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_chguv24_50",
+    "topicId": 23,
+    "question": "¿Qué mide el caudalímetro?",
+    "options": [
+      "La presión de oxígeno en el interior de la botella.",
+      "Indica y controla la cantidad de oxígeno en litros por minuto.",
+      "Solo sirve para humidificar el oxígeno.",
+      "La temperatura a la que tiene que entrar el oxígeno."
+    ],
+    "correctIndex": 1,
+    "source": "Examen Oficial CHGUV CO/32/22 (17/02/2024)",
+    "explanation": "El caudalímetro (o flujómetro) indica y regula el flujo de oxígeno administrado al paciente en litros por minuto (L/min). La presión interna de la bala la mide el manómetro y la humidificación la realiza el vaso humidificador.",
+    "updatedOfficial": true
+  },
+  {
+    "id": "q_v5_t14_01",
+    "topicId": 14,
+    "updatedOfficial": true,
+    "source": "DOGV Resolución 13/03/2026 (2026/8802) · Vacunación CV 2026",
+    "question": "Según la actualización del Calendario de Vacunación Sistemática de la Comunitat Valenciana 2026 (DOGV 13/03/2026), ¿qué vacuna frente a meningococo sustituye a la MenC a los 4 y 12 meses de edad a partir del 1 de abril de 2026?",
+    "options": [
+      "Vacuna antimeningocócica conjugada tetravalente MenACWY",
+      "Vacuna antimeningocócica monovalente MenB",
+      "Vacuna polisacárida no conjugada MenA",
+      "Se elimina la vacunación frente a meningococo a los 4 meses"
+    ],
+    "correctIndex": 0,
+    "explanation": "La Resolución de 13 de marzo de 2026 de la Conselleria de Sanidad sustituye desde el 01/04/2026 la vacuna MenC por la conjugada tetravalente MenACWY a los 4 y 12 meses, manteniendo además el recuerdo a los 12 años y la captación activa hasta los 18 años."
+  },
+  {
+    "id": "q_v5_t14_02",
+    "topicId": 14,
+    "updatedOfficial": true,
+    "source": "DOGV Resolución 06/10/2026 (2026/31964) · Vacunación CV 2026",
+    "question": "¿Qué importante novedad incorpora la Resolución de 6 de octubre de 2026 del Calendario de Vacunación de la Comunitat Valenciana respecto a la vacuna frente al meningococo B (MenB)?",
+    "options": [
+      "Se suprime la dosis de los 12 meses en lactantes",
+      "Se añade una dosis de recuerdo de MenB a los 12 años de edad (además de las de 2, 4 y 12 meses)",
+      "Pasa a administrarse únicamente en adultos mayores de 65 años",
+      "Se administra solo por vía oral en población escolar"
+    ],
+    "correctIndex": 1,
+    "explanation": "La Resolución DOGV de 06/10/2026 (2026/31964) amplía la protección frente a enfermedad meningocócica invasiva incorporando una dosis de recuerdo de MenB a los 12 años, que se suma a la pauta infantil de 2, 4 y 12 meses."
+  },
+  {
+    "id": "q_v5_t14_03",
+    "topicId": 14,
+    "updatedOfficial": true,
+    "source": "DOGV Resolución 13/03/2026 (2026/8802) · Vacunación CV 2026",
+    "question": "En el Calendario de Vacunación de la Comunitat Valenciana 2026, ¿en qué edades se administran la primera dosis de SRP, la primera de varicela y la segunda dosis combinada tetravírica (SRPV)?",
+    "options": [
+      "SRP a los 12 meses, varicela a los 15 meses y 2.ª dosis combinada SRPV entre los 2 y 4 años",
+      "SRP a los 6 meses, varicela a los 12 meses y SRPV a los 12 años",
+      "SRP a los 15 meses, varicela a los 6 años y SRPV a los 14 años",
+      "Ambas dosis de SRPV se administran juntas a los 12 y 18 meses"
+    ],
+    "correctIndex": 0,
+    "explanation": "El calendario 2026 de la Comunitat Valenciana fija la 1.ª dosis de triple vírica (SRP) a los 12 meses, la 1.ª de varicela a los 15 meses y adelanta la 2.ª dosis combinada tetravírica (SRPV: sarampión, rubéola, parotiditis y varicela) a los 2-4 años."
+  },
+  {
+    "id": "q_v5_t14_04",
+    "topicId": 14,
+    "updatedOfficial": true,
+    "source": "DOGV Resolución 13/03/2026 y 06/10/2026 · Vacunación CV 2026",
+    "question": "¿Cuál es la franja de edad y la vía preferente para la vacunación antigripal infantil sistemática en la Comunitat Valenciana según la actualización de 2026?",
+    "options": [
+      "Solo niños de 6 a 23 meses por vía intramuscular",
+      "Niños de 6 a 71 meses (hasta los 6 años): inactivada IM de 6-23 meses y preferentemente intranasal atenuada de 24 a 71 meses",
+      "Niños de 12 a 59 meses exclusivamente por vía subcutánea",
+      "Únicamente menores con patología crónica respiratoria"
+    ],
+    "correctIndex": 1,
+    "explanation": "En 2026 la Conselleria de Sanidad amplió la vacunación antigripal infantil sistemática hasta los 71 meses (6 años): de 6 a 23 meses se usa vacuna inactivada intramuscular y de 24 a 71 meses preferentemente la vacuna intranasal de virus vivos atenuados."
+  },
+  {
+    "id": "q_v5_t14_05",
+    "topicId": 14,
+    "updatedOfficial": true,
+    "source": "DOGV Resolución 06/10/2026 (2026/31964) · Vacunación CV 2026",
+    "question": "Respecto a la vacunación frente al Virus del Papiloma Humano (VPH) en la Comunitat Valenciana tras la Resolución de octubre de 2026, señale la opción CORRECTA:",
+    "options": [
+      "Sigue siendo exclusiva para chicas en pauta de tres dosis a los 14 años",
+      "Se administra 1 dosis a niños y niñas a los 12 años, con captación activa a varones nacidos entre 2001 y 2010 y rescate a mujeres no vacunadas hasta los 25 años",
+      "Requiere obligatoriamente 2 dosis a los 12 años para todos los adolescentes inmunocompetentes",
+      "Se ha retirado la captación en varones mayores de 14 años"
+    ],
+    "correctIndex": 1,
+    "explanation": "El calendario CV 2026 consolida la pauta de 1 dosis universal frente a VPH a los 12 años (niños y niñas) y amplía en octubre de 2026 la captación a varones nacidos entre 2001 y 2010 y el rescate en mujeres no vacunadas hasta los 25 años."
+  },
+  {
+    "id": "q_v5_t14_06",
+    "topicId": 14,
+    "updatedOfficial": true,
+    "source": "DOGV Resolución 13/03/2026 y 06/10/2026 · Vacunación CV 2026",
+    "question": "¿A qué grupos de adultos incluye la Comunitat Valenciana en 2026 para la vacunación frente al Virus Respiratorio Sincitial (VRS)?",
+    "options": [
+      "A toda la población general a partir de los 50 años sin excepciones",
+      "A personas de 60 o más años institucionalizadas en residencias de mayores y personas ≥18 años con condiciones de muy alto riesgo",
+      "Solo a lactantes menores de 6 meses; no existe indicación en adultos",
+      "Exclusivamente a profesionales sanitarios de atención primaria"
+    ],
+    "correctIndex": 1,
+    "explanation": "Además de la inmunización con anticuerpo monoclonal en lactantes, la CV incorpora en 2026 la vacunación frente a VRS en personas ≥60 años en residencias de mayores y en adultos ≥18 años de muy alto riesgo, sin revacunación por el momento hasta nueva evidencia científica."
+  },
+  {
+    "id": "q_v5_t14_07",
+    "topicId": 14,
+    "updatedOfficial": true,
+    "source": "DOGV Resolución 06/10/2026 (2026/31964) · Vacunación CV 2026",
+    "question": "¿Cuál de las siguientes condiciones se considera de MUY ALTO RIESGO para recibir la vacuna frente a VRS en personas ≥18 años según la Resolución de la Conselleria de Sanidad de 2026?",
+    "options": [
+      "Hipertensión arterial esencial controlada con dieta",
+      "Trasplante de progenitores hematopoyéticos (TPH) o terapia CAR-T, trasplante de órgano sólido, cáncer hematológico activo, VIH con CD4 <200/µL o diálisis crónica",
+      "Rinitis alérgica estacional leve",
+      "Mioma uterino asintomático"
+    ],
+    "correctIndex": 1,
+    "explanation": "La Resolución DOGV 2026 detalla entre las condiciones de muy alto riesgo para vacunación frente a VRS en ≥18 años: TPH/CAR-T, trasplante de órgano sólido o en lista de espera, cáncer hematológico activo o en los últimos 6 meses, errores innatos de la inmunidad, VIH con CD4 <200/µL y diálisis crónica (hemodiálisis o peritoneal)."
+  },
+  {
+    "id": "q_v5_t14_08",
+    "topicId": 14,
+    "updatedOfficial": true,
+    "source": "DOGV Decreto 99/2024 · Sistema de Información Vacunal (SIV)",
+    "question": "Conforme al Decreto 99/2024 del Consell citado en las resoluciones vacunales de 2026, ¿dónde deben registrarse obligatoriamente y en tiempo real todas las dosis vacunales administradas en la Comunitat Valenciana?",
+    "options": [
+      "Exclusivamente en la cartilla de papel que conserva el paciente",
+      "En el Sistema de Información Vacunal (SIV) de la Conselleria de Sanidad",
+      "En un libro de actas mensual remitido al Ministerio de Interior",
+      "No es obligatorio registrar las vacunas administradas en centros privados"
+    ],
+    "correctIndex": 1,
+    "explanation": "El Decreto 99/2024 regula el Sistema de Información Vacunal (SIV) de la Comunitat Valenciana y establece el registro obligatorio y actualizado en tiempo real de todas las vacunaciones e inmunizaciones administradas."
+  },
+  {
+    "id": "q_v5_t14_09",
+    "topicId": 14,
+    "updatedOfficial": true,
+    "source": "DOGV Resolución 13/03/2026 · Vacunación CV 2026",
+    "question": "En el Calendario de Vacunación a lo largo de toda la vida de la Comunitat Valenciana 2026, ¿a qué edades sistemáticas se administra la vacuna frente a Herpes Zóster (HZ/su) en adultos sanos?",
+    "options": [
+      "A los 50 y 60 años",
+      "A los 65 y 80 años (pauta de 2 dosis separadas al menos 2 meses)",
+      "Una sola dosis única a los 70 años",
+      "Únicamente a los 85 años con vacuna de virus vivos atenuados"
+    ],
+    "correctIndex": 1,
+    "explanation": "La vacunación sistemática frente a herpes zóster en la Comunitat Valenciana se realiza con vacuna recombinante adyuvada (HZ/su, 2 dosis separadas 2 meses) en las cohortes de 65 y 80 años, además de personas ≥18 años de grupos de riesgo."
+  },
+  {
+    "id": "q_v5_t14_10",
+    "topicId": 14,
+    "updatedOfficial": true,
+    "source": "DOGV Resolución 13/03/2026 · Vacunación CV 2026",
+    "question": "En el calendario infantil sistemático de la Comunitat Valenciana 2026, ¿qué vacuna se administra de forma sistemática por vía oral en el primer semestre de vida?",
+    "options": [
+      "Vacuna frente a rotavirus (a partir de las 6 semanas / 2 y 4 meses según preparado)",
+      "Vacuna hexavalente DTPa-VPI-Hib-VHB",
+      "Vacuna antineumocócica conjugada",
+      "Vacuna frente a meningococo B"
+    ],
+    "correctIndex": 0,
+    "explanation": "La vacuna sistemática frente a rotavirus (incorporada al calendario infantil CV) es una vacuna de virus vivos atenuados de administración exclusivamente ORAL en los primeros meses de vida."
+  },
+  {
+    "id": "q_v5_t14_11",
+    "topicId": 14,
+    "updatedOfficial": true,
+    "source": "DOGV Resolución 13/03/2026 · Vacunación CV 2026",
+    "question": "Respecto a la vacunación frente a tosferina (dTpa) durante el embarazo en la Comunitat Valenciana, ¿en qué momento de la gestación debe administrarse?",
+    "options": [
+      "En el primer trimestre (semanas 8 a 12) únicamente en el primer embarazo",
+      "A partir de la semana 27 de gestación (preferentemente semanas 27-28) en CADA embarazo",
+      "Tras el parto en la consulta de puerperio",
+      "Solo si la gestante no tiene anticuerpos previos frente a tétanos"
+    ],
+    "correctIndex": 1,
+    "explanation": "Para maximizar la transferencia transplacentaria de anticuerpos protectores al recién nacido, la vacuna dTpa se administra a partir de la semana 27 de gestación (idealmente semanas 27-28) en cada embarazo, con independencia de vacunaciones previas."
+  },
+  {
+    "id": "q_v5_t14_12",
+    "topicId": 14,
+    "updatedOfficial": true,
+    "source": "DOGV Resolución 13/03/2026 · Vacunación CV 2026",
+    "question": "En cuanto a la cadena de frío y conservación general de las vacunas sistemáticas en los puntos de vacunación de la Conselleria de Sanidad, ¿cuál es el rango térmico estándar de almacenamiento en frigorífico?",
+    "options": [
+      "Entre -18 °C y -10 °C para todas las vacunas",
+      "Entre +2 °C y +8 °C, evitando siempre la congelación de las vacunas adsorbidas",
+      "Entre +10 °C y +15 °C en zona seca",
+      "Temperatura ambiente hasta 25 °C"
+    ],
+    "correctIndex": 1,
+    "explanation": "El rango general de conservación de la cadena de frío vacunal es de +2 °C a +8 °C (con control diario de temperaturas máxima y mínima); la congelación inactiva vacunas adsorbidas en sales de aluminio y debe evitarse estrictamente."
+  },
+  {
+    "id": "q_v5_t29_01",
+    "topicId": 29,
+    "updatedOfficial": true,
+    "source": "Guías ERC 2025 Oficiales (SVB en español)",
+    "question": "Según las Guías Oficiales del European Resuscitation Council (ERC) 2025 de Soporte Vital Básico (SVB), ¿qué debe hacerse INMEDIATAMENTE al comprobar que una persona adulta no responde?",
+    "options": [
+      "Abrir la vía aérea, comprobar la respiración durante 10 segundos y solo después llamar al 112",
+      "Llamar de inmediato al 112 (poniendo el altavoz si estás solo) ANTES de confirmar si respira con normalidad, valorando la respiración con ayuda del operador",
+      "Administrar 5 ventilaciones de rescate antes de alertar al 112",
+      "Trasladar primero a la víctima a la cama o al pasillo"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cambio clave de las Guías ERC 2025: se simplifica el algoritmo en 3 pasos ('Compruebe, Llame, RCP') y se indica llamar al 112 inmediatamente ante cualquier víctima que no responde, SIN esperar a valorar la respiración (el operador guía la valoración de respiración y el inicio de RCP)."
+  },
+  {
+    "id": "q_v5_t29_02",
+    "topicId": 29,
+    "updatedOfficial": true,
+    "source": "Guías ERC 2025 Oficiales (SVB en español)",
+    "question": "Según las Guías ERC 2025, si un paciente sufre una parada cardiorrespiratoria estando en una cama hospitalaria, ¿qué se recomienda respecto a trasladarlo al suelo para realizar las compresiones torácicas?",
+    "options": [
+      "Es obligatorio bajarlo siempre al suelo antes de iniciar las compresiones",
+      "NO se recomienda trasladar al paciente de la cama al suelo; debe realizarse la RCP en la cama compensando la flexibilidad del colchón con mayor profundidad de compresión (activando modo RCP si la cama dispone de él)",
+      "Se deben reducir las compresiones a 60 por minuto en la cama",
+      "Solo se realizan ventilaciones sin compresiones hasta que llegue una tabla rígida"
+    ],
+    "correctIndex": 1,
+    "explanation": "Las Guías ERC 2025 recomiendan expresamente NO mover al paciente de la cama al suelo (retrasa la RCP y supone riesgo de lesión para paciente y reanimadores); se inicia la RCP en la cama aumentando el esfuerzo/profundidad para compensar el hundimiento del colchón."
+  },
+  {
+    "id": "q_v5_t29_03",
+    "topicId": 29,
+    "updatedOfficial": true,
+    "source": "Guías ERC 2025 Oficiales (SVB en español)",
+    "question": "En las Guías ERC 2025 de SVB en adultos, ¿qué parámetros de calidad deben cumplir las compresiones torácicas y cuál es la relación compresiones:ventilaciones?",
+    "options": [
+      "Frecuencia 80-100/min, profundidad 3-4 cm, relación 15:2",
+      "Frecuencia 100-120/min, profundidad 5-6 cm, permitiendo reexpansión torácica completa, relación 30:2",
+      "Frecuencia 120-140/min, profundidad 7-8 cm, relación 30:1",
+      "Frecuencia 60-80/min, profundidad 4-5 cm, relación 15:1"
+    ],
+    "correctIndex": 1,
+    "explanation": "ERC 2025 mantiene la relación 30:2 (30 compresiones por 2 ventilaciones en reanimadores entrenados), con una frecuencia de 100 a 120 compresiones/minuto y profundidad de 5 a 6 cm en el centro del tórax permitiendo la descompresión completa."
+  },
+  {
+    "id": "q_v5_t29_04",
+    "topicId": 29,
+    "updatedOfficial": true,
+    "source": "Guías ERC 2025 Oficiales (SVB en español)",
+    "question": "Respecto a la respiración agónica ('gasping') y las convulsiones breves al inicio de una parada cardíaca, ¿qué advierten las Guías ERC 2025?",
+    "options": [
+      "Indican que el paciente está respirando bien y descartan la parada cardíaca",
+      "Aparecen en un 30-60 % de las paradas cardíacas iniciales y deben interpretarse como signos de parada cardíaca, iniciando RCP de inmediato",
+      "Requieren esperar 2 minutos para ver si remiten espontáneamente antes de llamar al 112",
+      "Son exclusivas de las paradas por ahogamiento"
+    ],
+    "correctIndex": 1,
+    "explanation": "Las Guías ERC 2025 subrayan que las boqueadas agónicas ('gasping') o sacudidas convulsivas breves ocurren al inicio del 30-60 % de las paradas cardíacas; NO son respiración normal y obligan a iniciar RCP sin demora."
+  },
+  {
+    "id": "q_v5_t29_05",
+    "topicId": 29,
+    "updatedOfficial": true,
+    "source": "Guías ERC 2025 Oficiales (SVB en español)",
+    "question": "Según las Guías ERC 2025, ¿qué cambios se establecen respecto a las antiguas modificaciones de RCP por COVID-19 y respecto a los pacientes con obesidad?",
+    "options": [
+      "Se mantienen obligatorias todas las modificaciones COVID-19 y en pacientes obesos se hace relación 15:2",
+      "Se retiran las modificaciones específicas de COVID-19 (aplicando precauciones estándar) y en pacientes con obesidad se realiza la RCP estándar 30:2",
+      "En pacientes con obesidad está contraindicado el uso del DEA",
+      "No deben realizarse compresiones torácicas en pacientes con IMC >35"
+    ],
+    "correctIndex": 1,
+    "explanation": "ERC 2025 elimina las modificaciones excepcionales de la pandemia COVID-19 (siguiendo precauciones estándar de control de infecciones) y confirma que en víctimas con obesidad se aplica el protocolo estándar de RCP (30:2 y DEA sin modificaciones)."
+  },
+  {
+    "id": "q_v5_t29_06",
+    "topicId": 29,
+    "updatedOfficial": true,
+    "source": "Guías ERC 2025 Oficiales (Primeros Auxilios en español)",
+    "question": "En las Guías ERC 2025 de Primeros Auxilios, ¿cuál es el rango objetivo de saturación de oxígeno (SpO₂) en la mayoría de pacientes agudos y cuál en pacientes con EPOC con riesgo de hipercapnia?",
+    "options": [
+      "100 % en todos los pacientes sin distinción",
+      "94-98 % en la mayoría de pacientes y 88-92 % en EPOC; pero ante hipoxemia potencialmente mortal (<88 %) se administra oxígeno a alto flujo incluso en EPOC",
+      "85-90 % en población general y 75-80 % en EPOC",
+      "90-92 % en población general y 98-100 % en EPOC"
+    ],
+    "correctIndex": 1,
+    "explanation": "Las Guías ERC 2025 de Primeros Auxilios fijan objetivos de SpO₂ de 94-98 % en general y 88-92 % en EPOC con riesgo de hipercapnia, puntualizando expresamente que si la hipoxemia amenaza la vida (<88 %) debe administrarse oxígeno al máximo flujo incluso en pacientes con EPOC."
+  },
+  {
+    "id": "q_v5_t29_07",
+    "topicId": 29,
+    "updatedOfficial": true,
+    "source": "Guías ERC 2025 Oficiales (Primeros Auxilios en español)",
+    "question": "Según las Guías ERC 2025 de Primeros Auxilios, ante una reacción anafiláctica grave en un adulto, ¿cuál es la dosis, la vía y el intervalo de repetición de la adrenalina si no hay mejoría?",
+    "options": [
+      "0,15 mg por vía subcutánea en abdomen, repetir a los 30 minutos",
+      "0,5 mg por vía intramuscular en la cara anterolateral externa del muslo, pudiendo repetir a los 5 minutos si persisten síntomas",
+      "1 mg por vía oral disuelto en agua cada 15 minutos",
+      "0,3 mg inhalados mediante nebulizador únicamente"
+    ],
+    "correctIndex": 1,
+    "explanation": "ERC 2025 indica adrenalina intramuscular en cara anterolateral externa del muslo: 0,5 mg en adultos y adolescentes (>12 años), 0,3 mg en niños de 6-12 años y 0,15 mg en niños de 1-5 años (o dosis del autoinyector prescrito), repitiendo a los 5 minutos si no mejora."
+  },
+  {
+    "id": "q_v5_t29_08",
+    "topicId": 29,
+    "updatedOfficial": true,
+    "source": "Guías ERC 2025 Oficiales (Primeros Auxilios en español)",
+    "question": "Ante una persona consciente con hipoglucemia (<70 mg/dL) capaz de tragar con seguridad, ¿qué medida indican las Guías ERC 2025 de Primeros Auxilios?",
+    "options": [
+      "Administrar 15-20 g de glucosa oral (comprimidos o líquido azucarado) y reevaluar a los 15 minutos; nunca dar nada por boca si está inconsciente",
+      "Administrar 50 g de glucosa por boca incluso si está inconsciente",
+      "Inyectar insulina rápida subcutánea de inmediato",
+      "Dar solo agua sin azúcar y esperar 1 hora"
+    ],
+    "correctIndex": 0,
+    "explanation": "Las Guías ERC 2025 recomiendan administrar 15-20 g de glucosa oral (preferiblemente comprimidos de glucosa o bebida azucarada) en víctimas conscientes que puedan tragar, reevaluando a los 15 minutos y repitiendo si persiste; la vía oral está contraindicada en inconscientes por riesgo de aspiración."
+  },
+  {
+    "id": "q_v5_t29_09",
+    "topicId": 29,
+    "updatedOfficial": true,
+    "source": "Guías ERC 2025 Oficiales (Primeros Auxilios en español)",
+    "question": "Según las Guías ERC 2025 de Primeros Auxilios, ¿cómo debe conservarse y prepararse una parte corporal amputada para su traslado hospitalario?",
+    "options": [
+      "Sumergirla directamente en agua con hielo picado o alcohol",
+      "Envolverla en gasa estéril húmeda (suero fisiológico), introducirla en una bolsa impermeable sellada y colocar esa bolsa dentro de otra con agua y hielo (sin contacto directo con el hielo), etiquetada con nombre y hora",
+      "Congelarla en hielo seco a -20 °C",
+      "Dejarla al aire sin envolver en una caja seca"
+    ],
+    "correctIndex": 1,
+    "explanation": "El contacto directo con el hielo produce lesión por congelación e impide el reimplante. ERC 2025 indica: envolver en gasa estéril humedecida, meter en bolsa estanca sellada y colocar esta dentro de una segunda bolsa con hielo y agua, rotulando nombre de la víctima y hora de la amputación."
+  },
+  {
+    "id": "q_v5_t29_10",
+    "topicId": 29,
+    "updatedOfficial": true,
+    "source": "Guías ERC 2025 Oficiales (Primeros Auxilios en español)",
+    "question": "Ante un golpe de calor clásico o por esfuerzo (temperatura corporal >40 °C con alteración neurológica), ¿qué principio prioritario establecen las Guías ERC 2025 de Primeros Auxilios?",
+    "options": [
+      "Trasladar primero de inmediato al hospital antes de iniciar cualquier enfriamiento",
+      "'Enfriar primero, trasladar después': iniciar enfriamiento rápido inmediato (idealmente inmersión en agua fría 1-26 °C hasta bajar de 39 °C o 15 minutos)",
+      "Administrar antipiréticos orales (paracetamol) y abrigar al paciente para evitar escalofríos",
+      "Aplicar compresas de alcohol sobre el tórax exclusivamente"
+    ],
+    "correctIndex": 1,
+    "explanation": "En el golpe de calor el daño multiorgánico depende del tiempo por encima de 40 °C; ERC 2025 fija la regla 'enfriar primero, trasladar después' mediante inmersión en agua fría (1-26 °C) o enfriamiento evaporativo agresivo hasta <39 °C."
+  },
+  {
+    "id": "q_v5_t29_11",
+    "topicId": 29,
+    "updatedOfficial": true,
+    "source": "Guías ERC 2025 Oficiales (SVB / Primeros Auxilios en español)",
+    "question": "En una víctima de ahogamiento que no responde y no respira con normalidad tras ser rescatada del agua, ¿con qué maniobra específica recomiendan iniciar la RCP los reanimadores entrenados según ERC 2025?",
+    "options": [
+      "Con maniobra de Heimlich abdominal para vaciar los pulmones de agua",
+      "Con 5 ventilaciones de rescate iniciales antes de continuar con la RCP estándar 30:2",
+      "Únicamente compresiones sin ventilaciones durante los primeros 10 minutos",
+      "Colocando a la víctima boca abajo y golpeando la espalda"
+    ],
+    "correctIndex": 1,
+    "explanation": "Debido a que la causa primaria de la parada por ahogamiento es la hipoxia, las Guías ERC 2025 recomiendan que el personal entrenado administre 5 ventilaciones de rescate iniciales y continúe con RCP estándar (30:2), desaconsejando maniobras para 'sacar agua' de los pulmones."
+  },
+  {
+    "id": "q_v5_t29_12",
+    "topicId": 29,
+    "updatedOfficial": true,
+    "source": "Guías ERC 2025 Oficiales (Primeros Auxilios en español)",
+    "question": "Según las Guías ERC 2025 de Primeros Auxilios, ¿qué actuación está INDICADA ante una mordedura de víbora europea y qué medidas están CONTRAINDICADAS?",
+    "options": [
+      "Realizar incisión en cruz y succionar el veneno con la boca",
+      "Colocar un torniquete apretado proximal y aplicar hielo directo sobre la mordedura",
+      "Tranquilizar, inmovilizar la extremidad afectada, retirar anillos/relojes y trasladar a urgencias; NO aplicar torniquete, hielo, incisiones ni succión",
+      "Cauterizar la herida y hacer caminar rápido al paciente para activar la circulación"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ante mordedura de víbora europea, ERC 2025 indica mantener en reposo e inmovilizada la extremidad, retirar objetos constrictivos (anillos/pulseras) por el edema y trasladar a urgencias; están expresamente contraindicados torniquetes, hielo local, incisiones y succión."
+  },
+  {
+    "id": "q_v5_t21_01",
+    "topicId": 21,
+    "updatedOfficial": true,
+    "source": "Guía Rápida GNEAUPP / SNS 2024 Prevención de LPP",
+    "question": "Según la Guía Rápida de Prevención de Lesiones por Presión (GNEAUPP / SNS 2024), ¿en qué plazo debe realizarse la valoración inicial del riesgo (escala Braden) tras el ingreso y con qué periodicidad se reevalúa según el nivel de riesgo?",
+    "options": [
+      "En las primeras 72 horas; reevaluación mensual en todos los casos",
+      "En las primeras 24 horas (idealmente <8 horas); reevaluación cada 24 h en riesgo alto, cada 72 h en riesgo moderado y cada 7 días en riesgo bajo",
+      "Solo cuando aparezca un eritema categoría I",
+      "Cada 12 horas en todos los pacientes independientemente del riesgo"
+    ],
+    "correctIndex": 1,
+    "explanation": "La Guía Rápida GNEAUPP 2024 establece realizar la valoración del riesgo (Braden) dentro de las primeras 24 h (idealmente <8 h) y ante cualquier cambio clínico, reevaluando cada 24 h (riesgo alto), cada 72 h (riesgo moderado) y cada 7 días (riesgo bajo)."
+  },
+  {
+    "id": "q_v5_t21_02",
+    "topicId": 21,
+    "updatedOfficial": true,
+    "source": "Guía Rápida GNEAUPP / SNS 2024 Prevención de LPP",
+    "question": "Conforme a la Guía GNEAUPP / SNS 2024, ¿con qué frecuencia mínima debe inspeccionarse la piel bajo y alrededor de dispositivos clínicos (sondas, mascarillas, férulas, catéteres) en pacientes con riesgo de LPP?",
+    "options": [
+      "Una vez a la semana durante el cambio de sábanas",
+      "Al menos cada 12 horas (dos veces al día), además de la inspección general diaria",
+      "Únicamente cuando el paciente refiera dolor intenso",
+      "Cada 72 horas coincidiendo con el cambio de dispositivo"
+    ],
+    "correctIndex": 1,
+    "explanation": "Para prevenir lesiones por presión relacionadas con dispositivos clínicos, la Guía GNEAUPP 2024 recomienda inspeccionar la piel bajo y alrededor de los dispositivos al menos dos veces al día (cada 12 horas), y más frecuentemente en pacientes con edema o riesgo muy alto."
+  },
+  {
+    "id": "q_v5_t21_03",
+    "topicId": 21,
+    "updatedOfficial": true,
+    "source": "Guía Rápida GNEAUPP / SNS 2024 Prevención de LPP",
+    "question": "Según la Guía GNEAUPP / SNS 2024, ¿qué ángulo máximo se recomienda tanto para la elevación del cabecero de la cama como para la inclinación en decúbito lateral a fin de minimizar presión y cizallamiento?",
+    "options": [
+      "Máximo 30° en elevación del cabecero y máximo 30° en inclinación lateral",
+      "60° en cabecero y 90° en decúbito lateral estricto",
+      "45° en cabecero y 90° en lateral",
+      "0° en todos los pacientes encamados sin excepción"
+    ],
+    "correctIndex": 0,
+    "explanation": "Elevar el cabecero por encima de 30° favorece el deslizamiento y las fuerzas de cizallamiento sobre el sacro, y un lateral de 90° concentra presión directa sobre el trocánter mayor. Por ello GNEAUPP 2024 recomienda no superar los 30° en ambos casos (salvo contraindicación clínica como nutrición enteral o disnea)."
+  },
+  {
+    "id": "q_v5_t21_04",
+    "topicId": 21,
+    "updatedOfficial": true,
+    "source": "Guía Rápida GNEAUPP / SNS 2024 Prevención de LPP",
+    "question": "Respecto a la frecuencia orientativa de los cambios posturales en la Guía GNEAUPP / SNS 2024, señale la afirmación CORRECTA:",
+    "options": [
+      "Cada 2 horas en cama estándar, pudiendo espaciarse hasta cada 4 horas con SEMP adecuada; en sedestación, cada 1 hora si es dependiente o microcambios cada 15 minutos si es autónomo",
+      "Si el paciente dispone de colchón antiescaras (SEMP) ya no necesita cambios posturales",
+      "Cada 6 horas en cama estándar y cada 4 horas en sillón",
+      "Cada 30 minutos durante toda la noche en todos los pacientes"
+    ],
+    "correctIndex": 0,
+    "explanation": "La Guía GNEAUPP 2024 indica cambios posturales individualizados cada 2 h en superficie estándar y hasta cada 4 h si dispone de Superficie Especial para el Manejo de la Presión (SEMP, que nunca sustituye los cambios posturales); en sedestación cada 1 h en pacientes dependientes y descargas de peso cada 15 min si colabora."
+  },
+  {
+    "id": "q_v5_t21_05",
+    "topicId": 21,
+    "updatedOfficial": true,
+    "source": "Guía Rápida GNEAUPP / SNS 2024 Prevención de LPP",
+    "question": "¿Cómo deben descargarse correctamente los talones en un paciente encamado de riesgo según la Guía GNEAUPP / SNS 2024?",
+    "options": [
+      "Colocando un flotador tipo rosco bajo el talón y dejando la rodilla en hiperextensión",
+      "Apoyando la almohada o dispositivo a lo largo de la pantorrilla (nunca presionando el tendón de Aquiles ni el hueco poplíteo), dejando el talón flotando libre y la rodilla en ligera flexión de 5-10°",
+      "Aplicando un vendaje compresivo elástico circular alrededor del tobillo",
+      "Colocando una bolsa de agua caliente debajo del talón"
+    ],
+    "correctIndex": 1,
+    "explanation": "GNEAUPP 2024 recomienda elevar el talón en descarga total apoyando la pantorrilla (evitando presión sobre el tendón de Aquiles y el hueco poplíteo) con flexión de rodilla de 5-10°; están contraindicados los dispositivos tipo rosco/flotador. Además, los apósitos de espuma de poliuretano reducen hasta 13 veces el riesgo de LPP en talón (levantándolos a diario para inspeccionar, máx. 72 h)."
+  },
+  {
+    "id": "q_v5_t21_06",
+    "topicId": 21,
+    "updatedOfficial": true,
+    "source": "Guía Rápida GNEAUPP / SNS 2024 Prevención de LPP",
+    "question": "Respecto al uso de cremas barrera de óxido de zinc (≥10 %) frente a películas barrera no irritantes (PBNI) para prevenir lesiones asociadas a la humedad (LESCAH), ¿qué señala la Guía GNEAUPP 2024?",
+    "options": [
+      "La pasta de óxido de zinc se aplica sobre heridas abiertas y se retira frotando con agua y jabón",
+      "El óxido de zinc (≥10 %) se aplica en capa fina solo sobre piel íntegra, se retira con sustancia oleosa (nunca agua) y se contraindica si hay sospecha de infección; las PBNI sí pueden usarse en piel dañada",
+      "Las películas barrera no irritantes (PBNI) están prohibidas en piel eritematosa",
+      "Ambos productos deben masajearse enérgicamente sobre el sacro"
+    ],
+    "correctIndex": 1,
+    "explanation": "Detalle técnico muy preguntable de la Guía GNEAUPP 2024: el óxido de zinc (≥10 %) se reserva a piel íntegra (contraindicado si se sospecha infección fúngica/bacteriana porque impide visualizar la piel) y se retira con productos oleosos (nunca frotando con agua); las PBNI permiten ver la piel y se pueden aplicar sobre piel dañada."
+  },
+  {
+    "id": "q_v5_t21_07",
+    "topicId": 21,
+    "updatedOfficial": true,
+    "source": "Guía Rápida GNEAUPP / SNS 2024 Prevención de LPP",
+    "question": "¿En qué situación clínica advierte la Guía GNEAUPP 2024 que una Superficie Especial para el Manejo de la Presión (SEMP) dinámica está inicialmente CONTRAINDICADA?",
+    "options": [
+      "En pacientes ancianos con incontinencia urinaria",
+      "En pacientes con lesión medular grave o fractura vertebral inestable (requieren alineación y estabilidad de columna)",
+      "En pacientes con riesgo alto en la escala Braden",
+      "En pacientes ingresados en UCI por neumonía"
+    ],
+    "correctIndex": 1,
+    "explanation": "La Guía GNEAUPP 2024 señala que las SEMP dinámicas (de aire alternante) están inicialmente contraindicadas en lesiones medulares graves o inestabilidad vertebral por el movimiento cíclico de las celdas."
+  },
+  {
+    "id": "q_v5_t21_08",
+    "topicId": 21,
+    "updatedOfficial": true,
+    "source": "Guía Rápida GNEAUPP / SNS 2024 Prevención de LPP",
+    "question": "¿Qué aportes nutricionales orientativos recomienda la Guía GNEAUPP / SNS 2024 para pacientes adultos en riesgo o con lesiones por presión (sin contraindicación renal/médica)?",
+    "options": [
+      "15-20 kcal/kg/día y 0,5 g proteínas/kg/día",
+      "30-35 kcal/kg/día, 1,2-1,5 g proteínas/kg/día y ≈30 mL de agua/kg/día (valorando suplementación con arginina, zinc y antioxidantes en LPP ≥ Categoría II)",
+      "50-60 kcal/kg/día sin aporte proteico adicional",
+      "Restricción hídrica estricta a 500 mL/día para evitar humedad cutánea"
+    ],
+    "correctIndex": 1,
+    "explanation": "El soporte nutricional recomendado en la Guía GNEAUPP 2024 es de 30-35 kcal/kg/día, 1,2-1,5 g de proteínas/kg/día y ~30 mL de líquidos/kg/día (si no hay restricción médica), valorando suplementos enriquecidos en arginina, zinc y antioxidantes ante LPP de categoría II o superior."
+  },
+  {
+    "id": "q_v5_t12_01",
+    "topicId": 12,
+    "updatedOfficial": true,
+    "source": "DOGV Decreto 82/2020, art. 8 (Oficial)",
+    "question": "Según el artículo 8 del Decreto 82/2020 (Desarrollo Profesional, aplicable a TCAE — Subgrupo C2), ¿cuántas áreas de evaluación existen para el subgrupo C2 y cuáles son?",
+    "options": [
+      "4 áreas, incluyendo investigación obligatoria",
+      "3 áreas: Actividad profesional, Compromiso con la organización y Adquisición de conocimientos y docencia",
+      "2 áreas: Antigüedad y puntualidad",
+      "5 áreas idénticas a las del personal médico A1"
+    ],
+    "correctIndex": 1,
+    "explanation": "El art. 8 del Decreto 82/2020 establece 3 áreas de evaluación para los subgrupos C1, C2 (incluido TCAE) y Agrupaciones Profesionales: 1) Actividad profesional, 2) Compromiso con la organización y 3) Adquisición de conocimientos y docencia (en A1 y A2 son 4 áreas al desglosarse formación/docencia e investigación)."
+  },
+  {
+    "id": "q_v5_t12_02",
+    "topicId": 12,
+    "updatedOfficial": true,
+    "source": "DOGV Decreto 82/2020, art. 16 (Oficial)",
+    "question": "Según el Decreto 82/2020 del Consell, ¿cuántos créditos mínimos de evaluación se requieren para acceder sucesivamente a los Grados 1, 2, 3 y 4 de Desarrollo Profesional?",
+    "options": [
+      "25, 30, 35 y 40 créditos",
+      "50 créditos (Grado 1), 55 créditos (Grado 2), 60 créditos (Grado 3) y 65 créditos (Grado 4)",
+      "50 créditos en todos los grados",
+      "60, 70, 80 y 90 créditos"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tanto el Decreto 81/2020 como el Decreto 82/2020 fijan exactamente la misma escala progresiva de créditos mínimos por grado: 50 (G1), 55 (G2), 60 (G3) y 65 (G4)."
+  },
+  {
+    "id": "q_v5_t12_03",
+    "topicId": 12,
+    "updatedOfficial": true,
+    "source": "DOGV Decretos 81/2020 y 82/2020, art. 5.2 (Oficial)",
+    "question": "Conforme al artículo 5.2 de los Decretos 81/2020 y 82/2020, ¿puede el personal temporal (interino o sustituto) solicitar el reconocimiento económico de grado de carrera o desarrollo profesional?",
+    "options": [
+      "No, en ningún caso, solo el personal fijo con plaza en propiedad",
+      "Sí, el personal temporal con más de 5 años de servicios prestados puede solicitar el reconocimiento de grado a efectos retributivos",
+      "Sí, desde el primer día de contrato sin antigüedad mínima",
+      "Solo a partir de los 15 años de servicios prestados"
+    ],
+    "correctIndex": 1,
+    "explanation": "El art. 5.2 de ambos decretos reconoce al personal estatutario temporal que acredite más de 5 años de servicios prestados el derecho a solicitar el acceso/progresión y percibir el complemento retributivo correspondiente."
+  },
+  {
+    "id": "q_v5_t12_04",
+    "topicId": 12,
+    "updatedOfficial": true,
+    "source": "DOGV Decretos 81/2020 y 82/2020, arts. 10.2 / 11.2 (Oficial)",
+    "question": "¿Qué plazo de solicitud confiere efectos económicos retroactivos desde la fecha en que se reunieron los requisitos de acceso o progresión de grado según los Decretos 81/2020 y 82/2020?",
+    "options": [
+      "Dentro de los 3 meses siguientes a la fecha de cumplimiento de los requisitos",
+      "Dentro del año siguiente al cumplimiento",
+      "Dentro de los 15 días hábiles siguientes",
+      "Nunca existen efectos retroactivos bajo ninguna circunstancia"
+    ],
+    "correctIndex": 0,
+    "explanation": "Si la solicitud se presenta dentro de los 3 meses siguientes al cumplimiento de los requisitos, los efectos económicos se retrotraen al día 1 del mes siguiente a dicho cumplimiento (si se presenta después de esos 3 meses, los efectos son desde el día 1 del mes siguiente a la solicitud)."
+  },
+  {
+    "id": "q_v5_t12_05",
+    "topicId": 12,
+    "updatedOfficial": true,
+    "source": "DOGV Decretos 81/2020 y 82/2020, D.A. 5.ª (Oficial)",
+    "question": "Conforme a la Disposición Adicional Quinta de los Decretos 81/2020 y 82/2020, ¿cuál es el plazo máximo para resolver y notificar las solicitudes de carrera/desarrollo profesional y qué sentido tiene el silencio administrativo?",
+    "options": [
+      "6 meses y silencio estimatorio (positivo)",
+      "3 meses y silencio desestimatorio (negativo)",
+      "1 mes y silencio estimatorio (positivo)",
+      "12 meses y silencio desestimatorio (negativo)"
+    ],
+    "correctIndex": 1,
+    "explanation": "La Disposición Adicional 5.ª de ambos decretos fija un plazo máximo de resolución y notificación de 3 meses, transcurrido el cual sin resolución expresa la solicitud podrá entenderse desestimada (silencio administrativo negativo)."
+  },
+  {
+    "id": "q_v5_t12_06",
+    "topicId": 12,
+    "updatedOfficial": true,
+    "source": "DOGV Decretos 81/2020 y 82/2020, D.A. 1.ª (Oficial)",
+    "question": "Según la Disposición Adicional Primera de los Decretos 81/2020 y 82/2020, ¿hasta qué fecha se considera período exento de evaluación de méritos (computable solo por servicios prestados)?",
+    "options": [
+      "Hasta el 31 de diciembre de 2019",
+      "Hasta el 30 de junio de 2014",
+      "Hasta el 1 de enero de 2020",
+      "No existe ningún período exento de evaluación"
+    ],
+    "correctIndex": 1,
+    "explanation": "La Disposición Adicional 1.ª establece como período exento de evaluación el comprendido hasta el 30 de junio de 2014 (fecha de reactivación del sistema en la Generalitat), debiendo evaluarse los méritos a partir del 1 de julio de 2014."
+  },
+  {
+    "id": "q_v5_t12_07",
+    "topicId": 12,
+    "updatedOfficial": true,
+    "source": "DOGV Decreto 82/2020, art. 17 (Oficial)",
+    "question": "En el sistema de Desarrollo Profesional del Decreto 82/2020, ¿qué permite el procedimiento de acceso abreviado previsto en el artículo 17?",
+    "options": [
+      "Acceder directamente al Grado 4 sin haber prestado servicios previos",
+      "Reducir en un año el tiempo de permanencia exigido para progresar de grado cuando se supera una puntuación de excelencia en las áreas evaluadas",
+      "Cobrar el complemento sin solicitarlo",
+      "Convalidar los años trabajados en empresas privadas ajenas al SNS"
+    ],
+    "correctIndex": 1,
+    "explanation": "El art. 17 prevé el acceso/progresión abreviado que permite acortar el período mínimo de permanencia (en 1 año) a quienes alcancen la puntuación sobresaliente/excelencia exigida en los criterios de evaluación."
+  },
+  {
+    "id": "q_v5_t12_08",
+    "topicId": 12,
+    "updatedOfficial": true,
+    "source": "DOGV Decreto 81/2020, art. 4 (Oficial)",
+    "question": "¿Cuál es la correspondencia EXACTA de denominaciones de los 4 grados retribuidos en el Decreto 81/2020 (Carrera Profesional sanitaria universitaria)?",
+    "options": [
+      "Grado 1: Experto · Grado 2: Adjunto · Grado 3: Consultor · Grado 4: Referente",
+      "Grado 1: Adjunto/a · Grado 2: Experto/a · Grado 3: Referente · Grado 4: Consultor/a",
+      "Grado 1: Auxiliar · Grado 2: Técnico · Grado 3: Especialista · Grado 4: Jefe",
+      "Grado 1: Inicial · Grado 2: Medio · Grado 3: Avanzado · Grado 4: Superior"
+    ],
+    "correctIndex": 1,
+    "explanation": "Regla mnemotécnica A-E-R-C del art. 4 del Decreto 81/2020: Grado 1 Adjunto/a, Grado 2 Experto/a, Grado 3 Referente y Grado 4 Consultor/a. (Recuerda que en el Decreto 82/2020 de TCAE NO se usan estos nombres, solo G-0 a G-4)."
+  },
+  {
+    "id": "q_v5_t10_01",
+    "topicId": 10,
+    "updatedOfficial": true,
+    "source": "BOE RDL 5/2015 TREBEP, art. 7 (Oficial)",
+    "question": "Según el artículo 7 del RDL 5/2015 (TREBEP), ¿por qué normativa se rige el personal laboral al servicio de las Administraciones Públicas (como los/as TCAE del CHGUV)?",
+    "options": [
+      "Exclusivamente por el Estatuto de los Trabajadores sin aplicación del TREBEP",
+      "Además de por la legislación laboral y normas convencionalmente aplicables, por los preceptos del TREBEP que así lo dispongan; no obstante, en materia de permisos de nacimiento, adopción, lactancia, progenitor diferente de la madre biológica y violencia de género se rige por lo establecido en el TREBEP",
+      "Únicamente por la Ley 55/2003 del Estatuto Marco del personal estatutario",
+      "Por el Código Civil de forma directa y exclusiva"
+    ],
+    "correctIndex": 1,
+    "explanation": "El art. 7 del TREBEP (muy importante en el CHGUV donde la plaza es de personal laboral fijo) establece que el personal laboral se rige por la legislación laboral, convenios y los preceptos aplicables del TREBEP, rigiéndose expresamente por el TREBEP los permisos de nacimiento, adopción, lactancia, violencia de género/sexual y permiso parental."
+  },
+  {
+    "id": "q_v5_t10_02",
+    "topicId": 10,
+    "updatedOfficial": true,
+    "source": "BOE RDL 5/2015 TREBEP, art. 8 (Oficial)",
+    "question": "Conforme al artículo 8.2 del RDL 5/2015 (TREBEP), ¿en cuántas y cuáles clases se clasifican los empleados públicos?",
+    "options": [
+      "Tres clases: funcionarios, interinos y laborales",
+      "Cuatro clases: funcionarios de carrera, funcionarios interinos, personal laboral (fijo, por tiempo indefinido o temporal) y personal eventual",
+      "Cinco clases incluyendo expresamente al personal directivo profesional como quinta clase del art. 8.2",
+      "Dos clases: personal funcionario y personal estatutario"
+    ],
+    "correctIndex": 1,
+    "explanation": "El art. 8.2 del TREBEP enumera exactamente 4 clases de empleados públicos: a) Funcionarios de carrera, b) Funcionarios interinos, c) Personal laboral (fijo, indefinido o temporal) y d) Personal eventual. (El personal directivo profesional se regula aparte en el art. 13)."
+  },
+  {
+    "id": "q_v5_t10_03",
+    "topicId": 10,
+    "updatedOfficial": true,
+    "source": "BOE RDL 5/2015 TREBEP, art. 9.2 (Oficial)",
+    "question": "Según el artículo 9.2 del RDL 5/2015 (TREBEP), ¿qué funciones corresponden EXCLUSIVAMENTE a los funcionarios públicos?",
+    "options": [
+      "Todas las funciones asistenciales en hospitales públicos",
+      "El ejercicio de las funciones que impliquen la participación directa o indirecta en el ejercicio de las potestades públicas o en la salvaguardia de los intereses generales del Estado y de las Administraciones Públicas",
+      "Las funciones de mantenimiento, limpieza y hostelería hospitalaria",
+      "Las funciones de confianza y asesoramiento especial exclusivamente"
+    ],
+    "correctIndex": 1,
+    "explanation": "Literal del art. 9.2 TREBEP: en todo caso, el ejercicio de funciones que impliquen participación directa o indirecta en potestades públicas o en la salvaguardia de los intereses generales corresponde exclusivamente a los funcionarios públicos."
+  },
+  {
+    "id": "q_v5_t10_04",
+    "topicId": 10,
+    "updatedOfficial": true,
+    "source": "BOE RDL 5/2015 TREBEP, art. 10.1 (mod. Ley 20/2021) (Oficial)",
+    "question": "Conforme al artículo 10.1 del TREBEP (redacción vigente tras la Ley 20/2021), ¿cuáles son los plazos máximos para el nombramiento de funcionarios interinos por programas de carácter temporal y por exceso o acumulación de tareas?",
+    "options": [
+      "Programas temporales: máximo 3 años (ampliable 12 meses por ley); exceso o acumulación de tareas: máximo 9 meses dentro de un período de 18 meses",
+      "Programas temporales: máximo 1 año improrrogable; acumulación de tareas: máximo 6 meses en 12 meses",
+      "Programas temporales: máximo 5 años; acumulación de tareas: máximo 24 meses",
+      "No existen plazos máximos en el art. 10 del TREBEP"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tras la reforma de la Ley 20/2021 del art. 10.1 del TREBEP: c) programas temporales tienen una duración máxima de 3 años (ampliable hasta 12 meses más por leyes de Función Pública) y d) exceso o acumulación de tareas máximo 9 meses dentro de un período de 18 meses (antes eran 6 en 12)."
+  },
+  {
+    "id": "q_v5_t10_05",
+    "topicId": 10,
+    "updatedOfficial": true,
+    "source": "BOE RDL 5/2015 TREBEP, art. 10.4 (Oficial)",
+    "question": "Según el artículo 10.4 del TREBEP, cuando se nombra a un funcionario interino para cubrir una plaza vacante (art. 10.1.a), ¿cuál es el plazo máximo de permanencia antes de producirse el cese y la cobertura por funcionario de carrera?",
+    "options": [
+      "1 año desde el nombramiento",
+      "3 años desde la fecha del nombramiento (pudiendo permanecer únicamente si se publicó la convocatoria dentro de esos 3 años hasta su resolución)",
+      "5 años renovables indefinidamente",
+      "6 meses sin posibilidad de prórroga"
+    ],
+    "correctIndex": 1,
+    "explanation": "El art. 10.4 del TREBEP fija un límite máximo de 3 años desde el nombramiento interino en plaza vacante; transcurridos 3 años se produce el fin de la relación de interinidad y la vacante solo puede cubrirse por funcionario de carrera, salvo que el proceso selectivo quede desierto o esté ya convocado dentro del plazo."
+  },
+  {
+    "id": "q_v5_t10_06",
+    "topicId": 10,
+    "updatedOfficial": true,
+    "source": "BOE RDL 5/2015 TREBEP, art. 11 (Oficial)",
+    "question": "Según el artículo 11 del TREBEP, ¿qué modalidades de contratación puede revestir el personal laboral y cómo deben establecerse los criterios de puestos desempeñables por personal laboral?",
+    "options": [
+      "Solo puede ser fijo; los puestos se deciden libremente por el jefe de servicio",
+      "Puede ser fijo, por tiempo indefinido o temporal; las Leyes de Función Pública que se dicten en desarrollo del TREBEP establecerán los criterios para determinar los puestos que pueden desempeñarse por personal laboral",
+      "Solo existe personal laboral temporal y eventual",
+      "Se rige exclusivamente por nombramiento administrativo sin contrato de trabajo"
+    ],
+    "correctIndex": 1,
+    "explanation": "El art. 11.1 y 11.2 del TREBEP define al personal laboral como el que presta servicios retribuidos en virtud de contrato de trabajo formalizado por escrito (fijo, por tiempo indefinido o temporal), remitiendo a las Leyes de Función Pública los criterios para determinar qué puestos puede ocupar."
+  },
+  {
+    "id": "q_v5_t10_07",
+    "topicId": 10,
+    "updatedOfficial": true,
+    "source": "BOE RDL 5/2015 TREBEP, art. 13 (Oficial)",
+    "question": "Respecto al personal directivo profesional regulado en el artículo 13 del RDL 5/2015 (TREBEP), señale la respuesta CORRECTA:",
+    "options": [
+      "Su designación es libre sin atender a principios de mérito y capacidad",
+      "Está sujeto a evaluación con arreglo a criterios de eficacia, eficiencia, responsabilidad por su gestión y control de resultados, y la determinación de sus condiciones de empleo NO tendrá la consideración de materia objeto de negociación colectiva",
+      "Sus condiciones retributivas se negocian obligatoriamente en mesa sindical",
+      "Es una categoría obligatoria en todas las entidades locales menores"
+    ],
+    "correctIndex": 1,
+    "explanation": "Literal del art. 13 del TREBEP: la designación del personal directivo profesional atiende a mérito, capacidad e idoneidad, queda sujeto a evaluación por eficacia/eficiencia/resultados y la determinación de sus condiciones de empleo NO es materia objeto de negociación colectiva."
+  },
+  {
+    "id": "q_v5_t10_08",
+    "topicId": 10,
+    "updatedOfficial": true,
+    "source": "BOE RDL 5/2015 TREBEP, art. 2.3 (Oficial)",
+    "question": "Conforme al artículo 2.3 del RDL 5/2015 (TREBEP), ¿cómo se aplica el TREBEP al personal docente y al personal estatutario de los Servicios de Salud?",
+    "options": [
+      "No se les aplica nunca ninguna disposición del TREBEP",
+      "Se regirán por la legislación específica dictada por el Estado y las Comunidades Autónomas y por lo previsto en el TREBEP, con excepción del capítulo II del título III (salvo art. 20), y los artículos 22.3, 24 y 84",
+      "Se rigen exclusivamente por el Estatuto de los Trabajadores",
+      "El TREBEP deroga totalmente el Estatuto Marco"
+    ],
+    "correctIndex": 1,
+    "explanation": "El art. 2.3 del TREBEP dispone que el personal estatutario de los Servicios de Salud y el personal docente se rigen por su legislación específica (Estatuto Marco, etc.) y por el TREBEP, salvo las excepciones tasadas (Cap. II Título III excepto art. 20, y arts. 22.3, 24 y 84)."
+  },
+  {
+    "id": "q_v5_t03_01",
+    "topicId": 3,
+    "updatedOfficial": true,
+    "source": "BOP Valencia 29/09/2023 · II Plan de Igualdad CHGUV",
+    "question": "Según el II Plan de Igualdad del Consorcio Hospital General Universitario de València (BOP 29/09/2023), ¿cuál es su ámbito de aplicación y su período de vigencia?",
+    "options": [
+      "Solo aplica al personal laboral fijo y tiene una vigencia de 2 años",
+      "Aplica a todo el personal gestionado por el CHGUV cualquiera que sea su relación jurídica, plaza o puesto, con una vigencia de cuatro años (2023-2027)",
+      "Solo aplica al personal femenino del departamento y rige durante 10 años",
+      "Excluye al personal temporal e interino y dura 3 años"
+    ],
+    "correctIndex": 1,
+    "explanation": "El apartado 5 ('Ámbito de aplicación') y el Acta de aprobación del II Plan de Igualdad del CHGUV (BOP 29/09/2023) establecen expresamente que se aplica a TODO el personal gestionado por el CHGUV, con independencia de su relación jurídica, con una vigencia de 4 años (2023-2027)."
+  },
+  {
+    "id": "q_v5_t03_02",
+    "topicId": 3,
+    "updatedOfficial": true,
+    "source": "BOP Valencia 29/09/2023 · II Plan de Igualdad CHGUV",
+    "question": "¿En cuántas áreas de actuación se estructuran los objetivos, medidas e indicadores del II Plan de Igualdad del CHGUV (2023-2027)?",
+    "options": [
+      "4 áreas de actuación",
+      "10 áreas de actuación (desde integración transversal hasta política de comunicación y uso no sexista del lenguaje)",
+      "6 áreas de actuación",
+      "15 áreas de actuación"
+    ],
+    "correctIndex": 1,
+    "explanation": "El apartado 8 del II Plan de Igualdad del CHGUV se estructura exactamente en 10 áreas: 1) Integración transversal, 2) Selección y contratación, 3) Infrarrepresentación femenina, 4) Formación, 5) Investigación, 6) Retribuciones y brecha salarial, 7) Conciliación y corresponsabilidad, 8) Salud laboral, 9) Violencia de género/acoso sexual y por razón de sexo, y 10) Comunicación y lenguaje no sexista."
+  },
+  {
+    "id": "q_v5_t03_03",
+    "topicId": 3,
+    "updatedOfficial": true,
+    "source": "BOP Valencia 29/09/2023 · II Plan de Igualdad CHGUV",
+    "question": "¿Con arreglo a qué norma reglamentaria estatal se elaboró el diagnóstico de situación de la plantilla (datos desagregados por sexo) del II Plan de Igualdad del CHGUV?",
+    "options": [
+      "Real Decreto 901/2020, de 13 de octubre, por el que se regulan los planes de igualdad y su registro",
+      "Real Decreto 1030/2006 de Cartera de Servicios",
+      "Real Decreto 521/1987 de Estructura Hospitalaria",
+      "Decreto 81/2020 de Carrera Profesional"
+    ],
+    "correctIndex": 0,
+    "explanation": "El apartado 6 ('Metodología') del II Plan de Igualdad del CHGUV señala expresamente que el diagnóstico de la plantilla (con datos desagregados por sexo) se realizó conforme al Real Decreto 901/2020, de 13 de octubre, por el que se regulan los planes de igualdad y su registro."
+  },
+  {
+    "id": "q_v5_t03_04",
+    "topicId": 3,
+    "updatedOfficial": true,
+    "source": "DOGV Ley 1/2022 de Transparencia y Buen Gobierno CV (Oficial)",
+    "question": "Según la Ley 1/2022, de 13 de abril, de Transparencia y Buen Gobierno de la Comunitat Valenciana, ¿cuál es el plazo general máximo para resolver y notificar una solicitud de acceso a la información pública?",
+    "options": [
+      "10 días hábiles improrrogables",
+      "1 mes desde la recepción de la solicitud en el órgano competente (ampliable 1 mes más por volumen o complejidad)",
+      "3 meses con silencio administrativo positivo",
+      "6 meses desde la presentación"
+    ],
+    "correctIndex": 1,
+    "explanation": "En la Ley 1/2022 de Transparencia CV (art. 34), el plazo general máximo de resolución y notificación es de 1 mes desde la recepción por el órgano competente para resolver, ampliable por otro mes en caso de volumen o complejidad (previa comunicación al solicitante)."
+  },
+  {
+    "id": "q_v5_t03_05",
+    "topicId": 3,
+    "updatedOfficial": true,
+    "source": "DOGV Ley 1/2022 de Transparencia y Buen Gobierno CV (Oficial)",
+    "question": "Según el Título III de la Ley 1/2022 de Transparencia y Buen Gobierno de la Comunitat Valenciana, ¿qué órgano independiente resuelve las reclamaciones potestativas frente a resoluciones de acceso a la información pública en la CV?",
+    "options": [
+      "El Consell Jurídic Consultiu",
+      "El Consejo Valenciano de Transparencia",
+      "La Sindicatura de Comptes",
+      "La Agencia Valenciana de Evaluación y Prospectiva"
+    ],
+    "correctIndex": 1,
+    "explanation": "La Ley 1/2022 de la Comunitat Valenciana crea y regula el Consejo Valenciano de Transparencia como órgano garante independiente competente para resolver las reclamaciones en materia de derecho de acceso a la información pública."
+  },
+  {
+    "id": "q_v5_t03_06",
+    "topicId": 3,
+    "updatedOfficial": true,
+    "source": "Guía práctica para el diseño y realización de evaluaciones de políticas públicas · Cap. II (Ministerio Hacienda y Función Pública)",
+    "question": "Según la 'Guía práctica para el diseño y la realización de evaluaciones de políticas públicas' (Cap. II, bibliografía oficial CO/30/24), ¿cómo se clasifica la evaluación según el momento en que se realiza respecto a la ejecución de la política pública?",
+    "options": [
+      "Evaluación jurídica, contable y parlamentaria",
+      "Evaluación ex ante (previa), evaluación intermedia o concurrente (durante la ejecución) y evaluación ex post (final o posterior)",
+      "Evaluación primaria, secundaria y terciaria exclusivamente",
+      "Evaluación estructural y presupuestaria únicamente"
+    ],
+    "correctIndex": 1,
+    "explanation": "El Capítulo II de la Guía oficial del Ministerio de Hacienda y Función Pública distingue según el momento temporal: evaluación ex ante (antes de implantar la intervención), intermedia/concurrente (durante su desarrollo para corregir desviaciones) y ex post (al finalizar o tras un tiempo para valorar resultados e impacto)."
+  },
+  {
+    "id": "q_v5_t03_07",
+    "topicId": 3,
+    "updatedOfficial": true,
+    "source": "Guía práctica para el diseño y realización de evaluaciones de políticas públicas · Cap. II (Ministerio Hacienda y Función Pública)",
+    "question": "En la evaluación de políticas públicas (Guía oficial Ministerio de Hacienda, Cap. II), ¿qué diferencia existe entre los criterios de EFICACIA y EFICIENCIA?",
+    "options": [
+      "Son sinónimos exactos que miden únicamente el gasto presupuestario",
+      "La eficacia mide el grado de cumplimiento de los objetivos previstos, mientras que la eficiencia relaciona los resultados/productos alcanzados con los recursos empleados para obtenerlos",
+      "La eficiencia mide solo el impacto a largo plazo y la eficacia el coste por usuario",
+      "La eficacia evalúa la legalidad del gasto y la eficiencia la satisfacción ciudadana"
+    ],
+    "correctIndex": 1,
+    "explanation": "En evaluación de políticas públicas: eficacia = grado de consecución de los objetivos programados; eficiencia = relación entre resultados obtenidos y recursos (económicos, humanos, tiempo) invertidos; pertinencia = adecuación de los objetivos a las necesidades reales."
+  },
+  {
+    "id": "q_v5_t03_08",
+    "topicId": 3,
+    "updatedOfficial": true,
+    "source": "BOE LO 1/2004, Título Preliminar y Título I (Oficial)",
+    "question": "Según el Título I de la Ley Orgánica 1/2004, de Medidas de Protección Integral contra la Violencia de Género (bibliografía oficial CO/30/24), ¿en qué ámbitos se contemplan medidas de sensibilización, prevención y detección?",
+    "options": [
+      "Exclusivamente en el ámbito policial y judicial",
+      "En el ámbito educativo, en el ámbito de la publicidad y de los medios de comunicación, y en el ámbito sanitario (detección precoz y protocolos sanitarios)",
+      "Solo en el ámbito laboral privado",
+      "Únicamente mediante campañas televisivas anuales"
+    ],
+    "correctIndex": 1,
+    "explanation": "El Título I de la LO 1/2004 (arts. 3 a 16) desarrolla medidas de sensibilización, prevención y detección en tres grandes ámbitos: educativo (Cap. I), publicidad y medios de comunicación (Cap. II) y ámbito sanitario (Cap. III, art. 15: detección precoz y asistencia en el SNS)."
+  },
+  {
+    "id": "q_v5_t11_01",
+    "topicId": 11,
+    "updatedOfficial": true,
+    "source": "DOGV Decreto 22/2025, Disposición Adicional 2.ª (Oficial)",
+    "question": "Según la Disposición Adicional Segunda del Decreto 22/2025 (ROF de la Conselleria de Sanidad), ¿cuál de los siguientes entes del sector público instrumental está adscrito a la Conselleria de Sanidad?",
+    "options": [
+      "El Consorcio Hospital General Universitario de València (junto con el Consorcio Hospitalario Provincial de Castellón y 5 fundaciones de investigación/FOM)",
+      "Únicamente las fundaciones de investigación, quedando los consorcios hospitalarios fuera del sector público instrumental",
+      "Solo el Instituto Valenciano de Finanzas",
+      "Exclusivamente los hospitales comarcales privados"
+    ],
+    "correctIndex": 0,
+    "explanation": "La Disposición Adicional 2.ª del Decreto 22/2025 enumera 7 entes adscritos a la Conselleria de Sanidad: las fundaciones La Fe, INCLIVA, FISABIO, ISABIAL y FOM, el Consorcio Hospital General Universitario de Valencia y el Consorcio Hospitalario Provincial de Castellón."
+  },
+  {
+    "id": "q_v5_t11_02",
+    "topicId": 11,
+    "updatedOfficial": true,
+    "source": "DOGV Decreto 22/2025, art. 10 (Oficial)",
+    "question": "Según el artículo 10 del Decreto 22/2025, ¿a qué Dirección General se atribuyeron las competencias de seguimiento y control de conciertos y concesiones sanitarias (trasladadas en 2025 desde Gestión Económica)?",
+    "options": [
+      "Dirección General de Atención Primaria",
+      "Dirección General de Atención Hospitalaria",
+      "Dirección General de Salud Pública",
+      "Dirección General de Farmacia"
+    ],
+    "correctIndex": 1,
+    "explanation": "El Preámbulo y el art. 10 del Decreto 22/2025 atribuyen expresamente a la Dirección General de Atención Hospitalaria la gestión hospitalaria, urgencias intra y extrahospitalarias (salvo coordinación en emergencias/catástrofes) y el seguimiento y control de conciertos y concesiones."
+  },
+  {
+    "id": "q_v5_t11_03",
+    "topicId": 11,
+    "updatedOfficial": true,
+    "source": "DOGV Decreto 22/2025, art. 14.4 (Oficial)",
+    "question": "Conforme al artículo 14.4 del Decreto 22/2025, ¿qué órgano superior de la Conselleria de Sanidad promueve y coordina el cumplimiento de la normativa de protección de datos de carácter personal?",
+    "options": [
+      "La Dirección General de Farmacia",
+      "La Secretaría Autonómica de Planificación, Información y Transformación Digital",
+      "El Gabinete del conseller o consellera",
+      "La Dirección General de Salud Mental y Adicciones"
+    ],
+    "correctIndex": 1,
+    "explanation": "El art. 14.4 del Decreto 22/2025 asigna expresamente a la Secretaría Autonómica de Planificación, Información y Transformación Digital la promoción y coordinación del cumplimiento de la normativa de protección de datos en los tratamientos responsabilidad de la Conselleria."
+  },
+  {
+    "id": "q_v5_t11_04",
+    "topicId": 11,
+    "updatedOfficial": true,
+    "source": "DOGV Decreto 22/2025, art. 17.1 (Oficial)",
+    "question": "Según el artículo 17.1 del Decreto 22/2025, ¿qué órgano ejerce en la Conselleria de Sanidad la inspección sanitaria, la tramitación de responsabilidad patrimonial y la potestad disciplinaria (salvo separación del servicio)?",
+    "options": [
+      "La Subsecretaría",
+      "La Secretaría Autonómica de Sanidad",
+      "La Dirección General de Salud Pública",
+      "El Consejo de Dirección"
+    ],
+    "correctIndex": 0,
+    "explanation": "El art. 17.1 del Decreto 22/2025 atribuye a la Subsecretaría (bajo directa dependencia del conseller/a) la gestión de RRHH y económicos, la inspección sanitaria, los procedimientos de responsabilidad patrimonial y la potestad disciplinaria excepto cuando la sanción propuesta sea la separación del servicio."
+  },
+  {
+    "id": "q_v5_t11_05",
+    "topicId": 11,
+    "updatedOfficial": true,
+    "source": "DOGV Decreto 22/2025, art. 18 (Oficial)",
+    "question": "Conforme al artículo 18 del Decreto 22/2025, ¿qué Dirección General ostenta las competencias en prevención de riesgos laborales del personal de la Conselleria, docencia y formación, selección, provisión y dirección del personal sanitario?",
+    "options": [
+      "Dirección General de Salud Pública",
+      "Dirección General de Personal (dependiente de la Subsecretaría)",
+      "Dirección General de Información Sanitaria, Calidad y Evaluación",
+      "Dirección General de Atención Primaria"
+    ],
+    "correctIndex": 1,
+    "explanation": "El art. 18 del Decreto 22/2025 asigna a la Dirección General de Personal (adscrita a la Subsecretaría) la planificación de RRHH, docencia y formación, prevención de riesgos laborales del personal de la Conselleria, selección y provisión, relaciones sindicales, régimen disciplinario y dirección del personal sanitario."
+  },
+  {
+    "id": "q_v5_t11_06",
+    "topicId": 11,
+    "updatedOfficial": true,
+    "source": "DOGV Decreto 22/2025, art. 7 (Oficial)",
+    "question": "Según el artículo 7 del Decreto 22/2025, en caso de ausencia, vacante o enfermedad de la persona titular de una Dirección General, ¿quién ejerce temporalmente sus competencias?",
+    "options": [
+      "La persona titular de la Secretaría Autonómica o de la Subsecretaría a la que esté adscrita",
+      "El jefe de gabinete del conseller",
+      "La Dirección General de Personal en todos los casos",
+      "El conseller de Hacienda"
+    ],
+    "correctIndex": 0,
+    "explanation": "El art. 7.3 del Decreto 22/2025 dispone que en ausencia, vacante o enfermedad de una Dirección General sus competencias las ejerce temporalmente quien ostente la titularidad de la Secretaría Autonómica o de la Subsecretaría de la que dependa."
+  },
+  {
+    "id": "q_v5_t07_01",
+    "topicId": 7,
+    "updatedOfficial": true,
+    "source": "DOGV Estatutos Refundidos CHGUV (09/07/2024), art. 12 (Oficial)",
+    "question": "Según el artículo 12 de los Estatutos Refundidos del CHGUV (DOGV 09/07/2024), ¿cómo se distribuyen los 14 vocales del Consejo de Gobierno del Consorcio y cuál es la duración de su mandato?",
+    "options": [
+      "10 representantes de la Generalitat y 4 de la Diputación, mandato de 2 años",
+      "7 representantes de la Generalitat (designados por la Conselleria de Sanidad) y 7 de la Diputación Provincial de València, con mandato de 4 años reelegibles",
+      "14 representantes exclusivos de la Conselleria de Sanidad, mandato vitalicio",
+      "5 de la Generalitat, 5 de la Diputación y 4 del Ayuntamiento de València"
+    ],
+    "correctIndex": 1,
+    "explanation": "El art. 12 de los Estatutos del CHGUV fija una composición paritaria de 14 vocales (7 designados por la Conselleria de Sanidad y 7 por la Presidencia de la Diputación Provincial de València), con mandato de 4 años reelegible; la Dirección Gerencia asiste con voz pero sin voto."
+  },
+  {
+    "id": "q_v5_t07_02",
+    "topicId": 7,
+    "updatedOfficial": true,
+    "source": "DOGV Estatutos Refundidos CHGUV (09/07/2024), arts. 1 y 3 (Oficial)",
+    "question": "Conforme a los artículos 1 y 3 de los Estatutos Refundidos del CHGUV (DOGV 09/07/2024), ¿cuál es la naturaleza jurídica del Consorcio y a qué Administración queda adscrito?",
+    "options": [
+      "Sociedad mercantil privada adscrita a la Diputación de València",
+      "Entidad de derecho público, de naturaleza institucional y de base asociativa, con personalidad jurídica propia y diferenciada, adscrita a la Generalitat a través de la Conselleria de Sanidad",
+      "Fundación benéfica adscrita al Ayuntamiento de València",
+      "Organismo autónomo estatal dependiente del Ministerio de Sanidad"
+    ],
+    "correctIndex": 1,
+    "explanation": "El art. 3.1 de los Estatutos Refundidos define al CHGUV como entidad de derecho público, institucional y de base asociativa, con personalidad jurídica propia y plena capacidad de obrar, adscrita a la Administración de la Generalitat a través de la Conselleria con competencias en Sanidad (sede en Av. de Tres Cruces, 2, València)."
+  },
+  {
+    "id": "q_v5_t07_03",
+    "topicId": 7,
+    "updatedOfficial": true,
+    "source": "BOP Valencia V Convenio Colectivo CHGUV (16/07/2020), art. 20 (Oficial)",
+    "question": "Según el artículo 20.1 del V Convenio Colectivo del CHGUV, ¿cuál es la jornada laboral ordinaria efectiva de carácter general en cómputo anual?",
+    "options": [
+      "1.589 horas anuales (ampliable hasta 1.783 horas en supuestos expresamente previstos)",
+      "1.200 horas anuales",
+      "1.850 horas anuales fijas",
+      "1.400 horas anuales exclusivamente"
+    ],
+    "correctIndex": 0,
+    "explanation": "El art. 20.1 del V Convenio Colectivo del CHGUV establece una jornada ordinaria efectiva general de 1.589 horas anuales (conforme al Decreto 38/2016 que modifica el Decreto 137/2003), ampliable hasta un máximo de 1.783 horas anuales en los casos expresamente previstos."
+  },
+  {
+    "id": "q_v5_t07_04",
+    "topicId": 7,
+    "updatedOfficial": true,
+    "source": "BOP Valencia V Convenio Colectivo CHGUV (16/07/2020), art. 25 (Oficial)",
+    "question": "Conforme al artículo 25.2 del V Convenio Colectivo del CHGUV (De las excedencias), ¿con qué antelación mínima debe solicitarse por escrito una excedencia y en qué plazo debe reincorporarse la persona tras notificarse la resolución de reingreso?",
+    "options": [
+      "Con 15 días de antelación y reincorporación en 30 días",
+      "Con al menos 30 días de antelación (7 días naturales si hay causa de urgente necesidad) y obligación de reincorporarse en los 15 días siguientes a la notificación de reingreso",
+      "Con 6 meses de antelación y reincorporación en 48 horas",
+      "Sin plazo previo de solicitud y 3 meses para reincorporarse"
+    ],
+    "correctIndex": 1,
+    "explanation": "El art. 25.2 del V Convenio del CHGUV exige solicitar la excedencia por escrito con al menos 30 días de antelación (7 días naturales por urgente necesidad) y fija un plazo de 15 días desde la notificación de la resolución de reincorporación para ocupar la plaza asignada."
+  },
+  {
+    "id": "q_v5_esp_01",
+    "topicId": 19,
+    "updatedOfficial": true,
+    "source": "Protocolos Oficiales SNS / AEP · Cuidados del Recién Nacido",
+    "question": "En el cuidado del cordón umbilical del recién nacido sano en entorno hospitalario con buena higiene (recomendaciones SNS/AEP/OMS), ¿cuál es la pauta actual de elección?",
+    "options": [
+      "Aplicar povidona yodada diariamente hasta su caída",
+      "Cura seca: mantenerlo limpio y seco (lavado con agua y jabón neutro si se mancha y secado minucioso, dejándolo al aire por fuera del pañal) sin antisépticos yodados",
+      "Cubrirlo herméticamente con gasa empapada en alcohol de 96°",
+      "Tirar suavemente del muñón a partir del tercer día para acelerar su caída"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tanto la OMS como la Asociación Española de Pediatría (AEP) y el SNS recomiendan la cura seca del cordón umbilical (limpio, seco y doblando el pañal por debajo) y proscriben los antisépticos yodados por el riesgo de absorción de yodo e hipotiroidismo transitorio neonatal."
+  },
+  {
+    "id": "q_v5_esp_02",
+    "topicId": 22,
+    "updatedOfficial": true,
+    "source": "Bibliografía Oficial FP Técnicas Básicas de Enfermería · Balance Hídrico",
+    "question": "Al calcular el balance hídrico de 24 horas de un paciente adulto normotérmico y sin fiebre ni sudoración profusa, ¿qué volumen aproximado se computa por pérdidas insensibles (piel y respiración) y qué indica un balance positivo?",
+    "options": [
+      "Pérdidas insensibles ≈ 800-1.000 mL/día (0,5 mL/kg/h); balance positivo significa que los ingresos de líquidos superan a las pérdidas (riesgo de retención/edema)",
+      "Pérdidas insensibles ≈ 100 mL/día; balance positivo significa deshidratación severa",
+      "Pérdidas insensibles ≈ 3.000 mL/día; balance positivo significa que las pérdidas superan a los ingresos",
+      "Las pérdidas insensibles solo se contabilizan si el paciente lleva sonda vesical"
+    ],
+    "correctIndex": 0,
+    "explanation": "El balance hídrico es Ingresos − Egresos. En condiciones basales las pérdidas insensibles (respiración + perspiración cutánea) rondan 800-1.000 mL/24 h (≈0,5 mL/kg/h) y aumentan con fiebre o taquipnea. Un balance positivo (>0) indica que entra más líquido del que sale (retención); negativo (<0), déficit o deshidratación."
+  },
+  {
+    "id": "q_v5_esp_03",
+    "topicId": 22,
+    "updatedOfficial": true,
+    "source": "Bibliografía Oficial FP Técnicas Básicas de Enfermería · Balance Hídrico",
+    "question": "En el registro del balance hídrico hospitalario, ¿cuál de los siguientes conceptos debe contabilizarse como INGRESO (entrada) y no como egreso (salida)?",
+    "options": [
+      "Drenajes quirúrgicos y aspirado nasogástrico",
+      "Sueroterapia intravenosa, nutrición enteral/parenteral, ingesta oral y agua endógena metabólica (≈300 mL/día)",
+      "Diuresis horaria y deposiciones diarreicas",
+      "Sudoración profusa y pérdidas por fiebre"
+    ],
+    "correctIndex": 1,
+    "explanation": "Son ingresos: líquidos orales, sueroterapia/medicación IV, hemoderivados, nutrición enteral/parenteral y agua metabólica endógena (~300 mL/24 h). Son egresos: diuresis, heces, vómitos, drenajes, aspiración gástrica, hemorragias y pérdidas insensibles."
+  },
+  {
+    "id": "q_v5_esp_04",
+    "topicId": 23,
+    "updatedOfficial": true,
+    "source": "Bibliografía Oficial FP Técnicas Básicas de Enfermería · Traqueotomía",
+    "question": "En los cuidados del paciente portador de cánula de traqueotomía con camisa interna (cánula interna), ¿qué actuación es CORRECTA para el/la TCAE en colaboración con enfermería?",
+    "options": [
+      "Desatar primero la cinta de sujeción de la cánula externa antes de colocar la cinta nueva",
+      "Extraer y limpiar la cánula interna (sumergiéndola en solución antiséptica/suero según protocolo, cepillando secreciones y secando), colocar babero estéril alrededor del estoma y cambiar la cinta sujetando siempre la cánula para evitar decanulación accidental",
+      "Limpiar el estoma con algodón seco deshilachado para absorber moco",
+      "Mantener la cánula interna sin retirar durante 15 días para no irritar la tráquea"
+    ],
+    "correctIndex": 1,
+    "explanation": "En el cuidado de la traqueotomía jamás se usa algodón (suelta fibras que pueden aspirarse) ni se suelta la cánula externa sin sujeción (riesgo de decanulación accidental); la cánula interna se retira y limpia periódicamente para asegurar la permeabilidad y la cinta se cambia sujetando firmemente la placa."
+  },
+  {
+    "id": "q_v5_esp_05",
+    "topicId": 25,
+    "updatedOfficial": true,
+    "source": "Recomendaciones Oficiales OMS / AEP / SNS · Lactancia Materna",
+    "question": "Según las recomendaciones oficiales de la OMS, la AEP y el Ministerio de Sanidad sobre lactancia materna, ¿cuál es la duración recomendada de la lactancia materna EXCLUSIVA y cómo debe ofrecerse?",
+    "options": [
+      "Exclusiva durante los primeros 3 meses con horario estricto cada 3 horas",
+      "Exclusiva durante los primeros 6 meses de vida, a demanda (sin horarios rígidos ni límite de duración por toma), continuando complementada con otros alimentos hasta los 2 años o más",
+      "Exclusiva durante el primer año sin introducir agua ni alimentos sólidos",
+      "Alternada con fórmula artificial desde la primera semana para favorecer el descanso"
+    ],
+    "correctIndex": 1,
+    "explanation": "La OMS, el SNS y la AEP recomiendan lactancia materna exclusiva a demanda durante los primeros 6 meses de vida (inicio precoz en la primera hora tras el parto con contacto piel con piel) y mantenerla junto con alimentación complementaria hasta los 2 años o más mientras madre e hijo lo deseen."
+  },
+  {
+    "id": "q_v5_esp_06",
+    "topicId": 25,
+    "updatedOfficial": true,
+    "source": "Guía Práctica Clínica SNS / AEP · Lactancia Materna",
+    "question": "¿Cuál de los siguientes hallazgos indica un BUEN AGARRE del recién nacido al pecho materno durante la lactancia?",
+    "options": [
+      "Solo introduce el pezón en la boca, las mejillas se hunden y se oyen chasquidos",
+      "Boca muy abierta, labios evertidos (hacia fuera), mentón pegado al pecho, se ve más areola por encima de la boca que por debajo y succión profunda sin dolor materno",
+      "La madre siente dolor agudo mantenido durante toda la toma",
+      "El bebé gira la cabeza lateralmente separado del cuerpo materno"
+    ],
+    "correctIndex": 1,
+    "explanation": "Los signos clásicos de buen agarre (Guía SNS / AEP) son: cuerpo del bebé alineado 'tripa con tripa', boca bien abierta abarcando pezón y gran parte de la areola inferior, labios evertidos, mentón tocando el pecho, mejillas redondeadas (sin hundirse ni chasquidos) y ausencia de dolor."
   }
 ]
