@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Símbolo de radiactividad: trébol amarillo sobre fondo blanco con campo punteado">
+  <defs>
+    <!-- Campo punteado reglamentario (RD 1029/2022 / UNE 73302): riesgo de contaminación -->
+    <pattern id="campoPunteado" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="2.2" fill="#475569" />
+    </pattern>
+  </defs>
+
+  <!-- Fondo blanco con borde limpio para máxima legibilidad en modo claro y oscuro -->
+  <rect x="2" y="2" width="236" height="236" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" />
+
+  <!-- Campo punteado interior -->
+  <rect x="18" y="18" width="204" height="204" rx="8" fill="url(#campoPunteado)" />
+
+  <!-- Halo blanco suave bajo el trébol para separar las aspas amarillas del punteado -->
+  <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="10" stroke-linejoin="round">
+    <circle cx="120" cy="120" r="15" />
+    <!-- Aspa superior derecha (300° a 360°) -->
+    <path d="M 132 99.22 L 158.5 53.31 A 77 77 0 0 1 197 120 L 144 120 A 24 24 0 0 0 132 99.22 Z" />
+    <!-- Aspa superior izquierda (180° a 240°) -->
+    <path d="M 96 120 L 43 120 A 77 77 0 0 1 81.5 53.31 L 108 99.22 A 24 24 0 0 0 96 120 Z" />
+    <!-- Aspa inferior (60° a 120°) -->
+    <path d="M 132 140.78 L 158.5 186.69 A 77 77 0 0 1 81.5 186.69 L 108 140.78 A 24 24 0 0 0 132 140.78 Z" />
+  </g>
+
+  <!-- Trébol de radiactividad AMARILLO reglamentario (Zona de permanencia limitada) -->
+  <g fill="#FACC15" stroke="#CA8A04" stroke-width="1.5" stroke-linejoin="round">
+    <!-- Círculo central -->
+    <circle cx="120" cy="120" r="15" />
+    <!-- Aspa superior derecha -->
+    <path d="M 132 99.22 L 158.5 53.31 A 77 77 0 0 1 197 120 L 144 120 A 24 24 0 0 0 132 99.22 Z" />
+    <!-- Aspa superior izquierda -->
+    <path d="M 96 120 L 43 120 A 77 77 0 0 1 81.5 53.31 L 108 99.22 A 24 24 0 0 0 96 120 Z" />
+    <!-- Aspa inferior -->
+    <path d="M 132 140.78 L 158.5 186.69 A 77 77 0 0 1 81.5 186.69 L 108 140.78 A 24 24 0 0 0 132 140.78 Z" />
+  </g>
+</svg>

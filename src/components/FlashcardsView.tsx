@@ -102,6 +102,8 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
           q.explanation ||
           'Repásala hoy y vuelve a acertarla en tu test de refuerzo.',
         tag: 'concepto',
+        imageUrl: q.imageUrl,
+        imageAlt: q.imageAlt,
       });
     }
     return out;
@@ -453,6 +455,23 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                 </div>
 
                 <p className="flashcard-question">{currentCard.front}</p>
+
+                {currentCard.imageUrl && (
+                  <div style={{ display: 'flex', justifyContent: 'center', margin: '6px 0' }}>
+                    <img
+                      src={`${import.meta.env.BASE_URL}${currentCard.imageUrl}`}
+                      alt={currentCard.imageAlt || 'Imagen de la ficha'}
+                      style={{
+                        width: 140,
+                        height: 'auto',
+                        maxWidth: '100%',
+                        borderRadius: 12,
+                        background: '#ffffff',
+                        boxShadow: 'var(--shadow-sm)',
+                      }}
+                    />
+                  </div>
+                )}
 
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                   <span style={{ fontSize: '0.78rem', color: 'var(--text-muted)', fontWeight: 600 }}>

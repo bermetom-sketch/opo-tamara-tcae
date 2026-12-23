@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tamara-tcae-v5';
+const CACHE_NAME = 'tamara-tcae-v6';
 const CORE_ASSETS = [
   '/opo-tamara-tcae/',
   '/opo-tamara-tcae/index.html',
@@ -6,6 +6,7 @@ const CORE_ASSETS = [
   '/opo-tamara-tcae/icon-192.png',
   '/opo-tamara-tcae/icon-512.png',
   '/opo-tamara-tcae/favicon.png',
+  '/opo-tamara-tcae/images/radiactividad_amarillo_punteado.svg',
 ];
 
 self.addEventListener('install', (event) => {

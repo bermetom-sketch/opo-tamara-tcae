@@ -60,6 +60,8 @@ export interface Question {
   source: string;
   explanation?: string;
   updatedOfficial?: boolean;
+  imageUrl?: string;
+  imageAlt?: string;
 }
 
 export interface Flashcard {
@@ -70,6 +72,8 @@ export interface Flashcard {
   mnemonic: string;
   tag: 'cifra' | 'concepto' | 'normativa' | 'escala' | 'tecnica' | 'video';
   isCustom?: boolean;
+  imageUrl?: string;
+  imageAlt?: string;
 }
 
 export interface StudyProfile {

@@ -5552,7 +5552,7 @@
   {
     "id": "q_16_0371",
     "topicId": 16,
-    "question": "Indique que significa el siguiente símbolo de radiactividad:",
+    "question": "Indique qué significa el siguiente símbolo de radiactividad:",
     "options": [
       "Riesgo de Contaminación",
       "Riesgo de Contaminación e irradiación",
@@ -5562,7 +5562,9 @@
     "correctIndex": 3,
     "source": "CEISAL Específico T3",
     "updatedOfficial": false,
-    "explanation": "En señalización radiológica, el trébol amarillo sobre fondo blanco con campo punteado indica simultáneamente zona de permanencia limitada (color amarillo) y riesgo de contaminación (campo punteado)."
+    "explanation": "En señalización radiológica, el trébol amarillo sobre fondo blanco con campo punteado indica simultáneamente zona de permanencia limitada (color amarillo) y riesgo de contaminación (campo punteado).",
+    "imageUrl": "images/radiactividad_amarillo_punteado.svg",
+    "imageAlt": "Símbolo de radiactividad: trébol amarillo sobre fondo blanco con campo punteado"
   },
   {
     "id": "q_16_0372",

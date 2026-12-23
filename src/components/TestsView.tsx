@@ -482,6 +482,28 @@ export const TestsView: React.FC<TestsViewProps> = ({
                   <p style={{ margin: 0, fontWeight: 700, fontSize: '0.92rem', lineHeight: 1.4 }}>
                     {q.question}
                   </p>
+                  {q.imageUrl && (
+                    <div
+                      style={{
+                        display: 'flex',
+                        justifyContent: 'center',
+                        padding: '8px 0',
+                      }}
+                    >
+                      <img
+                        src={`${import.meta.env.BASE_URL}${q.imageUrl}`}
+                        alt={q.imageAlt || 'Imagen de la pregunta'}
+                        style={{
+                          width: 148,
+                          height: 'auto',
+                          maxWidth: '100%',
+                          borderRadius: 12,
+                          background: '#ffffff',
+                          boxShadow: 'var(--shadow-sm)',
+                        }}
+                      />
+                    </div>
+                  )}
                   <div
                     style={{
                       padding: '8px 10px',
@@ -668,6 +690,29 @@ export const TestsView: React.FC<TestsViewProps> = ({
           </div>
 
           <h2 className="question-stem">{q.question}</h2>
+
+          {q.imageUrl && (
+            <figure
+              style={{
+                margin: '4px 0 6px',
+                display: 'flex',
+                justifyContent: 'center',
+              }}
+            >
+              <img
+                src={`${import.meta.env.BASE_URL}${q.imageUrl}`}
+                alt={q.imageAlt || 'Imagen de la pregunta'}
+                style={{
+                  width: 184,
+                  height: 'auto',
+                  maxWidth: '100%',
+                  borderRadius: 14,
+                  background: '#ffffff',
+                  boxShadow: 'var(--shadow-sm)',
+                }}
+              />
+            </figure>
+          )}
 
           <div className="options-stack">
             {q.options.map((opt, idx) => {
