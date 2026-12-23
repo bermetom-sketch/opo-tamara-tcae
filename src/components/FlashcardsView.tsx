@@ -24,7 +24,7 @@ const QUESTIONS_BY_ID: Record<string, Question> = Object.fromEntries(
   (questionsRaw as Question[]).map((q) => [q.id, q])
 );
 
-type DeckFilter = 'due' | 'mistakes' | 'custom' | 'all';
+type DeckFilter = 'due' | 'video' | 'mistakes' | 'custom' | 'all';
 
 interface FlashcardsViewProps {
   initialTopicFilter: number | null;
@@ -128,10 +128,17 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
     [mappedCustomCards]
   );
 
+  const videoCards = useMemo(
+    () => FLASHCARDS.filter((c) => c.tag === 'video'),
+    []
+  );
+
   const activeDeckCards = useMemo(() => {
     const now = Date.now();
     let list: Flashcard[] = [];
-    if (deck === 'mistakes') {
+    if (deck === 'video') {
+      list = videoCards;
+    } else if (deck === 'mistakes') {
       list = mistakeFlashcards;
     } else if (deck === 'custom') {
       list = mappedCustomCards;
@@ -148,7 +155,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
       list = list.filter((c) => c.topicId === topicFilter);
     }
     return list;
-  }, [deck, topicFilter, mistakeFlashcards, mappedCustomCards, allStudyCards, flashcardProgress]);
+  }, [deck, topicFilter, videoCards, mistakeFlashcards, mappedCustomCards, allStudyCards, flashcardProgress]);
 
   const safeIndex =
     activeDeckCards.length > 0 ? cardIndex % activeDeckCards.length : 0;
@@ -322,6 +329,18 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
         >
           <Sparkles size={13} />
           Para repasar hoy
+        </button>
+        <button
+          type="button"
+          id="btn-deck-video"
+          className={`filter-pill ${deck === 'video' ? 'active' : ''}`}
+          onClick={() => {
+            setDeck('video');
+            setCardIndex(0);
+            setFlipped(false);
+          }}
+        >
+          Trucos vídeos ({videoCards.length})
         </button>
         <button
           type="button"

@@ -1,10 +1,692 @@
 {
+  "1": {
+    "topicId": 1,
+    "professor": "Profesorado CEISAL",
+    "driveId": "1cIbMJtRAS6_diHRgFws3AOfaC5cEiwvh",
+    "durationMin": 126,
+    "summary": "Repaso completo (2 partes · 126 min) de la estructura de la Constitución Española, derechos fundamentales, Tribunal Constitucional y Estatuto de Autonomía de la Comunitat Valenciana.",
+    "tips": [
+      {
+        "timestamp": "03:54",
+        "seconds": 234,
+        "professor": "Profesorado CEISAL",
+        "driveId": "1cIbMJtRAS6_diHRgFws3AOfaC5cEiwvh",
+        "category": "clave",
+        "highlight": "La estructura de la Constitución (nombre de cada Título) sí es muy preguntable; no hace falta memorizar números de artículos sueltos salvo los más emblemáticos (como el art. 10 y el art. 15)."
+      },
+      {
+        "timestamp": "20:14",
+        "seconds": 1214,
+        "professor": "Profesorado CEISAL",
+        "driveId": "1cIbMJtRAS6_diHRgFws3AOfaC5cEiwvh",
+        "category": "trampa",
+        "highlight": "La doble nacionalidad (art. 11 CE) y la mayoría de edad a los 18 años han caído en convocatorias recientes: repasar convenios con países iberoamericanos."
+      },
+      {
+        "timestamp": "67:32",
+        "seconds": 4052,
+        "professor": "Profesorado CEISAL",
+        "driveId": "1cIbMJtRAS6_diHRgFws3AOfaC5cEiwvh",
+        "category": "trampa",
+        "highlight": "«La composición del Tribunal Constitucional la han preguntado 27 veces»: 12 miembros (4 Congreso 3/5, 4 Senado 3/5, 2 Gobierno, 2 CGPJ), mandato de 9 años."
+      },
+      {
+        "timestamp": "11:04",
+        "seconds": 664,
+        "professor": "Profesorado CEISAL (P2)",
+        "driveId": "1vIRLSySisfKz8a280ZkEjDhwIP9wViIm",
+        "category": "clave",
+        "highlight": "Composición de Les Corts Valencianes según el Estatuto de Autonomía: mínimo 99 diputados elegidos por sufragio universal."
+      },
+      {
+        "timestamp": "40:07",
+        "seconds": 2407,
+        "professor": "Profesorado CEISAL (P2)",
+        "driveId": "1vIRLSySisfKz8a280ZkEjDhwIP9wViIm",
+        "category": "mnemotecnica",
+        "highlight": "Reforma del Estatuto de Autonomía: es una Ley Orgánica estatal, por lo que primero se aprueba en Les Corts y después debe aprobarse en las Cortes Generales."
+      }
+    ]
+  },
+  "2": {
+    "topicId": 2,
+    "professor": "Profesorado CEISAL",
+    "driveId": "1lDhRkujMP4m8K_NksO8ECYZSmkhSxqeM",
+    "durationMin": 65,
+    "summary": "Análisis de la Ley 5/1983 de Gobierno Valenciano: funciones más preguntadas del President y el Consell, jerarquía reglamentaria y trámite legislativo.",
+    "tips": [
+      {
+        "timestamp": "14:01",
+        "seconds": 841,
+        "professor": "Profesorado CEISAL",
+        "driveId": "1lDhRkujMP4m8K_NksO8ECYZSmkhSxqeM",
+        "category": "clave",
+        "highlight": "En materia de funciones de órganos de la Generalitat, el foco real de examen está en las funciones del President, las del Consell y las de los Consellers."
+      },
+      {
+        "timestamp": "33:26",
+        "seconds": 2006,
+        "professor": "Profesorado CEISAL",
+        "driveId": "1lDhRkujMP4m8K_NksO8ECYZSmkhSxqeM",
+        "category": "trampa",
+        "highlight": "Jerarquía normativa: un reglamento que contradiga a una ley es nulo de pleno derecho. Decretos del Consell > Decretos del President > Órdenes de Consellerias."
+      },
+      {
+        "timestamp": "42:16",
+        "seconds": 2536,
+        "professor": "Profesorado CEISAL",
+        "driveId": "1lDhRkujMP4m8K_NksO8ECYZSmkhSxqeM",
+        "category": "mnemotecnica",
+        "highlight": "Truco del «cohete en 3 fases» para las leyes valencianas: primero Anteproyecto de Ley (Conselleria) → Proyecto de Ley (lo aprueba el Consell) → Ley (lo aprueban Les Corts)."
+      }
+    ]
+  },
+  "3": {
+    "topicId": 3,
+    "professor": "Profesorado CEISAL",
+    "driveId": "1-FliiYFmtHh3g9Oj9hmtSJKbcQYr7R0S",
+    "durationMin": 74,
+    "summary": "Explicación de igualdad, violencia de género (LO 1/2004), transparencia y dependencia (Ley 39/2006). Recuerda aplicar en CO/30/24 el II Plan de Igualdad del CHGUV (2023) y la vigente Ley 1/2022 de Transparencia CV.",
+    "tips": [
+      {
+        "timestamp": "33:45",
+        "seconds": 2025,
+        "professor": "Profesorado CEISAL",
+        "driveId": "1-FliiYFmtHh3g9Oj9hmtSJKbcQYr7R0S",
+        "category": "clave",
+        "highlight": "Concepto de violencia de género (LO 1/2004): todo acto de violencia física y psicológica, incluidas agresiones a la libertad sexual, amenazas, coacciones o privación arbitraria de libertad, aun sin convivencia."
+      },
+      {
+        "timestamp": "48:19",
+        "seconds": 2899,
+        "professor": "Profesorado CEISAL",
+        "driveId": "1-FliiYFmtHh3g9Oj9hmtSJKbcQYr7R0S",
+        "category": "trampa",
+        "highlight": "En oposiciones sanitarias, las preguntas más habituales de la LO 1/2004 se centran en las medidas en el ámbito sanitario (detección precoz y protocolos) y cómo se acredita la situación."
+      },
+      {
+        "timestamp": "57:20",
+        "seconds": 3440,
+        "professor": "Profesorado CEISAL",
+        "driveId": "1-FliiYFmtHh3g9Oj9hmtSJKbcQYr7R0S",
+        "category": "clave",
+        "highlight": "Acceso a la información pública (actualizado a Ley 1/2022 CV): plazo máximo general de 1 mes, ampliable 1 mes más por volumen o complejidad."
+      },
+      {
+        "timestamp": "72:49",
+        "seconds": 4369,
+        "professor": "Profesorado CEISAL",
+        "driveId": "1-FliiYFmtHh3g9Oj9hmtSJKbcQYr7R0S",
+        "category": "clave",
+        "highlight": "En Dependencia (Ley 39/2006), fundamental dominar los 3 grados (Grado I moderada, Grado II severa, Grado III gran dependencia) y los conceptos de autonomía personal."
+      }
+    ]
+  },
+  "4": {
+    "topicId": 4,
+    "professor": "César Sánchez y Vicente Navarro",
+    "driveId": "1YuKUQYeMTbXRIlJJIBA7YbEVoNTJJGoH",
+    "durationMin": 113,
+    "summary": "Tres clases (113 min) sobre seguridad de la información (César Sánchez), administración electrónica y LO 3/2018 de Protección de Datos (Vicente Navarro). Complementar con el Decreto 54/2025.",
+    "tips": [
+      {
+        "timestamp": "07:40",
+        "seconds": 460,
+        "professor": "César Sánchez",
+        "driveId": "1YuKUQYeMTbXRIlJJIBA7YbEVoNTJJGoH",
+        "category": "clave",
+        "highlight": "Trazabilidad en seguridad de la información: garantiza que toda actuación queda registrada y puede imputarse de forma inequívoca desde origen hasta destino sin romper la cadena."
+      },
+      {
+        "timestamp": "11:13",
+        "seconds": 673,
+        "professor": "César Sánchez",
+        "driveId": "1YuKUQYeMTbXRIlJJIBA7YbEVoNTJJGoH",
+        "category": "mnemotecnica",
+        "highlight": "4 tipos clásicos de amenazas sobre la información: Intercepción (rompe confidencialidad), Modificación (rompe integridad), Interrupción (rompe disponibilidad) y Fabricación (suplantación)."
+      },
+      {
+        "timestamp": "15:28",
+        "seconds": 928,
+        "professor": "César Sánchez",
+        "driveId": "1YuKUQYeMTbXRIlJJIBA7YbEVoNTJJGoH",
+        "category": "clave",
+        "highlight": "No repudio (de origen y de destino): impide que el emisor niegue haber enviado el mensaje o que el receptor niegue haberlo recibido (base de la firma electrónica)."
+      },
+      {
+        "timestamp": "07:45",
+        "seconds": 465,
+        "professor": "Vicente Navarro (Compl. 2)",
+        "driveId": "14UeoAR8QkUsK5LyYmBA0jA0Q6p5ak7cJ",
+        "category": "clave",
+        "highlight": "Comunicaciones internas entre órganos de la Administración: obligatoriamente por medios electrónicos (papel solo de forma excepcional)."
+      },
+      {
+        "timestamp": "07:15",
+        "seconds": 435,
+        "professor": "Vicente Navarro (LOPDGDD)",
+        "driveId": "1DXXL5PRspPgSjdHm8DWK3EdfLn89d3LK",
+        "category": "trampa",
+        "highlight": "LO 3/2018 (Títulos II y III): deber de confidencialidad absoluto y finalidad limitada — los datos sanitarios solo se tratan por amparo de norma con rango de ley y nunca se divulgan."
+      }
+    ]
+  },
+  "5": {
+    "topicId": 5,
+    "professor": "César Sánchez",
+    "driveId": "1yRU5tfcRMbgsA67TLmA5fNnlPJtfISeD",
+    "durationMin": 50,
+    "summary": "Dos partes (50 min) sobre arquitectura del ordenador, sistema binario, unidades de información (bit/byte), periféricos y funciones del sistema operativo.",
+    "tips": [
+      {
+        "timestamp": "09:01",
+        "seconds": 541,
+        "professor": "César Sánchez",
+        "driveId": "1yRU5tfcRMbgsA67TLmA5fNnlPJtfISeD",
+        "category": "clave",
+        "highlight": "Sistema binario = potencias en base 2 (0 y 1) frente al decimal (base 10). Un Byte = conjunto de 8 bits que codifica caracteres (tabla ASCII)."
+      },
+      {
+        "timestamp": "00:05",
+        "seconds": 5,
+        "professor": "César Sánchez (P2)",
+        "driveId": "1osXWR0liUAdy_D_9n5WbqinE8pMMnyeJ",
+        "category": "mnemotecnica",
+        "highlight": "Definición exacta de Sistema Operativo: es la capa intermedia de software situada entre el usuario y el hardware del ordenador que permite gestionarlo y comunicarse con él."
+      }
+    ]
+  },
+  "6": {
+    "topicId": 6,
+    "professor": "César Sánchez",
+    "driveId": "1VVM8Rd7j5ARxFbz-hb1U4zjEc6hEmOnT",
+    "durationMin": 57,
+    "summary": "Dos partes (57 min) sobre procesadores de texto (Word), hojas de cálculo (Excel), protocolos de Internet (FTP, HTTP, IP) y herramientas colaborativas en la nube.",
+    "tips": [
+      {
+        "timestamp": "12:05",
+        "seconds": 725,
+        "professor": "César Sánchez (P1)",
+        "driveId": "1VVM8Rd7j5ARxFbz-hb1U4zjEc6hEmOnT",
+        "category": "trampa",
+        "highlight": "Diferencia clave en Word: los MÁRGENES se aplican a toda la página/hoja, mientras que las SANGRÍAS son un margen extra que se aplica a cada PÁRRAFO."
+      },
+      {
+        "timestamp": "15:31",
+        "seconds": 931,
+        "professor": "César Sánchez (P1)",
+        "driveId": "1VVM8Rd7j5ARxFbz-hb1U4zjEc6hEmOnT",
+        "category": "clave",
+        "highlight": "Letra capital en Word: opción de formato que hace grande la primera letra de un párrafo (estilo libro clásico)."
+      },
+      {
+        "timestamp": "04:54",
+        "seconds": 294,
+        "professor": "César Sánchez (P2)",
+        "driveId": "1yVF58ALGFhnWameOtRo5TspZvclalzcy",
+        "category": "clave",
+        "highlight": "Protocolos clave de Internet: FTP (File Transfer Protocol = transferencia de archivos), dirección IP (identificador de cada equipo conectado) y mensajería instantánea frente al correo electrónico."
+      }
+    ]
+  },
+  "8": {
+    "topicId": 8,
+    "professor": "Vicente Navarro",
+    "driveId": "1KMfHk1u2u8SSpKgL21keP9PNJ0ES_noz",
+    "durationMin": 85,
+    "summary": "Clase magistral (85 min) sobre el RD 1030/2006: exclusiones de la Cartera Común, actualización mediante el Consejo Interterritorial del SNS y diferencias entre prestaciones.",
+    "tips": [
+      {
+        "timestamp": "12:45",
+        "seconds": 765,
+        "professor": "Vicente Navarro",
+        "driveId": "1KMfHk1u2u8SSpKgL21keP9PNJ0ES_noz",
+        "category": "mnemotecnica",
+        "highlight": "Truco del «balneario»: las estancias de descanso, balnearios o intervenciones puramente estéticas sin evidencia clínica NUNCA forman parte de la Cartera Común del SNS."
+      },
+      {
+        "timestamp": "18:40",
+        "seconds": 1120,
+        "professor": "Vicente Navarro",
+        "driveId": "1KMfHk1u2u8SSpKgL21keP9PNJ0ES_noz",
+        "category": "clave",
+        "highlight": "Consejo Interterritorial del SNS: el voto del Ministerio vale lo mismo que el de cada CCAA; si una nueva prestación supone gran impacto económico requiere informe sobre equilibrio financiero."
+      },
+      {
+        "timestamp": "41:29",
+        "seconds": 2489,
+        "professor": "Vicente Navarro",
+        "driveId": "1KMfHk1u2u8SSpKgL21keP9PNJ0ES_noz",
+        "category": "trampa",
+        "highlight": "Diferencia en rehabilitación: en Atención Primaria se realiza «rehabilitación básica», mientras que en Atención Especializada se presta «rehabilitación en pacientes con déficit funcional recuperable»."
+      }
+    ]
+  },
+  "9": {
+    "topicId": 9,
+    "professor": "Vicente Navarro",
+    "driveId": "1N1J2VVDiDb5JzVkOuv-I4uAtaDE80jJq",
+    "durationMin": 132,
+    "summary": "Dos clases completas (132 min) sobre la Ley 10/2014 de Salud de la CV y el Decreto 74/2007 de atención sanitaria: Plan de Salud, definiciones preguntables y UHD.",
+    "tips": [
+      {
+        "timestamp": "05:52",
+        "seconds": 352,
+        "professor": "Vicente Navarro (P1)",
+        "driveId": "1N1J2VVDiDb5JzVkOuv-I4uAtaDE80jJq",
+        "category": "trampa",
+        "highlight": "Definiciones legales que han caído en examen en la Ley 10/2014: distinguir exactamente «cribado» (detección precoz), «paciente» y «persona usuaria»."
+      },
+      {
+        "timestamp": "31:18",
+        "seconds": 1878,
+        "professor": "Vicente Navarro (P1)",
+        "driveId": "1N1J2VVDiDb5JzVkOuv-I4uAtaDE80jJq",
+        "category": "trampa",
+        "highlight": "«Muy preguntable» sobre el Plan de Salud de la CV: lo elabora y propone la Conselleria de Sanidad, lo APRUEBA el Consell y se remite a Les Corts en un plazo de 30 días."
+      },
+      {
+        "timestamp": "14:08",
+        "seconds": 848,
+        "professor": "Vicente Navarro (P2)",
+        "driveId": "19MfzIGauKkO8QqSo9_lb3GxLTQvo-USS",
+        "category": "trampa",
+        "highlight": "¡Ojo con la UHD (Unidad de Hospitalización a Domicilio)! Aunque atiende en casa del paciente, depende orgánicamente de Atención ESPECIALIZADA (su personal es del hospital), NO de Primaria."
+      }
+    ]
+  },
+  "10": {
+    "topicId": 10,
+    "professor": "Vicente Navarro",
+    "driveId": "176RvyFXdjbuZ20zgB2D8LwTX6imKjz1c",
+    "durationMin": 228,
+    "summary": "Tres clases extensas (228 min) sobre EBEP (RDL 5/2015), Estatuto Marco y procesos selectivos: derechos individuales vs colectivos, faltas/prescripciones y plazos de examen.",
+    "tips": [
+      {
+        "timestamp": "16:55",
+        "seconds": 1015,
+        "professor": "Vicente Navarro (P1)",
+        "driveId": "176RvyFXdjbuZ20zgB2D8LwTX6imKjz1c",
+        "category": "trampa",
+        "highlight": "«Pregunta estrella repetida» tanto en EBEP como en Estatuto Marco: ponen 4 derechos y piden identificar cuál es un derecho INDIVIDUAL y cuál es COLECTIVO (sindicación, huelga, negociación)."
+      },
+      {
+        "timestamp": "52:41",
+        "seconds": 3161,
+        "professor": "Vicente Navarro (P1)",
+        "driveId": "176RvyFXdjbuZ20zgB2D8LwTX6imKjz1c",
+        "category": "clave",
+        "highlight": "Cuadro de prescripción de faltas y sanciones (Estatuto Marco): Leves = 6 meses · Graves = 2 años · Muy graves = 4 años (en EBEP son 6 meses, 2 años y 3 años)."
+      },
+      {
+        "timestamp": "11:19",
+        "seconds": 679,
+        "professor": "Vicente Navarro (P2)",
+        "driveId": "1Cl5LgIEy8l8M08FwJDc2yWlq9WVpDIuM",
+        "category": "clave",
+        "highlight": "Personal interino en el EBEP (art. 10): distinguir nombramiento por plaza vacante (máx. 3 años), sustitución, programas temporales (3 años + 12 meses) y exceso de tareas (9 meses en 18 meses)."
+      },
+      {
+        "timestamp": "46:02",
+        "seconds": 2762,
+        "professor": "Vicente Navarro (Selección)",
+        "driveId": "1_6n4aBGRkIiUV76dAaRyCKWWedSeN4Sb",
+        "category": "clave",
+        "highlight": "Procesos selectivos: los requisitos (como la titulación) deben poseerse antes de finalizar el plazo de presentación de solicitudes; entre ejercicios deben pasar mínimo 72 horas."
+      }
+    ]
+  },
+  "11": {
+    "topicId": 11,
+    "professor": "Profesorado CEISAL",
+    "driveId": "1992vlJOJ3cz07TltQr4dsqp1D7Hvdf-M",
+    "durationMin": 17,
+    "summary": "¡AVISO DE ACTUALIZACIÓN! Esta clase de CEISAL (17 min) se grabó sobre el derogado Decreto 185/2020. En tu examen CO/30/24 rige exclusivamente el nuevo Decreto 22/2025 (DOGV 13/02/2025).",
+    "tips": [
+      {
+        "timestamp": "04:32",
+        "seconds": 272,
+        "professor": "Profesorado CEISAL",
+        "driveId": "1992vlJOJ3cz07TltQr4dsqp1D7Hvdf-M",
+        "category": "trampa",
+        "highlight": "ALERTA 2025: En el vídeo se cita la antigua estructura del Decreto 185/2020. Estudia SOLO la estructura vigente del Decreto 22/2025: Sec. Aut. Sanidad (5 DGs) + Sec. Aut. Planificación/Digital (2 DGs) + Subsecretaría (2 DGs) = 9 DGs."
+      },
+      {
+        "timestamp": "13:52",
+        "seconds": 832,
+        "professor": "Profesorado CEISAL",
+        "driveId": "1992vlJOJ3cz07TltQr4dsqp1D7Hvdf-M",
+        "category": "clave",
+        "highlight": "En el Decreto 22/2025 actual, la Dirección General de Personal (art. 18) y la DG de Gestión Económica, Contratación e Infraestructuras (art. 19) dependen ambas de la Subsecretaría."
+      }
+    ]
+  },
+  "13": {
+    "topicId": 13,
+    "professor": "Vicente Navarro",
+    "driveId": "1h7BNW-Npn_yYtS2jmTyOl9EnbzYndV8k",
+    "durationMin": 35,
+    "summary": "Clase muy enfocada a examen (35 min) sobre la Ley 31/1995 de PRL: definiciones legales, Comité de Seguridad y Salud, gratuidad de la prevención y vigilancia de la salud.",
+    "tips": [
+      {
+        "timestamp": "03:31",
+        "seconds": 211,
+        "professor": "Vicente Navarro",
+        "driveId": "1h7BNW-Npn_yYtS2jmTyOl9EnbzYndV8k",
+        "category": "clave",
+        "highlight": "Aprenderse al pie de la letra las definiciones del art. 4 PRL: prevención, riesgo laboral, daños derivados del trabajo y riesgo grave e inminente."
+      },
+      {
+        "timestamp": "09:04",
+        "seconds": 544,
+        "professor": "Vicente Navarro",
+        "driveId": "1h7BNW-Npn_yYtS2jmTyOl9EnbzYndV8k",
+        "category": "trampa",
+        "highlight": "«Preguntado infinidad de veces»: el Comité de Seguridad y Salud es un órgano PARITARIO y colegiado de participación (obligatorio en centros con 50 o más trabajadores)."
+      },
+      {
+        "timestamp": "14:04",
+        "seconds": 844,
+        "professor": "Vicente Navarro",
+        "driveId": "1h7BNW-Npn_yYtS2jmTyOl9EnbzYndV8k",
+        "category": "clave",
+        "highlight": "El coste de las medidas de seguridad y formación corre SIEMPRE a cargo de la empresa (nunca puede recaer sobre el trabajador). 1er principio preventivo: EVITAR los riesgos."
+      },
+      {
+        "timestamp": "26:02",
+        "seconds": 1562,
+        "professor": "Vicente Navarro",
+        "driveId": "1h7BNW-Npn_yYtS2jmTyOl9EnbzYndV8k",
+        "category": "trampa",
+        "highlight": "Confidencialidad en vigilancia de la salud: los resultados clínicos solo se comunican al trabajador y al personal médico; la empresa únicamente recibe la conclusión de «Apto / No apto»."
+      }
+    ]
+  },
+  "14": {
+    "topicId": 14,
+    "professor": "Dani Grifo",
+    "driveId": "1GgpHR8s842pYSjBIX0DooTuRh9EuM4vu",
+    "durationMin": 65,
+    "summary": "Clase clave del Temario Específico (65 min): definición OMS de salud, niveles de prevención, diferencia entre indicadores y determinantes, vacunas y el Proceso de Atención de Enfermería (PAE).",
+    "tips": [
+      {
+        "timestamp": "00:36",
+        "seconds": 36,
+        "professor": "Dani Grifo",
+        "driveId": "1GgpHR8s842pYSjBIX0DooTuRh9EuM4vu",
+        "category": "clave",
+        "highlight": "Memorizar literalmente el concepto de salud y enfermedad de la OMS (1946) y el objetivo principal de la Educación para la Salud: caen con altísima frecuencia."
+      },
+      {
+        "timestamp": "29:03",
+        "seconds": 1743,
+        "professor": "Dani Grifo",
+        "driveId": "1GgpHR8s842pYSjBIX0DooTuRh9EuM4vu",
+        "category": "trampa",
+        "highlight": "La OMS define clásicamente 3 niveles de prevención (primaria, secundaria y terciaria), aunque en el ámbito clínico también se habla de prevención cuaternaria (evitar daños por sobremedicalización)."
+      },
+      {
+        "timestamp": "34:12",
+        "seconds": 2052,
+        "professor": "Dani Grifo",
+        "driveId": "1GgpHR8s842pYSjBIX0DooTuRh9EuM4vu",
+        "category": "mnemotecnica",
+        "highlight": "Truco para no confundir Determinantes con Indicadores de salud: un INDICADOR se expresa siempre de forma NUMÉRICA (tasas, esperanza de vida, mortalidad)."
+      },
+      {
+        "timestamp": "46:25",
+        "seconds": 2785,
+        "professor": "Dani Grifo",
+        "driveId": "1GgpHR8s842pYSjBIX0DooTuRh9EuM4vu",
+        "category": "trampa",
+        "highlight": "Pregunta clásica del PAE: ¿Qué es un diagnóstico de enfermería (NANDA)? Acordaos siempre de las dos palabras clave: «JUICIO CLÍNICO» sobre respuestas a problemas reales o potenciales."
+      }
+    ]
+  },
+  "15": {
+    "topicId": 15,
+    "professor": "Dani Grifo",
+    "driveId": "17ypCShWbxLRcAdSOLbga_e9r_9OVqU4r",
+    "durationMin": 79,
+    "summary": "Repaso profundo (79 min) de Atención Primaria (Alma-Ata), Atención Especializada, clasificaciones oficiales de hospitales por tamaño/camas y tipos de camas hospitalarias.",
+    "tips": [
+      {
+        "timestamp": "00:56",
+        "seconds": 56,
+        "professor": "Dani Grifo",
+        "driveId": "17ypCShWbxLRcAdSOLbga_e9r_9OVqU4r",
+        "category": "clave",
+        "highlight": "Memorizar las clasificaciones de hospitales (dependencia, estancia, complejidad/camas) y reconocer visualmente todos los tipos de camas hospitalarias (articulada, ortopédica/Judet, electrocircular, libro)."
+      },
+      {
+        "timestamp": "08:03",
+        "seconds": 483,
+        "professor": "Dani Grifo",
+        "driveId": "17ypCShWbxLRcAdSOLbga_e9r_9OVqU4r",
+        "category": "mnemotecnica",
+        "highlight": "Asociar siempre el nacimiento y los principios conceptuales de la Atención Primaria a la Conferencia Internacional de Alma-Ata (1978)."
+      },
+      {
+        "timestamp": "38:16",
+        "seconds": 2296,
+        "professor": "Dani Grifo",
+        "driveId": "17ypCShWbxLRcAdSOLbga_e9r_9OVqU4r",
+        "category": "clave",
+        "highlight": "Clasificación por tamaño y complejidad: hospitales generales básicos (<200 camas, tecnología básica) frente a hospitales de área (~500 camas) y grandes hospitales de referencia."
+      }
+    ]
+  },
+  "16": {
+    "topicId": 16,
+    "professor": "Charo Escrig",
+    "driveId": "1v0e4DQBM2VeRMzt4xW1JvEmtdwcTKie_",
+    "durationMin": 74,
+    "summary": "Clase completa (74 min) sobre residuos sanitarios (grupos I–IV, transporte y almacenamiento), ergonomía en cargas, salud mental laboral (burnout/anhedonia) y prevención con citostáticos.",
+    "tips": [
+      {
+        "timestamp": "19:49",
+        "seconds": 1189,
+        "professor": "Charo Escrig",
+        "driveId": "1v0e4DQBM2VeRMzt4xW1JvEmtdwcTKie_",
+        "category": "clave",
+        "highlight": "Locales de almacenamiento y vehículos de transporte de residuos sanitarios: siempre superficies internas LISAS, impermeables y fáciles de limpiar y desinfectar."
+      },
+      {
+        "timestamp": "54:12",
+        "seconds": 3252,
+        "professor": "Charo Escrig",
+        "driveId": "1v0e4DQBM2VeRMzt4xW1JvEmtdwcTKie_",
+        "category": "trampa",
+        "highlight": "«Esto es lo que preguntan siempre» en manipulación de cargas: espalda recta, flexionar rodillas y NUNCA hacer giros bruscos del tronco (girar siempre moviendo los pies)."
+      },
+      {
+        "timestamp": "58:43",
+        "seconds": 3523,
+        "professor": "Charo Escrig",
+        "driveId": "1v0e4DQBM2VeRMzt4xW1JvEmtdwcTKie_",
+        "category": "clave",
+        "highlight": "Término preguntable en estrés laboral/depresión: ANHEDONIA = incapacidad de experimentar placer o disfrute con actividades cotidianas."
+      },
+      {
+        "timestamp": "68:39",
+        "seconds": 4119,
+        "professor": "Charo Escrig",
+        "driveId": "1v0e4DQBM2VeRMzt4xW1JvEmtdwcTKie_",
+        "category": "trampa",
+        "highlight": "«Importantísimo y preguntable»: medidas de protección en preparación (campana de flujo laminar vertical) y administración de citostáticos (Grupo IV, contenedor azul)."
+      }
+    ]
+  },
+  "17": {
+    "topicId": 17,
+    "professor": "Charo Escrig",
+    "driveId": "1BTlyUMb54JcMp5zB3Q04Kb13VotgnCXn",
+    "durationMin": 73,
+    "summary": "Repaso exhaustivo (73 min) de documentación sanitaria, Ley 41/2002 de Autonomía del Paciente, derechos de acceso y conservación de la Historia Clínica, CMBD y diferencias HCAP vs HCH.",
+    "tips": [
+      {
+        "timestamp": "03:29",
+        "seconds": 209,
+        "professor": "Charo Escrig",
+        "driveId": "1BTlyUMb54JcMp5zB3Q04Kb13VotgnCXn",
+        "category": "clave",
+        "highlight": "La Historia Clínica y la Ley 41/2002 concentran la inmensa mayoría de las preguntas de examen de este tema (junto con la Tarjeta Sanitaria / SIP)."
+      },
+      {
+        "timestamp": "35:32",
+        "seconds": 2132,
+        "professor": "Charo Escrig",
+        "driveId": "1BTlyUMb54JcMp5zB3Q04Kb13VotgnCXn",
+        "category": "trampa",
+        "highlight": "«La pregunta más habitual de este tema en TCAE, enfermería y celadores»: los derechos y límites de acceso a la Historia Clínica (nunca perjuicio a terceros ni anotaciones subjetivas reservadas)."
+      },
+      {
+        "timestamp": "54:12",
+        "seconds": 3252,
+        "professor": "Charo Escrig",
+        "driveId": "1BTlyUMb54JcMp5zB3Q04Kb13VotgnCXn",
+        "category": "trampa",
+        "highlight": "Ojo con el CMBD (Conjunto Mínimo Básico de Datos): recoge datos demográficos, administrativos y diagnósticos/procedimientos codificados, pero NO recoge cuidados de enfermería."
+      },
+      {
+        "timestamp": "69:05",
+        "seconds": 4145,
+        "professor": "Charo Escrig",
+        "driveId": "1BTlyUMb54JcMp5zB3Q04Kb13VotgnCXn",
+        "category": "clave",
+        "highlight": "Diferencia esencial HCAP vs HCH: la Historia Clínica de Atención Primaria (HCAP) recoge siempre historia familiar y longitudinal; la Hospitalaria (HCH) es individual y por episodio."
+      }
+    ]
+  },
+  "18": {
+    "topicId": 18,
+    "professor": "Charo Escrig",
+    "driveId": "1NAdBnRXkf3Nd5EKCRvYYRf40aB0iPzlf",
+    "durationMin": 44,
+    "summary": "Clase directa al grano (44 min) sobre almacén sanitario: tipos de almacenes, gestión de stocks, códigos de barras y pictogramas de sustancias peligrosas preguntados en OPE.",
+    "tips": [
+      {
+        "timestamp": "11:03",
+        "seconds": 663,
+        "professor": "Charo Escrig",
+        "driveId": "1NAdBnRXkf3Nd5EKCRvYYRf40aB0iPzlf",
+        "category": "clave",
+        "highlight": "Parte más preguntable: los 3 tipos de almacén (central, general y de planta/pequeño) y las fases del ciclo de aprovisionamiento (petición, recepción, revisión, guardado y control de stock)."
+      },
+      {
+        "timestamp": "21:04",
+        "seconds": 1264,
+        "professor": "Charo Escrig",
+        "driveId": "1NAdBnRXkf3Nd5EKCRvYYRf40aB0iPzlf",
+        "category": "trampa",
+        "highlight": "Detalle preguntado en test: cada código de barras incluye SIEMPRE un único dígito de control al final para verificar que la lectura es correcta."
+      },
+      {
+        "timestamp": "29:03",
+        "seconds": 1743,
+        "professor": "Charo Escrig",
+        "driveId": "1NAdBnRXkf3Nd5EKCRvYYRf40aB0iPzlf",
+        "category": "trampa",
+        "highlight": "«Dos preguntas reales de la última OPE»: el color de los pictogramas de advertencia/peligro (rombo rojo sobre fondo blanco con símbolo negro) y el icono de «gases bajo presión» (min 33:06)."
+      }
+    ]
+  },
+  "19": {
+    "topicId": 19,
+    "professor": "Dani Grifo",
+    "driveId": "18M-aJW1pF45-eEk9sQNGtvqQv7CQViVi",
+    "durationMin": 73,
+    "summary": "Clase completa (73 min) sobre anatomía de la piel, lesiones primarias vs secundarias, protocolo de aseo encamado, arreglo de camas y signos de muerte.",
+    "tips": [
+      {
+        "timestamp": "10:26",
+        "seconds": 626,
+        "professor": "Dani Grifo",
+        "driveId": "18M-aJW1pF45-eEk9sQNGtvqQv7CQViVi",
+        "category": "clave",
+        "highlight": "En patología cutánea, lo que más cae en oposiciones son las lesiones PRIMARIAS de la piel (mácula, pápula, nódulo, vesícula, ampolla, pústula, habón) frente a las secundarias (costra, escara, úlcera)."
+      },
+      {
+        "timestamp": "38:01",
+        "seconds": 2281,
+        "professor": "Dani Grifo",
+        "driveId": "18M-aJW1pF45-eEk9sQNGtvqQv7CQViVi",
+        "category": "clave",
+        "highlight": "Frecuencia de higiene: aseo corporal completo a diario (o siempre que el paciente lo necesite) y lavado de cabello al menos 1 vez por semana en pacientes encamados."
+      },
+      {
+        "timestamp": "48:06",
+        "seconds": 2886,
+        "professor": "Dani Grifo",
+        "driveId": "18M-aJW1pF45-eEk9sQNGtvqQv7CQViVi",
+        "category": "trampa",
+        "highlight": "Trampa real vista en examen: no confundir «agua y jabón» (para asear) con «aguas jabonosas» (residuo líquido usado que se desecha por el desagüe)."
+      },
+      {
+        "timestamp": "69:49",
+        "seconds": 4189,
+        "professor": "Dani Grifo",
+        "driveId": "18M-aJW1pF45-eEk9sQNGtvqQv7CQViVi",
+        "category": "clave",
+        "highlight": "Cuidados post mortem: distinguir los signos precoces de muerte (ausencia de pulso/respiración, midriasis, EEG plano) de los signos tardíos (algor mortis, livor mortis, rigor mortis)."
+      }
+    ]
+  },
+  "20": {
+    "topicId": 20,
+    "professor": "Dani Grifo",
+    "driveId": "16CX4hBUwEfVt2WPR5g3A0npdOnBYfsk6",
+    "durationMin": 82,
+    "summary": "Dos partes (82 min) sobre mecánica corporal, planos y regiones anatómicas, dispositivos de ayuda a la deambulación (muletas, bastón, andador) y aparato locomotor.",
+    "tips": [
+      {
+        "timestamp": "06:00",
+        "seconds": 360,
+        "professor": "Dani Grifo (P1)",
+        "driveId": "16CX4hBUwEfVt2WPR5g3A0npdOnBYfsk6",
+        "category": "trampa",
+        "highlight": "Biología celular: la meiosis da lugar a 4 células hijas haploides con 23 cromosomas (NO 23 pares), a diferencia de la mitosis (2 células diploides idénticas)."
+      },
+      {
+        "timestamp": "10:45",
+        "seconds": 645,
+        "professor": "Dani Grifo (P1)",
+        "driveId": "16CX4hBUwEfVt2WPR5g3A0npdOnBYfsk6",
+        "category": "clave",
+        "highlight": "Los 3 planos anatómicos (sagital/medio, frontal/coronal y transversal/horizontal) y las 9 regiones abdominales (epigastrio, hipocondrios, fosas ilíacas, hipogastrio) son pregunta habitual."
+      },
+      {
+        "timestamp": "26:09",
+        "seconds": 1569,
+        "professor": "Dani Grifo (P1)",
+        "driveId": "16CX4hBUwEfVt2WPR5g3A0npdOnBYfsk6",
+        "category": "clave",
+        "highlight": "Regla de mecánica corporal: situarse siempre de frente al movimiento y girar en bloque con los pies, evitando torsiones de la columna lumbar."
+      },
+      {
+        "timestamp": "21:13",
+        "seconds": 1273,
+        "professor": "Dani Grifo (P2)",
+        "driveId": "1aN2yEMSkyX_AOSg9HRbatp3_Sxn-FP_o",
+        "category": "trampa",
+        "highlight": "Tejido cartilaginoso: recordar que el cartílago es AVASCULAR (carece de vasos sanguíneos) y se nutre por difusión. Tejido óseo compacto = osteonas o sistemas de Havers."
+      },
+      {
+        "timestamp": "30:27",
+        "seconds": 1827,
+        "professor": "Dani Grifo (P2)",
+        "driveId": "1aN2yEMSkyX_AOSg9HRbatp3_Sxn-FP_o",
+        "category": "clave",
+        "highlight": "Pregunta clásica de anatomía muscular: ¿dónde se encuentran los músculos buccinador y risorio de Santorini? En la CARA."
+      }
+    ]
+  },
   "21": {
     "topicId": 21,
     "professor": "Dani Grifo",
     "driveId": "1q78dOgjig6dbPo8WuUXgzuDARkS6fIdB",
     "durationMin": 79,
-    "summary": "Clase extensa sobre UPP centrada en los puntos más preguntables: diferencia entre categorías I–IV (ojo con categoría III y escara seca en talón), escalas Norton/Braden/EMINA, sedestación máxima, SEMP alta/baja tecnología y valoración nutricional (albúmina).",
+    "summary": "Clase extensa sobre UPP (79 min) centrada en los puntos más preguntables: diferencia entre categorías I–IV (ojo con categoría III y escara seca en talón), escalas Norton/Braden/EMINA, sedestación máxima, SEMP alta/baja tecnología y valoración nutricional (albúmina).",
     "tips": [
       {
         "timestamp": "16:43",
@@ -61,7 +743,7 @@
     "professor": "Sara Rus Valero",
     "driveId": "1VKy6UTHYUqVaIBHtuIQ2kEJiiQ1eoanh",
     "durationMin": 47,
-    "summary": "Clase centrada en las preguntas más repetidas de constantes vitales: colores clásicos de gráfica (pese a la informatización), pulso carotídeo en parada, patrones respiratorios, ruidos de Korotkoff, factores que alteran la pulsioximetría y balance hídrico.",
+    "summary": "Clase centrada en las preguntas más repetidas de constantes vitales (47 min): colores clásicos de gráfica (pese a la informatización), pulso carotídeo en parada, patrones respiratorios, ruidos de Korotkoff, factores que alteran la pulsioximetría y balance hídrico.",
     "tips": [
       {
         "timestamp": "08:47",
@@ -121,12 +803,176 @@
       }
     ]
   },
+  "23": {
+    "topicId": 23,
+    "professor": "Sara Rus Valero",
+    "driveId": "1vAkbkl8neapB52-lH9Oi7iKIRBXCe1-O",
+    "durationMin": 50,
+    "summary": "Clase muy práctica (50 min) sobre aparato respiratorio, volúmenes pulmonares, dispositivos de oxigenoterapia (Venturi y humidificador), intubación y cuidados en traqueotomía.",
+    "tips": [
+      {
+        "timestamp": "07:09",
+        "seconds": 429,
+        "professor": "Sara Rus Valero",
+        "driveId": "1vAkbkl8neapB52-lH9Oi7iKIRBXCe1-O",
+        "category": "clave",
+        "highlight": "No perder demasiado tiempo en anatomía menor y centrarse en los 4 volúmenes respiratorios principales y en los dispositivos de oxigenoterapia, que concentran las preguntas de oposición."
+      },
+      {
+        "timestamp": "18:00",
+        "seconds": 1080,
+        "professor": "Sara Rus Valero",
+        "driveId": "1vAkbkl8neapB52-lH9Oi7iKIRBXCe1-O",
+        "category": "trampa",
+        "highlight": "¡Trampa del manual de Conselleria! Aunque en planta se suele poner humidificador por defecto, el manual oficial establece que por debajo de 4 litros/min NO es necesario utilizar humidificador."
+      },
+      {
+        "timestamp": "31:29",
+        "seconds": 1889,
+        "professor": "Sara Rus Valero",
+        "driveId": "1vAkbkl8neapB52-lH9Oi7iKIRBXCe1-O",
+        "category": "clave",
+        "highlight": "Competencia muy preguntada en paciente intubado: la higiene bucal y de comisuras debe ser DIARIA (con clorhexidina/antiséptico para prevenir neumonía asociada a ventilación)."
+      },
+      {
+        "timestamp": "49:12",
+        "seconds": 2952,
+        "professor": "Sara Rus Valero",
+        "driveId": "1vAkbkl8neapB52-lH9Oi7iKIRBXCe1-O",
+        "category": "mnemotecnica",
+        "highlight": "Pregunta clásica sobre mascarilla Venturi: qué significa la marca «31/6» o «35/8» → el primer número es el % de O2 (FiO2) y el segundo son los litros/minuto a regular en el caudalímetro."
+      }
+    ]
+  },
+  "24": {
+    "topicId": 24,
+    "professor": "Dani Grifo",
+    "driveId": "17A-H4I-LUuWJE1kLnkhD2SXHq5owDMpb",
+    "durationMin": 116,
+    "summary": "Dos clases completas (116 min) sobre eliminación urinaria y fecal, enemas, sondajes vesicales y digestivos, drenajes quirúrgicos y tipos de ostomías.",
+    "tips": [
+      {
+        "timestamp": "32:50",
+        "seconds": 1970,
+        "professor": "Dani Grifo (P1)",
+        "driveId": "17A-H4I-LUuWJE1kLnkhD2SXHq5owDMpb",
+        "category": "clave",
+        "highlight": "Diferencia clave en enemas: en el enema de retención (oleoso/medicamentoso) el paciente debe retener la solución al menos 30 minutos (30–60 min), frente a los 5–10 min del enema de limpieza."
+      },
+      {
+        "timestamp": "49:20",
+        "seconds": 2960,
+        "professor": "Dani Grifo (P1)",
+        "driveId": "17A-H4I-LUuWJE1kLnkhD2SXHq5owDMpb",
+        "category": "trampa",
+        "highlight": "Pregunta fija de examen sobre sondas: ponen 4 nombres y preguntan cuál NO es vesical o cuál NO es nasogástrica (ej. mezclan Levin, Linton y Sengstaken-Blakemore con Foley — ¡Foley es urológica!, min 07:14 P2)."
+      },
+      {
+        "timestamp": "06:18",
+        "seconds": 378,
+        "professor": "Dani Grifo (P2)",
+        "driveId": "1D6HmDriTA_VyCIW1BRkBswJiv_B0rFyT",
+        "category": "clave",
+        "highlight": "Sonda de Linton: lleva un único balón gástrico grande en forma de pera (~600 ml) para compresión gástrica, frente a la Sengstaken-Blakemore (2 balones: esofágico y gástrico)."
+      },
+      {
+        "timestamp": "38:17",
+        "seconds": 2297,
+        "professor": "Dani Grifo (P2)",
+        "driveId": "1D6HmDriTA_VyCIW1BRkBswJiv_B0rFyT",
+        "category": "clave",
+        "highlight": "Colostomías: según el tramo del colon donde se realice el estoma cambia la consistencia de las heces (ascendente = líquidas e irritantes · transversa = pastosas · descendente/sigmoide = formadas)."
+      }
+    ]
+  },
+  "25": {
+    "topicId": 25,
+    "professor": "Sara Rus Valero",
+    "driveId": "1O-bzgfWaz96ZE7xtpuoL3-t8nfzdI5i5",
+    "durationMin": 63,
+    "summary": "Clase muy clara (63 min) sobre alimentación vs nutrición, macronutrientes, tipos de fibra, dietas terapéuticas, selección SNG vs PEG y lactancia materna.",
+    "tips": [
+      {
+        "timestamp": "07:49",
+        "seconds": 469,
+        "professor": "Sara Rus Valero",
+        "driveId": "1O-bzgfWaz96ZE7xtpuoL3-t8nfzdI5i5",
+        "category": "mnemotecnica",
+        "highlight": "Pregunta habitual básica: la ALIMENTACIÓN es un acto voluntario y consciente (educable), mientras que la NUTRICIÓN es involuntaria e inconsciente (la realiza el organismo)."
+      },
+      {
+        "timestamp": "20:54",
+        "seconds": 1254,
+        "professor": "Sara Rus Valero",
+        "driveId": "1O-bzgfWaz96ZE7xtpuoL3-t8nfzdI5i5",
+        "category": "trampa",
+        "highlight": "«Ojo cuidado, pregunta habitual»: no toda la fibra actúa igual — la fibra INSOLUBLE combate el estreñimiento (aumenta bolo fecal), mientras que la SOLUBLE regula diarrea, colesterol y glucemia."
+      },
+      {
+        "timestamp": "46:31",
+        "seconds": 2791,
+        "professor": "Sara Rus Valero",
+        "driveId": "1O-bzgfWaz96ZE7xtpuoL3-t8nfzdI5i5",
+        "category": "clave",
+        "highlight": "Elección de vía en nutrición enteral según duración prevista: menos de 4–6 semanas → sonda nasogástrica (SNG); más de 6 semanas → ostomía (gastrostomía PEG)."
+      },
+      {
+        "timestamp": "57:06",
+        "seconds": 3426,
+        "professor": "Sara Rus Valero",
+        "driveId": "1O-bzgfWaz96ZE7xtpuoL3-t8nfzdI5i5",
+        "category": "clave",
+        "highlight": "Lactancia materna: a demanda y exclusiva hasta los 6 meses; dominar la evolución de la leche (calostro → leche de transición → leche madura)."
+      }
+    ]
+  },
+  "26": {
+    "topicId": 26,
+    "professor": "Charo Escrig",
+    "driveId": "1Pu5bfFQQurxYu35NpHKYjMlII3Uewi19",
+    "durationMin": 79,
+    "summary": "Clase muy completa (79 min) sobre símbolos de envases farmacéuticos, LADME, farmacodinámica, reglas mnemotécnicas de grupos farmacológicos y técnicas por vías.",
+    "tips": [
+      {
+        "timestamp": "10:53",
+        "seconds": 653,
+        "professor": "Charo Escrig",
+        "driveId": "1Pu5bfFQQurxYu35NpHKYjMlII3Uewi19",
+        "category": "trampa",
+        "highlight": "Símbolos y siglas de los envases de medicamentos: EFG (Especialidad Farmacéutica Genérica), estrella de conservación en frío, círculo partido (estupefaciente/psicotrópico) y triángulo de conducción caen muchísimo."
+      },
+      {
+        "timestamp": "33:42",
+        "seconds": 2022,
+        "professor": "Charo Escrig",
+        "driveId": "1Pu5bfFQQurxYu35NpHKYjMlII3Uewi19",
+        "category": "clave",
+        "highlight": "Fase de Excreción (última letra del LADME): la vía de eliminación principal y más preguntada de los fármacos es la vía RENAL (orina)."
+      },
+      {
+        "timestamp": "51:10",
+        "seconds": 3070,
+        "professor": "Charo Escrig",
+        "driveId": "1Pu5bfFQQurxYu35NpHKYjMlII3Uewi19",
+        "category": "mnemotecnica",
+        "highlight": "Regla de oro para clasificación farmacológica: todos los acabados en «-MIMÉTICOS» ESTIMULAN (imitan), y todos los acabados en «-LÍTICOS» INHIBEN (bloquean)."
+      },
+      {
+        "timestamp": "68:16",
+        "seconds": 4096,
+        "professor": "Charo Escrig",
+        "driveId": "1Pu5bfFQQurxYu35NpHKYjMlII3Uewi19",
+        "category": "clave",
+        "highlight": "Administración oftálmica: limpiar primero el ojo con gasa estéril empapada en suero fisiológico SIEMPRE de dentro hacia fuera (una gasa distinta por ojo). Vía vaginal/genitourinaria: posición ginecológica o litotomía (min 72:42)."
+      }
+    ]
+  },
   "27": {
     "topicId": 27,
     "professor": "Charo Escrig",
     "driveId": "1Ne6gmYDDuV76QypJsprhlpwTCIiXFzr_",
     "durationMin": 46,
-    "summary": "Repaso completo de termoterapia, crioterapia e hidroterapia incidiendo en las contraindicaciones del calor, preparación segura de bolsas térmicas, distancia exacta de infrarrojos y técnicas de baños y chorros.",
+    "summary": "Repaso completo (46 min) de termoterapia, crioterapia e hidroterapia incidiendo en las contraindicaciones del calor, preparación segura de bolsas térmicas, distancia exacta de infrarrojos y técnicas de baños y chorros.",
     "tips": [
       {
         "timestamp": "03:08",
@@ -170,60 +1016,207 @@
       }
     ]
   },
+  "28": {
+    "topicId": 28,
+    "professor": "Dani Grifo",
+    "driveId": "1CQT6fwRCIs7i5vqGvzUY9k7tXYfYVsa5",
+    "durationMin": 126,
+    "summary": "Dos partes completas (126 min) sobre pruebas diagnósticas (ECG, EEG, EMG, colonoscopia), exploración ginecológica, sinónimos de posiciones anatómicas, preparación quirúrgica e instrumental de hemostasia.",
+    "tips": [
+      {
+        "timestamp": "18:47",
+        "seconds": 1127,
+        "professor": "Dani Grifo (P1)",
+        "driveId": "1CQT6fwRCIs7i5vqGvzUY9k7tXYfYVsa5",
+        "category": "mnemotecnica",
+        "highlight": "No confundir pruebas eléctricas: EEG (electroencefalograma = encéfalo/cerebro) vs EMG (electromiograma = «mio» de músculo)."
+      },
+      {
+        "timestamp": "22:59",
+        "seconds": 1379,
+        "professor": "Dani Grifo (P1)",
+        "driveId": "1CQT6fwRCIs7i5vqGvzUY9k7tXYfYVsa5",
+        "category": "clave",
+        "highlight": "Derivaciones precordiales del ECG: el electrodo V1 (el primero y más preguntado) se coloca en el 4º espacio intercostal derecho, borde paraesternal derecho."
+      },
+      {
+        "timestamp": "15:08",
+        "seconds": 908,
+        "professor": "Dani Grifo (P2)",
+        "driveId": "1Gv8TiEOjobXdwlJWA7PR4vXHjvbsjzSB",
+        "category": "trampa",
+        "highlight": "«Lo más importante en posiciones anatómicas»: aprender TODOS los sinónimos (Trendelenburg = antishock; Morestin = anti-Trendelenburg; Roser = Proetz; Sims = inglesa; Litotomía = ginecológica)."
+      },
+      {
+        "timestamp": "31:38",
+        "seconds": 1898,
+        "professor": "Dani Grifo (P2)",
+        "driveId": "1Gv8TiEOjobXdwlJWA7PR4vXHjvbsjzSB",
+        "category": "trampa",
+        "highlight": "Rasurado preoperatorio: NUNCA rasurar dentro del quirófano; si hace falta retirar vello, usar cortadora/rasuradora eléctrica limitándose estrictamente a la zona de la incisión."
+      },
+      {
+        "timestamp": "50:45",
+        "seconds": 3045,
+        "professor": "Dani Grifo (P2)",
+        "driveId": "1Gv8TiEOjobXdwlJWA7PR4vXHjvbsjzSB",
+        "category": "clave",
+        "highlight": "Instrumental quirúrgico de hemostasia (para cortar sangrado): pinzas de Pean, Kocher, Crile y Mosquito — conviene reconocer sus nombres para descartar en preguntas test."
+      }
+    ]
+  },
+  "29": {
+    "topicId": 29,
+    "professor": "Jorge Esfors",
+    "driveId": "16ch4EEj5KnhqP4MLHCcWXVIIUsPUiUcU",
+    "durationMin": 183,
+    "summary": "Trilogía magistral (3 partes · 183 min) sobre urgencias/emergencias, escala de Glasgow, RCP, apertura de vía aérea por edades, quemaduras, electricidad (electrocución vs fulguración) y lesiones por frío.",
+    "tips": [
+      {
+        "timestamp": "53:08",
+        "seconds": 3188,
+        "professor": "Jorge Esfors (P1)",
+        "driveId": "16ch4EEj5KnhqP4MLHCcWXVIIUsPUiUcU",
+        "category": "clave",
+        "highlight": "Pregunta real de oposición: la Escala de Glasgow (3 a 15 puntos) mide 3 parámetros — Apertura Ocular (1–4), Respuesta Verbal (1–5) y Respuesta Motora (1–6)."
+      },
+      {
+        "timestamp": "08:46",
+        "seconds": 526,
+        "professor": "Jorge Esfors (P2)",
+        "driveId": "1rcLHteLvfcZEONZDI8py14ElGKRNGkUo",
+        "category": "trampa",
+        "highlight": "¡Trampa de oro en apertura de vía aérea (maniobra frente-mentón)! Adultos: hiperextensión marcada · Niños: hiperextensión moderada · Lactantes: posición NEUTRA (sin hiperextensión)."
+      },
+      {
+        "timestamp": "46:55",
+        "seconds": 2815,
+        "professor": "Jorge Esfors (P2)",
+        "driveId": "1rcLHteLvfcZEONZDI8py14ElGKRNGkUo",
+        "category": "clave",
+        "highlight": "Dolor en quemaduras: 1er grado dolorosas · 2º grado MUY dolorosas (flictenas) · 3er grado INDOLORAS por destrucción de terminaciones nerviosas. Quemaduras eléctricas: siempre traslado hospitalario (lesión de entrada y salida, min 58:23)."
+      },
+      {
+        "timestamp": "05:19",
+        "seconds": 319,
+        "professor": "Jorge Esfors (P3)",
+        "driveId": "1-AMcqB3_ECjNX3M69_cDvHhH5zcg4HsH",
+        "category": "trampa",
+        "highlight": "Congelaciones en pies: NO retirar el calzado si la lesión afecta a los pies (al haber perdido sensibilidad agravaríamos el daño). Y en hipotermia consciente: bebidas calientes pero NUNCA alcohol (min 09:57)."
+      },
+      {
+        "timestamp": "10:31",
+        "seconds": 631,
+        "professor": "Jorge Esfors (P3)",
+        "driveId": "1-AMcqB3_ECjNX3M69_cDvHhH5zcg4HsH",
+        "category": "mnemotecnica",
+        "highlight": "Diferencia exacta en lesiones por electricidad: FULGURACIÓN = producida por un rayo (natural) · ELECTROCUCIÓN = descarga eléctrica artificial (enchufe, cableado)."
+      }
+    ]
+  },
+  "30": {
+    "topicId": 30,
+    "professor": "Charo Escrig",
+    "driveId": "14-6FG3HtfPMwH6JtG9gTLJZNB9hsIWi7",
+    "durationMin": 123,
+    "summary": "Dos clases completas (123 min) sobre cadena epidemiológica, endemia/epidemia/pandemia, estudio EPINE, eficacia preventiva CDC, aislamientos, lavado de manos y uso correcto de EPIs.",
+    "tips": [
+      {
+        "timestamp": "04:05",
+        "seconds": 245,
+        "professor": "Charo Escrig (P1)",
+        "driveId": "14-6FG3HtfPMwH6JtG9gTLJZNB9hsIWi7",
+        "category": "trampa",
+        "highlight": "«Una pregunta aquí siempre suele caer últimamente»: dominar al dedillo los 5 Momentos de la OMS para la Higiene de Manos y las indicaciones de solución hidroalcohólica vs agua y jabón."
+      },
+      {
+        "timestamp": "12:05",
+        "seconds": 725,
+        "professor": "Charo Escrig (P1)",
+        "driveId": "14-6FG3HtfPMwH6JtG9gTLJZNB9hsIWi7",
+        "category": "clave",
+        "highlight": "Signo clínico clásico: las manchas de Koplik son patognomónicas del SARAMPIÓN. Diferenciar Endemia (localizada), Epidemia (brote por encima de lo esperado) y Pandemia (cruza fronteras, min 18:44)."
+      },
+      {
+        "timestamp": "51:17",
+        "seconds": 3077,
+        "professor": "Charo Escrig (P1)",
+        "driveId": "14-6FG3HtfPMwH6JtG9gTLJZNB9hsIWi7",
+        "category": "clave",
+        "highlight": "Siglas preguntables: EPINE = Estudio de Prevalencia de las Infecciones Nosocomiales en España."
+      },
+      {
+        "timestamp": "43:12",
+        "seconds": 2592,
+        "professor": "Charo Escrig (P2)",
+        "driveId": "1OiPiYBzqgh0Q2GvfmWILPq1pUHIbJ6AJ",
+        "category": "trampa",
+        "highlight": "Detalle práctico de examen: NO aplicarse crema de manos durante el turno laboral porque resta eficacia a los preparados de base alcohólica; aplicarla al finalizar la jornada."
+      },
+      {
+        "timestamp": "50:59",
+        "seconds": 3059,
+        "professor": "Charo Escrig (P2)",
+        "driveId": "1OiPiYBzqgh0Q2GvfmWILPq1pUHIbJ6AJ",
+        "category": "clave",
+        "highlight": "Lavado de manos quirúrgico: duración aproximada de 5 minutos manteniendo siempre las manos más altas que los codos para que el agua escurra hacia abajo."
+      }
+    ]
+  },
   "31": {
     "topicId": 31,
     "professor": "Rubén Peña",
     "driveId": "1EnsIWcs_3HlgiVkBJLDRA_oQofQm2zO_",
-    "durationMin": 64,
-    "summary": "Análisis detallado de métodos de esterilización, materiales de empaquetado, funcionamiento de autoclaves de prevacío y programa Flash, Test de Bowie-Dick, óxido de etileno, gas plasma y circuitos de la Central de Esterilización.",
+    "durationMin": 120,
+    "summary": "Dos partes completas (120 min) sobre antisépticos y desinfectantes, termodesinfección, código de colores de ropa hospitalaria, autoclave prevacío, Test de Bowie-Dick, óxido de etileno y controles de esterilización.",
     "tips": [
       {
-        "timestamp": "05:41",
-        "seconds": 341,
-        "professor": "Rubén Peña",
-        "driveId": "1EnsIWcs_3HlgiVkBJLDRA_oQofQm2zO_",
+        "timestamp": "14:01",
+        "seconds": 841,
+        "professor": "Rubén Peña (P1)",
+        "driveId": "1iy9McmQnG_tyW-eZxa1WJMS3_mFQvII6",
+        "category": "trampa",
+        "highlight": "Contraindicación muy preguntada de la povidona yodada: la absorción de yodo puede provocar alteraciones tiroideas (evitar en recién nacidos, embarazadas y patología tiroidea)."
+      },
+      {
+        "timestamp": "36:31",
+        "seconds": 2191,
+        "professor": "Rubén Peña (P1)",
+        "driveId": "1iy9McmQnG_tyW-eZxa1WJMS3_mFQvII6",
         "category": "clave",
-        "highlight": "Valor D: tiempo necesario para reducir el 90 % de los microorganismos a una temperatura concreta — concepto clave para diferenciar eficacia de ciclos."
+        "highlight": "Lavado automático y termodesinfección: lavado inicial a menos de 45 °C (para no coagular sangre ni proteínas sobre el instrumental) y termodesinfección por encima de 85–90 °C durante 10 min."
+      },
+      {
+        "timestamp": "40:56",
+        "seconds": 2456,
+        "professor": "Rubén Peña (P1)",
+        "driveId": "1iy9McmQnG_tyW-eZxa1WJMS3_mFQvII6",
+        "category": "mnemotecnica",
+        "highlight": "Código de colores de bolsas de ropa sucia hospitalaria: Blanca = ropa sucia normal · Amarilla = ropa húmeda o muy manchada · Roja = ropa operatoria o contaminada."
       },
       {
         "timestamp": "14:50",
         "seconds": 890,
-        "professor": "Rubén Peña",
+        "professor": "Rubén Peña (P2)",
         "driveId": "1EnsIWcs_3HlgiVkBJLDRA_oQofQm2zO_",
         "category": "clave",
-        "highlight": "Empaquetado imprescindible en examen: Tyvek-Mylar (grado médico, indispensable en peróxido de hidrógeno plasma) frente a papel Kraft (grado no médico)."
-      },
-      {
-        "timestamp": "21:25",
-        "seconds": 1285,
-        "professor": "Rubén Peña",
-        "driveId": "1EnsIWcs_3HlgiVkBJLDRA_oQofQm2zO_",
-        "category": "trampa",
-        "highlight": "Autoclaves de vapor: gravitatorio vs prevacío — el más usado en el medio hospitalario es el de PREVACÍO. El programa Flash solo se usa en miniclave quirúrgico por urgencia extrema."
+        "highlight": "Empaquetado imprescindible en examen: Tyvek-Mylar (grado médico, indispensable en peróxido de hidrógeno plasma) frente a papel Kraft (grado no médico). Autoclave más usado en hospital: PREVACÍO (min 21:25)."
       },
       {
         "timestamp": "28:22",
         "seconds": 1702,
-        "professor": "Rubén Peña",
+        "professor": "Rubén Peña (P2)",
         "driveId": "1EnsIWcs_3HlgiVkBJLDRA_oQofQm2zO_",
         "category": "trampa",
-        "highlight": "Test de Bowie-Dick: paquete envuelto en papel crepado colocado en la parte INFERIOR junto a la puerta del autoclave, ciclo a 134 °C durante 3 minutos; viraje homogéneo = ausencia de bolsas de aire."
+        "highlight": "Test de Bowie-Dick: paquete envuelto en papel crepado colocado en la parte INFERIOR junto a la puerta del autoclave, ciclo a 134 °C durante 3 minutos; viraje homogéneo = sin bolsas de aire."
       },
       {
         "timestamp": "34:45",
         "seconds": 2085,
-        "professor": "Rubén Peña",
+        "professor": "Rubén Peña (P2)",
         "driveId": "1EnsIWcs_3HlgiVkBJLDRA_oQofQm2zO_",
         "category": "trampa",
-        "highlight": "Óxido de etileno: es muy tóxico y exige aireación en cabina de 10 a 12 horas. «¿Hay que saberse estos números? Sí, el óxido de etileno es uno de los más preguntables»."
-      },
-      {
-        "timestamp": "45:39",
-        "seconds": 2739,
-        "professor": "Rubén Peña",
-        "driveId": "1EnsIWcs_3HlgiVkBJLDRA_oQofQm2zO_",
-        "category": "mnemotecnica",
-        "highlight": "Frecuencia de los 3 controles de esterilización: Físico en CADA CICLO · Químico en CADA PAQUETE · Biológico periódico/semanal y en implantes (único que garantiza esterilidad real)."
+        "highlight": "Óxido de etileno: exige aireación en cabina de 10 a 12 horas. Controles de esterilización (min 45:39): Físico en CADA CICLO · Químico en CADA PAQUETE · Biológico periódico/semanal e implantes."
       }
     ]
   },
@@ -232,7 +1225,7 @@
     "professor": "Charo Escrig",
     "driveId": "1-CCi40vZNwqndX4HQULhD6cwA8--7HWE",
     "durationMin": 67,
-    "summary": "Clase magistral sobre muestras biológicas (orina, heces, sangre, LCR y esputo): trampas clásicas de recogida, errores de refrigeración, bolsa pediátrica, diferenciación parásitos vs oxiuros y conservación.",
+    "summary": "Clase magistral (67 min) sobre muestras biológicas (orina, heces, sangre, LCR y esputo): trampas clásicas de recogida, errores de refrigeración, bolsa pediátrica, diferenciación parásitos vs oxiuros y conservación.",
     "tips": [
       {
         "timestamp": "11:45",
@@ -281,6 +1274,55 @@
         "driveId": "1-CCi40vZNwqndX4HQULhD6cwA8--7HWE",
         "category": "trampa",
         "highlight": "«Importante y preguntable»: NUNCA refrigerar hemocultivos (mantener a temperatura ambiente/estufa) ni líquido cefalorraquídeo — LCR (min 51:51)."
+      }
+    ]
+  },
+  "33": {
+    "topicId": 33,
+    "professor": "Charo Escrig",
+    "driveId": "1vxEFP9UHFNKZ97KpQQu5m2blZqptxEfV",
+    "durationMin": 119,
+    "summary": "Dos partes completas (119 min) sobre paciente geriátrico, cambios sensoriales (gerontoxón, ptosis, presbicia), escalas de valoración (Barthel, Katz, Pfeiffer, GDS Reisberg), demencia vs delirium y cuidados al final de la vida.",
+    "tips": [
+      {
+        "timestamp": "06:30",
+        "seconds": 390,
+        "professor": "Charo Escrig (P1)",
+        "driveId": "1vxEFP9UHFNKZ97KpQQu5m2blZqptxEfV",
+        "category": "clave",
+        "highlight": "Definición de paciente geriátrico: persona que cumple dos o más criterios (edad avanzada >65–75 años, pluripatología, incapacidad funcional, patología mental o problemática social)."
+      },
+      {
+        "timestamp": "23:09",
+        "seconds": 1389,
+        "professor": "Charo Escrig (P1)",
+        "driveId": "1vxEFP9UHFNKZ97KpQQu5m2blZqptxEfV",
+        "category": "clave",
+        "highlight": "Cambios oculares muy preguntados en el anciano: ptosis palpebral (párpados caídos), miosis senil (pupila más pequeña), presbicia, GERONTOXÓN (arco senil lipídico alrededor del iris) y xantelasma."
+      },
+      {
+        "timestamp": "59:47",
+        "seconds": 3587,
+        "professor": "Charo Escrig (P1)",
+        "driveId": "1vxEFP9UHFNKZ97KpQQu5m2blZqptxEfV",
+        "category": "clave",
+        "highlight": "Escala GDS de Reisberg (Escala de Deterioro Global): valora las 7 fases evolutivas del deterioro cognitivo / demencia (Alzheimer)."
+      },
+      {
+        "timestamp": "66:04",
+        "seconds": 3964,
+        "professor": "Charo Escrig (P1)",
+        "driveId": "1vxEFP9UHFNKZ97KpQQu5m2blZqptxEfV",
+        "category": "trampa",
+        "highlight": "¡Diferencia estrella de examen! En la DEMENCIA NO hay alteración del nivel de conciencia (inicio lento y progresivo), mientras que en el DELIRIUM (síndrome confusional agudo) SÍ hay alteración fluctuante de la conciencia."
+      },
+      {
+        "timestamp": "24:03",
+        "seconds": 1443,
+        "professor": "Charo Escrig (P2)",
+        "driveId": "1pPdBPyzWdyFIBVo2KKGlKscBKG0IBsOd",
+        "category": "clave",
+        "highlight": "Cuidados al final de la vida: el profesional responsable está obligado a consultar el Registro de Voluntades Anticipadas para respetar las decisiones previas del paciente."
       }
     ]
   }

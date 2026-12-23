@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tamara-tcae-v1';
+const CACHE_NAME = 'tamara-tcae-v2';
 const CORE_ASSETS = [
   '/opo-tamara-tcae/',
   '/opo-tamara-tcae/index.html',
