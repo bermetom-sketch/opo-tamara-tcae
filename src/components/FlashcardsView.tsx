@@ -93,7 +93,6 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
       if (m.mastered) continue;
       const q = QUESTIONS_BY_ID[m.questionId];
       if (!q) continue;
-      const t = TOPICS_BY_ID[q.topicId];
       out.push({
         id: `mistake_${q.id}`,
         topicId: q.topicId,
@@ -101,7 +100,6 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
         back: `Respuesta correcta: ${q.options[q.correctIndex]}`,
         mnemonic:
           q.explanation ||
-          t?.examTraps[0] ||
           'Repásala hoy y vuelve a acertarla en tu test de refuerzo.',
         tag: 'concepto',
       });

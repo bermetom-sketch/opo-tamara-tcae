@@ -49,6 +49,56 @@ function shuffle<T>(arr: T[]): T[] {
   return copy;
 }
 
+const GENERIC_STOPWORDS = new Set([
+  'respuesta', 'respuestas', 'correcta', 'correctas', 'incorrecta', 'incorrectas',
+  'siguiente', 'siguientes', 'todas', 'todos', 'ninguna', 'ninguno', 'segun', 'sobre',
+  'entre', 'cuando', 'donde', 'cuales', 'quien', 'puede', 'pueden', 'deben', 'tienen',
+  'tiene', 'siempre', 'nunca', 'paciente', 'pacientes', 'sanitario', 'sanitaria',
+  'sanitarios', 'sanitarias', 'personal', 'general', 'salud', 'sistema', 'decreto',
+  'articulo', 'norma', 'valenciana', 'comunitat', 'generalitat', 'conselleria',
+  'hospital', 'enfermeria', 'auxiliar', 'cuidados', 'examen', 'pregunta', 'trampa',
+  'consejo', 'clase', 'video', 'minuto', 'mediante', 'desde', 'hasta', 'durante',
+  'antes', 'despues', 'tambien', 'siendo', 'estos', 'estas', 'aquellos', 'aquellas',
+  'senale', 'indique', 'cierto', 'cierta', 'falso', 'falsa', 'verdadera', 'verdadero',
+]);
+
+function extractDomainTokens(text: string): Set<string> {
+  const normalized = text
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+  const tokens = normalized.match(/[a-z0-9]{5,}/g) || [];
+  const out = new Set<string>();
+  for (const tok of tokens) {
+    if (!GENERIC_STOPWORDS.has(tok)) out.add(tok);
+  }
+  return out;
+}
+
+function findRelevantVideoTip(
+  q: Question,
+  videoInsight?: TopicVideoSummary
+): TopicVideoSummary['tips'][number] | null {
+  if (!videoInsight || !videoInsight.tips.length) return null;
+  const qTokens = extractDomainTokens(`${q.question} ${q.options[q.correctIndex] || ''}`);
+  if (qTokens.size === 0) return null;
+
+  let bestTip: TopicVideoSummary['tips'][number] | null = null;
+  let bestScore = 0;
+  for (const tip of videoInsight.tips) {
+    const tipTokens = extractDomainTokens(tip.highlight);
+    let overlap = 0;
+    for (const tok of qTokens) {
+      if (tipTokens.has(tok)) overlap++;
+    }
+    if (overlap > bestScore) {
+      bestScore = overlap;
+      bestTip = tip;
+    }
+  }
+  return bestScore >= 2 ? bestTip : null;
+}
+
 export interface LaunchTestRequest {
   mode: TestMode;
   topicId?: number;
@@ -433,10 +483,9 @@ export const TestsView: React.FC<TestsViewProps> = ({
                     <CheckCircle2 size={14} style={{ verticalAlign: '-2px', marginRight: 6, color: 'var(--success)' }} />
                     Correcta: {q.options[q.correctIndex]}
                   </div>
-                  {(q.explanation || t?.examTraps[0]) && (
+                  {q.explanation && (
                     <div className="mnemonic-box">
-                      <strong>Clave para no volver a fallarla:</strong>{' '}
-                      {q.explanation || t?.examTraps[0] || t?.keyPoints[0]}
+                      <strong>Justificación:</strong> {q.explanation}
                     </div>
                   )}
                 </section>
@@ -456,6 +505,7 @@ export const TestsView: React.FC<TestsViewProps> = ({
     const isCorrect = isAnswered && chosen === q.correctIndex;
     const topic = TOPICS_BY_ID[q.topicId];
     const videoInsight = VIDEO_INSIGHTS[String(q.topicId)];
+    const relevantVideoTip = findRelevantVideoTip(q, videoInsight);
     const pct = Math.round(((session.currentIndex + 1) / session.questions.length) * 100);
     const answeredCount = Object.keys(session.answers).length;
     const letters = ['A', 'B', 'C', 'D'];
@@ -639,17 +689,32 @@ export const TestsView: React.FC<TestsViewProps> = ({
                     : '¡Anota este refuerzo! La guardamos para repetirla.'}
                 </strong>
               </div>
-              <p style={{ margin: 0, fontSize: '0.84rem' }}>
-                {q.explanation ||
-                  topic?.examTraps[0] ||
-                  topic?.keyPoints[0] ||
-                  `Respuesta correcta: ${letters[q.correctIndex]}.`}
+              <p style={{ margin: 0, fontSize: '0.84rem', lineHeight: 1.45 }}>
+                {q.explanation ? (
+                  <>
+                    <strong>Justificación:</strong> {q.explanation}
+                  </>
+                ) : (
+                  <>
+                    <strong>Respuesta correcta ({letters[q.correctIndex]}):</strong>{' '}
+                    {q.options[q.correctIndex]}
+                  </>
+                )}
               </p>
-              {!isCorrect && videoInsight && videoInsight.tips[0] && (
-                <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>
+              {!isCorrect && videoInsight && relevantVideoTip && (
+                <div
+                  style={{
+                    fontSize: '0.8rem',
+                    color: 'var(--text-secondary)',
+                    paddingTop: 6,
+                    borderTop: '1px solid var(--border)',
+                  }}
+                >
                   <Sparkles size={13} style={{ verticalAlign: '-2px', marginRight: 4, color: 'var(--warm)' }} />
-                  <strong>Clase {videoInsight.professor} (min {videoInsight.tips[0].timestamp}):</strong>{' '}
-                  {videoInsight.tips[0].highlight}
+                  <strong>
+                    Relacionado en clase ({videoInsight.professor} · min {relevantVideoTip.timestamp}):
+                  </strong>{' '}
+                  {relevantVideoTip.highlight}
                 </div>
               )}
             </div>
