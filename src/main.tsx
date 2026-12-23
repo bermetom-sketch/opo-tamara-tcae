@@ -6,7 +6,14 @@ import './styles/index.css';
 if ('serviceWorker' in navigator && import.meta.env.PROD) {
   window.addEventListener('load', () => {
     navigator.serviceWorker
-      .register('/opo-tamara-tcae/sw.js')
+      .register('/opo-tamara-tcae/sw.js', { updateViaCache: 'none' })
+      .then((reg) => {
+        document.addEventListener('visibilitychange', () => {
+          if (document.visibilityState === 'visible') {
+            reg.update().catch(() => {});
+          }
+        });
+      })
       .catch((err) => console.warn('SW registration skipped:', err));
   });
 }
