@@ -1,0 +1,140 @@
+{
+  "entities": {
+    "StudyProfile": {
+      "title": "Study Profile",
+      "description": "Tamara's personal study goals, streak, exam mode, and concurso baremo estimate",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128 },
+        "displayName": { "type": "string", "maxLength": 80 },
+        "streakDays": { "type": "integer", "minimum": 0, "maximum": 3650 },
+        "bestStreak": { "type": "integer", "minimum": 0, "maximum": 3650 },
+        "lastStudyDate": { "type": "string", "maxLength": 16 },
+        "dailyGoalQuestions": { "type": "integer", "minimum": 5, "maximum": 200 },
+        "targetScore": { "type": "number", "minimum": 67.5, "maximum": 150 },
+        "examTurn": { "type": "string", "enum": ["libre", "interna"] },
+        "totalXP": { "type": "integer", "minimum": 0, "maximum": 10000000 },
+        "baremoMonthsSNS": { "type": "number", "minimum": 0, "maximum": 480 },
+        "baremoMonthsOther": { "type": "number", "minimum": 0, "maximum": 480 },
+        "baremoCoursesPts": { "type": "number", "minimum": 0, "maximum": 35 },
+        "baremoValenciano": { "type": "string", "enum": ["none", "A1", "A2", "B1", "B2", "C1", "C2"] },
+        "baremoIdiomas": { "type": "string", "enum": ["none", "A1", "A2", "B1", "B2", "C1", "C2"] },
+        "updatedAt": { "type": "integer" }
+      },
+      "required": ["ownerId", "streakDays", "bestStreak", "dailyGoalQuestions", "targetScore", "examTurn", "totalXP", "updatedAt"]
+    },
+    "TopicProgress": {
+      "title": "Topic Progress",
+      "description": "Per-topic study status, confidence rating, study rounds, and personal notes for each of the 33 official CO/30/24 topics",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128 },
+        "topicId": { "type": "integer", "minimum": 1, "maximum": 33 },
+        "status": { "type": "string", "enum": ["pending", "studying", "reviewing", "mastered"] },
+        "confidence": { "type": "integer", "minimum": 0, "maximum": 5 },
+        "rounds": { "type": "integer", "minimum": 0, "maximum": 99 },
+        "minutesStudied": { "type": "integer", "minimum": 0, "maximum": 100000 },
+        "notes": { "type": "string", "maxLength": 2000 },
+        "updatedAt": { "type": "integer" }
+      },
+      "required": ["ownerId", "topicId", "status", "confidence", "rounds", "minutesStudied", "notes", "updatedAt"]
+    },
+    "TestAttempt": {
+      "title": "Test Attempt",
+      "description": "Completed practice test or official 50-question CO/30/24 mock exam attempt",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128 },
+        "mode": { "type": "string", "enum": ["simulacro", "rapido", "tema", "bloque", "refuerzo"] },
+        "label": { "type": "string", "maxLength": 120 },
+        "topicId": { "type": "integer", "minimum": 0, "maximum": 33 },
+        "totalQuestions": { "type": "integer", "minimum": 1, "maximum": 100 },
+        "correctCount": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "wrongCount": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "blankCount": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "netScore150": { "type": "number", "minimum": 0, "maximum": 150 },
+        "passed": { "type": "boolean" },
+        "durationSeconds": { "type": "integer", "minimum": 0, "maximum": 14400 },
+        "wrongQuestionIds": { "type": "array", "items": { "type": "string", "maxLength": 64 }, "maxItems": 60 },
+        "createdAt": { "type": "integer" }
+      },
+      "required": ["ownerId", "mode", "label", "topicId", "totalQuestions", "correctCount", "wrongCount", "blankCount", "netScore150", "passed", "durationSeconds", "wrongQuestionIds", "createdAt"]
+    },
+    "MistakeCard": {
+      "title": "Mistake Reinforcement Card",
+      "description": "Tracks failed test questions using a spaced-repetition reinforcement box until mastered",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128 },
+        "questionId": { "type": "string", "maxLength": 64 },
+        "topicId": { "type": "integer", "minimum": 1, "maximum": 33 },
+        "failCount": { "type": "integer", "minimum": 1, "maximum": 999 },
+        "consecutiveCorrect": { "type": "integer", "minimum": 0, "maximum": 50 },
+        "box": { "type": "integer", "minimum": 1, "maximum": 4 },
+        "mastered": { "type": "boolean" },
+        "lastSelectedOption": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "nextReviewAt": { "type": "integer" },
+        "updatedAt": { "type": "integer" }
+      },
+      "required": ["ownerId", "questionId", "topicId", "failCount", "consecutiveCorrect", "box", "mastered", "lastSelectedOption", "nextReviewAt", "updatedAt"]
+    },
+    "FlashcardProgress": {
+      "title": "Flashcard Spaced Repetition Progress",
+      "description": "Tracks SM-2 review interval and mastery status per didactic flashcard",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128 },
+        "cardId": { "type": "string", "maxLength": 64 },
+        "topicId": { "type": "integer", "minimum": 1, "maximum": 33 },
+        "easeFactor": { "type": "number", "minimum": 1.3, "maximum": 3.5 },
+        "intervalDays": { "type": "integer", "minimum": 0, "maximum": 365 },
+        "repetitions": { "type": "integer", "minimum": 0, "maximum": 999 },
+        "status": { "type": "string", "enum": ["new", "learning", "mastered"] },
+        "nextReviewAt": { "type": "integer" },
+        "updatedAt": { "type": "integer" }
+      },
+      "required": ["ownerId", "cardId", "topicId", "easeFactor", "intervalDays", "repetitions", "status", "nextReviewAt", "updatedAt"]
+    },
+    "CustomFlashcard": {
+      "title": "Custom Didactic Flashcard",
+      "description": "User-created personal didactic flashcard for reinforcing tricky concepts",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "maxLength": 128 },
+        "topicId": { "type": "integer", "minimum": 1, "maximum": 33 },
+        "front": { "type": "string", "maxLength": 400 },
+        "back": { "type": "string", "maxLength": 1000 },
+        "mnemonic": { "type": "string", "maxLength": 300 },
+        "createdAt": { "type": "integer" },
+        "updatedAt": { "type": "integer" }
+      },
+      "required": ["ownerId", "topicId", "front", "back", "mnemonic", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/studyProfiles/{userId}": {
+      "schema": "StudyProfile",
+      "description": "Owner-scoped profile, streak, goals, and concurso baremo data"
+    },
+    "/topicProgress/{docId}": {
+      "schema": "TopicProgress",
+      "description": "Owner-scoped progress per official topic (1-33)"
+    },
+    "/testAttempts/{attemptId}": {
+      "schema": "TestAttempt",
+      "description": "Owner-scoped history of completed tests and official mock exams"
+    },
+    "/mistakeCards/{docId}": {
+      "schema": "MistakeCard",
+      "description": "Owner-scoped reinforcement queue of failed questions"
+    },
+    "/flashcardProgress/{docId}": {
+      "schema": "FlashcardProgress",
+      "description": "Owner-scoped SM-2 spaced repetition state per didactic flashcard"
+    },
+    "/customFlashcards/{cardId}": {
+      "schema": "CustomFlashcard",
+      "description": "Owner-scoped user-created didactic flashcards"
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "21": {
+    "topicId": 21,
+    "professor": "Dani Grifo",
+    "driveId": "1q78dOgjig6dbPo8WuUXgzuDARkS6fIdB",
+    "durationMin": 79,
+    "summary": "Clase extensa sobre UPP centrada en los puntos más preguntables: diferencia entre categorías I–IV (ojo con categoría III y escara seca en talón), escalas Norton/Braden/EMINA, sedestación máxima, SEMP alta/baja tecnología y valoración nutricional (albúmina).",
+    "tips": [
+      {
+        "timestamp": "16:43",
+        "seconds": 1003,
+        "professor": "Dani Grifo",
+        "driveId": "1q78dOgjig6dbPo8WuUXgzuDARkS6fIdB",
+        "category": "trampa",
+        "highlight": "Donde más caen las preguntas de examen de categorías es en la Categoría III: pérdida total del grosor de la piel con grasa subcutánea visible, pero SIN exponer músculo, tendón ni hueso."
+      },
+      {
+        "timestamp": "20:26",
+        "seconds": 1226,
+        "professor": "Dani Grifo",
+        "driveId": "1q78dOgjig6dbPo8WuUXgzuDARkS6fIdB",
+        "category": "trampa",
+        "highlight": "¡Regla de oro en talones! Una escara seca, estable y negruzca sobre los talones (sin signos de infección ni fluctuación) NO debe desbridarse ni eliminarse."
+      },
+      {
+        "timestamp": "34:31",
+        "seconds": 2071,
+        "professor": "Dani Grifo",
+        "driveId": "1q78dOgjig6dbPo8WuUXgzuDARkS6fIdB",
+        "category": "clave",
+        "highlight": "Matiz fino en la Escala de Braden: riesgo bajo 15–16 puntos en menores de 75 años, y 15–18 puntos en mayores de 75 años. Las dos escalas reinas de examen son Norton y Braden (más EMINA)."
+      },
+      {
+        "timestamp": "47:47",
+        "seconds": 2867,
+        "professor": "Dani Grifo",
+        "driveId": "1q78dOgjig6dbPo8WuUXgzuDARkS6fIdB",
+        "category": "clave",
+        "highlight": "En pacientes con riesgo de UPP, la sedestación en sillón debe limitarse como máximo a 2 horas seguidas (con descargas de presión frecuentes cada 15–30 min)."
+      },
+      {
+        "timestamp": "50:52",
+        "seconds": 3052,
+        "professor": "Dani Grifo",
+        "driveId": "1q78dOgjig6dbPo8WuUXgzuDARkS6fIdB",
+        "category": "mnemotecnica",
+        "highlight": "SEMP (Superficies Especiales de Manejo de la Presión): Alta tecnología = dinámicas/presión alterna y camas de aire fluidificado · Baja tecnología = estáticas (espuma viscoelástica)."
+      },
+      {
+        "timestamp": "63:44",
+        "seconds": 3824,
+        "professor": "Dani Grifo",
+        "driveId": "1q78dOgjig6dbPo8WuUXgzuDARkS6fIdB",
+        "category": "clave",
+        "highlight": "Valoración nutricional en UPP: además del IMC y dieta hiperproteica, el marcador bioquímico analítico fundamental es la albúmina plasmática."
+      }
+    ]
+  },
+  "22": {
+    "topicId": 22,
+    "professor": "Sara Rus Valero",
+    "driveId": "1VKy6UTHYUqVaIBHtuIQ2kEJiiQ1eoanh",
+    "durationMin": 47,
+    "summary": "Clase centrada en las preguntas más repetidas de constantes vitales: colores clásicos de gráfica (pese a la informatización), pulso carotídeo en parada, patrones respiratorios, ruidos de Korotkoff, factores que alteran la pulsioximetría y balance hídrico.",
+    "tips": [
+      {
+        "timestamp": "08:47",
+        "seconds": 527,
+        "professor": "Sara Rus Valero",
+        "driveId": "1VKy6UTHYUqVaIBHtuIQ2kEJiiQ1eoanh",
+        "category": "trampa",
+        "highlight": "Aunque en el hospital las gráficas ya estén informatizadas, los tribunales siguen preguntando los colores clásicos: Temperatura en ROJO, Pulso en AZUL, Respiración en NEGRO y Tensión Arterial en VERDE."
+      },
+      {
+        "timestamp": "11:15",
+        "seconds": 675,
+        "professor": "Sara Rus Valero",
+        "driveId": "1VKy6UTHYUqVaIBHtuIQ2kEJiiQ1eoanh",
+        "category": "trampa",
+        "highlight": "No confundas frecuencia con ritmo del pulso: un pulso puede ser taquicárdico pero regular, o tener frecuencia normal pero ser arrítmico."
+      },
+      {
+        "timestamp": "13:42",
+        "seconds": 822,
+        "professor": "Sara Rus Valero",
+        "driveId": "1VKy6UTHYUqVaIBHtuIQ2kEJiiQ1eoanh",
+        "category": "clave",
+        "highlight": "El pulso carotídeo (cuello) es el último en desaparecer: por eso es el pulso que se busca siempre ante sospecha de parada cardiorrespiratoria."
+      },
+      {
+        "timestamp": "16:14",
+        "seconds": 974,
+        "professor": "Sara Rus Valero",
+        "driveId": "1VKy6UTHYUqVaIBHtuIQ2kEJiiQ1eoanh",
+        "category": "mnemotecnica",
+        "highlight": "Regla del «semáforo» para los electrodos ECG: Rojo (línea medioclavicular derecha), Amarillo (línea medioclavicular izquierda, enfrente), Verde y Negro."
+      },
+      {
+        "timestamp": "31:21",
+        "seconds": 1881,
+        "professor": "Sara Rus Valero",
+        "driveId": "1VKy6UTHYUqVaIBHtuIQ2kEJiiQ1eoanh",
+        "category": "clave",
+        "highlight": "Antes de tomar la temperatura oral hay que asegurarse de que el paciente no ha fumado ni ingerido líquidos fríos o calientes en los últimos 15 minutos."
+      },
+      {
+        "timestamp": "34:21",
+        "seconds": 2061,
+        "professor": "Sara Rus Valero",
+        "driveId": "1VKy6UTHYUqVaIBHtuIQ2kEJiiQ1eoanh",
+        "category": "trampa",
+        "highlight": "Diferencia clave de curvas febriles: en la fiebre intermitente la temperatura baja a valores normales dentro del mismo día; en la recurrente alternan periodos febriles con días enteros sin fiebre."
+      },
+      {
+        "timestamp": "37:21",
+        "seconds": 2241,
+        "professor": "Sara Rus Valero",
+        "driveId": "1VKy6UTHYUqVaIBHtuIQ2kEJiiQ1eoanh",
+        "category": "clave",
+        "highlight": "Factores que alteran la pulsioximetría: anemia severa/alteraciones de hemoglobina, mucha luz ambiental, esmalte de uñas oscuro, colorantes y mala perfusión."
+      }
+    ]
+  },
+  "27": {
+    "topicId": 27,
+    "professor": "Charo Escrig",
+    "driveId": "1Ne6gmYDDuV76QypJsprhlpwTCIiXFzr_",
+    "durationMin": 46,
+    "summary": "Repaso completo de termoterapia, crioterapia e hidroterapia incidiendo en las contraindicaciones del calor, preparación segura de bolsas térmicas, distancia exacta de infrarrojos y técnicas de baños y chorros.",
+    "tips": [
+      {
+        "timestamp": "03:08",
+        "seconds": 188,
+        "professor": "Charo Escrig",
+        "driveId": "1Ne6gmYDDuV76QypJsprhlpwTCIiXFzr_",
+        "category": "clave",
+        "highlight": "Los dos apartados más preguntables de todo el tema son los efectos fisiológicos comparados de calor (vasodilatador/analgésico) frente a frío (vasoconstrictor/antiinflamatorio)."
+      },
+      {
+        "timestamp": "10:31",
+        "seconds": 631,
+        "professor": "Charo Escrig",
+        "driveId": "1Ne6gmYDDuV76QypJsprhlpwTCIiXFzr_",
+        "category": "trampa",
+        "highlight": "En pacientes con alteración de la sensibilidad está contraindicado el calor local porque no pueden avisar si se están quemando."
+      },
+      {
+        "timestamp": "17:36",
+        "seconds": 1056,
+        "professor": "Charo Escrig",
+        "driveId": "1Ne6gmYDDuV76QypJsprhlpwTCIiXFzr_",
+        "category": "clave",
+        "highlight": "Bolsa de agua caliente: llenar solo hasta 2/3 de su capacidad, expulsar el aire residual para que se adapte mejor y envolver siempre en funda protectora."
+      },
+      {
+        "timestamp": "22:27",
+        "seconds": 1347,
+        "professor": "Charo Escrig",
+        "driveId": "1Ne6gmYDDuV76QypJsprhlpwTCIiXFzr_",
+        "category": "trampa",
+        "highlight": "Lámpara de calor / infrarrojos: «lo que más preguntan siempre es la distancia»: colocar a 45 cm de la superficie corporal (rango 40–60 cm), sobre piel limpia y seca, protegiendo ojos."
+      },
+      {
+        "timestamp": "35:12",
+        "seconds": 2112,
+        "professor": "Charo Escrig",
+        "driveId": "1Ne6gmYDDuV76QypJsprhlpwTCIiXFzr_",
+        "category": "mnemotecnica",
+        "highlight": "Recuerda la raíz «cinética» = movimiento (hidrocinesiterapia: ejercicios dentro del agua). Pediluvios = baños locales de piernas y pies."
+      }
+    ]
+  },
+  "31": {
+    "topicId": 31,
+    "professor": "Rubén Peña",
+    "driveId": "1EnsIWcs_3HlgiVkBJLDRA_oQofQm2zO_",
+    "durationMin": 64,
+    "summary": "Análisis detallado de métodos de esterilización, materiales de empaquetado, funcionamiento de autoclaves de prevacío y programa Flash, Test de Bowie-Dick, óxido de etileno, gas plasma y circuitos de la Central de Esterilización.",
+    "tips": [
+      {
+        "timestamp": "05:41",
+        "seconds": 341,
+        "professor": "Rubén Peña",
+        "driveId": "1EnsIWcs_3HlgiVkBJLDRA_oQofQm2zO_",
+        "category": "clave",
+        "highlight": "Valor D: tiempo necesario para reducir el 90 % de los microorganismos a una temperatura concreta — concepto clave para diferenciar eficacia de ciclos."
+      },
+      {
+        "timestamp": "14:50",
+        "seconds": 890,
+        "professor": "Rubén Peña",
+        "driveId": "1EnsIWcs_3HlgiVkBJLDRA_oQofQm2zO_",
+        "category": "clave",
+        "highlight": "Empaquetado imprescindible en examen: Tyvek-Mylar (grado médico, indispensable en peróxido de hidrógeno plasma) frente a papel Kraft (grado no médico)."
+      },
+      {
+        "timestamp": "21:25",
+        "seconds": 1285,
+        "professor": "Rubén Peña",
+        "driveId": "1EnsIWcs_3HlgiVkBJLDRA_oQofQm2zO_",
+        "category": "trampa",
+        "highlight": "Autoclaves de vapor: gravitatorio vs prevacío — el más usado en el medio hospitalario es el de PREVACÍO. El programa Flash solo se usa en miniclave quirúrgico por urgencia extrema."
+      },
+      {
+        "timestamp": "28:22",
+        "seconds": 1702,
+        "professor": "Rubén Peña",
+        "driveId": "1EnsIWcs_3HlgiVkBJLDRA_oQofQm2zO_",
+        "category": "trampa",
+        "highlight": "Test de Bowie-Dick: paquete envuelto en papel crepado colocado en la parte INFERIOR junto a la puerta del autoclave, ciclo a 134 °C durante 3 minutos; viraje homogéneo = ausencia de bolsas de aire."
+      },
+      {
+        "timestamp": "34:45",
+        "seconds": 2085,
+        "professor": "Rubén Peña",
+        "driveId": "1EnsIWcs_3HlgiVkBJLDRA_oQofQm2zO_",
+        "category": "trampa",
+        "highlight": "Óxido de etileno: es muy tóxico y exige aireación en cabina de 10 a 12 horas. «¿Hay que saberse estos números? Sí, el óxido de etileno es uno de los más preguntables»."
+      },
+      {
+        "timestamp": "45:39",
+        "seconds": 2739,
+        "professor": "Rubén Peña",
+        "driveId": "1EnsIWcs_3HlgiVkBJLDRA_oQofQm2zO_",
+        "category": "mnemotecnica",
+        "highlight": "Frecuencia de los 3 controles de esterilización: Físico en CADA CICLO · Químico en CADA PAQUETE · Biológico periódico/semanal y en implantes (único que garantiza esterilidad real)."
+      }
+    ]
+  },
+  "32": {
+    "topicId": 32,
+    "professor": "Charo Escrig",
+    "driveId": "1-CCi40vZNwqndX4HQULhD6cwA8--7HWE",
+    "durationMin": 67,
+    "summary": "Clase magistral sobre muestras biológicas (orina, heces, sangre, LCR y esputo): trampas clásicas de recogida, errores de refrigeración, bolsa pediátrica, diferenciación parásitos vs oxiuros y conservación.",
+    "tips": [
+      {
+        "timestamp": "11:45",
+        "seconds": 705,
+        "professor": "Charo Escrig",
+        "driveId": "1-CCi40vZNwqndX4HQULhD6cwA8--7HWE",
+        "category": "clave",
+        "highlight": "Medio de transporte Port-A-Cul: imprescindible recordarlo porque se emplea específicamente para estudios de microorganismos ANAEROBIOS."
+      },
+      {
+        "timestamp": "25:00",
+        "seconds": 1500,
+        "professor": "Charo Escrig",
+        "driveId": "1-CCi40vZNwqndX4HQULhD6cwA8--7HWE",
+        "category": "trampa",
+        "highlight": "Cuidado en la higiene previa al urocultivo: evitar solución yodada (povidona/Betadine) porque sus restos pueden alterar el resultado del cultivo."
+      },
+      {
+        "timestamp": "31:07",
+        "seconds": 1867,
+        "professor": "Charo Escrig",
+        "driveId": "1-CCi40vZNwqndX4HQULhD6cwA8--7HWE",
+        "category": "clave",
+        "highlight": "Orina de 24 horas en paciente ingresado: se mezcla toda la orina, se anota el volumen total de diuresis y se envía al laboratorio solo una muestra de 10 ml."
+      },
+      {
+        "timestamp": "33:46",
+        "seconds": 2026,
+        "professor": "Charo Escrig",
+        "driveId": "1-CCi40vZNwqndX4HQULhD6cwA8--7HWE",
+        "category": "trampa",
+        "highlight": "Recogida con bolsa adhesiva pediátrica: retirarla y cambiarla cada 30 minutos si no ha habido micción para evitar contaminaciones."
+      },
+      {
+        "timestamp": "39:41",
+        "seconds": 2381,
+        "professor": "Charo Escrig",
+        "driveId": "1-CCi40vZNwqndX4HQULhD6cwA8--7HWE",
+        "category": "mnemotecnica",
+        "highlight": "«Esto es lo que más, más se falla»: recogida de parásitos en heces = 3 días ALTERNOS · recogida de oxiuros (Test de Graham) = 3 días CONSECUTIVOS."
+      },
+      {
+        "timestamp": "49:11",
+        "seconds": 2951,
+        "professor": "Charo Escrig",
+        "driveId": "1-CCi40vZNwqndX4HQULhD6cwA8--7HWE",
+        "category": "trampa",
+        "highlight": "«Importante y preguntable»: NUNCA refrigerar hemocultivos (mantener a temperatura ambiente/estufa) ni líquido cefalorraquídeo — LCR (min 51:51)."
+      }
+    ]
+  }
+}

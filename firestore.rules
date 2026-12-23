@@ -1,0 +1,230 @@
+rules_version = '2';
+
+// Assumed Data Model:
+// - Collection studyProfiles/{userId}: ownerId (string == userId, immutable), displayName (string <= 80), streakDays (int 0..3650), bestStreak (int 0..3650), lastStudyDate (string <= 16), dailyGoalQuestions (int 5..200), targetScore (number 67.5..150), examTurn ('libre'|'interna'), totalXP (int 0..10000000), baremoMonthsSNS (number 0..480), baremoMonthsOther (number 0..480), baremoCoursesPts (number 0..35), baremoValenciano (enum), baremoIdiomas (enum), updatedAt (int > 0).
+// - Collection topicProgress/{docId} (ID: "{uid}_t{topicId}"): ownerId (string, immutable), topicId (int 1..33, immutable), status ('pending'|'studying'|'reviewing'|'mastered'), confidence (int 0..5), rounds (int 0..99), minutesStudied (int 0..100000), notes (string <= 2000), updatedAt (int > 0).
+// - Collection testAttempts/{attemptId}: ownerId (string, immutable), mode ('simulacro'|'rapido'|'tema'|'bloque'|'refuerzo'), label (string 1..120), topicId (int 0..33), totalQuestions (int 1..100), correctCount (int 0..100), wrongCount (int 0..100), blankCount (int 0..100), netScore150 (number 0..150), passed (bool), durationSeconds (int 0..14400), wrongQuestionIds (list <= 60), createdAt (int > 0, immutable).
+// - Collection mistakeCards/{docId} (ID: "{uid}_{questionId}"): ownerId (string, immutable), questionId (string 1..64, immutable), topicId (int 1..33, immutable), failCount (int 1..999), consecutiveCorrect (int 0..50), box (int 1..4), mastered (bool), lastSelectedOption (int 0..3), nextReviewAt (int >= 0), updatedAt (int > 0).
+// - Collection flashcardProgress/{docId} (ID: "{uid}_{cardId}"): ownerId (string, immutable), cardId (string 1..64, immutable), topicId (int 1..33, immutable), easeFactor (number 1.3..3.5), intervalDays (int 0..365), repetitions (int 0..999), status ('new'|'learning'|'mastered'), nextReviewAt (int >= 0), updatedAt (int > 0).
+// - Collection customFlashcards/{cardId}: ownerId (string, immutable), topicId (int 1..33), front (string 1..400), back (string 1..1000), mnemonic (string <= 300), createdAt (int > 0, immutable), updatedAt (int > 0).
+//
+// Access Matrix (single-user private study workspace, owner-only across all collections):
+// - studyProfiles/{userId}: get/create/update/delete: owner only (request.auth.uid == userId); list: denied.
+// - topicProgress/{docId}: get/list/create/update/delete: owner only (ownerId == request.auth.uid); update mutable: status, confidence, rounds, minutesStudied, notes, updatedAt.
+// - testAttempts/{attemptId}: get/list/create/delete: owner only (ownerId == request.auth.uid); update: denied (immutable history).
+// - mistakeCards/{docId}: get/list/create/update/delete: owner only (ownerId == request.auth.uid); update mutable: failCount, consecutiveCorrect, box, mastered, lastSelectedOption, nextReviewAt, updatedAt.
+// - flashcardProgress/{docId}: get/list/create/update/delete: owner only (ownerId == request.auth.uid); update mutable: easeFactor, intervalDays, repetitions, status, nextReviewAt, updatedAt.
+// - customFlashcards/{cardId}: get/list/create/update/delete: owner only (ownerId == request.auth.uid); update mutable: topicId, front, back, mnemonic, updatedAt.
+// - All other paths: denied by default.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function isDocOwner() {
+      return isAuthenticated() && resource.data.ownerId == request.auth.uid;
+    }
+
+    function hasExactFields(data, fields) {
+      return data.keys().hasAll(fields) && data.keys().hasOnly(fields);
+    }
+
+    function areImmutableFieldsUnchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    function isValidLangLevel(level) {
+      return level is string && level in ['none', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    }
+
+    function isValidTopicId(tid) {
+      return tid is int && tid >= 1 && tid <= 33;
+    }
+
+    function isValidStudyProfile(data) {
+      return hasExactFields(data, [
+          'ownerId', 'displayName', 'streakDays', 'bestStreak', 'lastStudyDate',
+          'dailyGoalQuestions', 'targetScore', 'examTurn', 'totalXP',
+          'baremoMonthsSNS', 'baremoMonthsOther', 'baremoCoursesPts',
+          'baremoValenciano', 'baremoIdiomas', 'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
+        && data.displayName is string && data.displayName.size() <= 80
+        && data.streakDays is int && data.streakDays >= 0 && data.streakDays <= 3650
+        && data.bestStreak is int && data.bestStreak >= 0 && data.bestStreak <= 3650
+        && data.lastStudyDate is string && data.lastStudyDate.size() <= 16
+        && data.dailyGoalQuestions is int && data.dailyGoalQuestions >= 5 && data.dailyGoalQuestions <= 200
+        && data.targetScore is number && data.targetScore >= 67.5 && data.targetScore <= 150
+        && data.examTurn is string && data.examTurn in ['libre', 'interna']
+        && data.totalXP is int && data.totalXP >= 0 && data.totalXP <= 10000000
+        && data.baremoMonthsSNS is number && data.baremoMonthsSNS >= 0 && data.baremoMonthsSNS <= 480
+        && data.baremoMonthsOther is number && data.baremoMonthsOther >= 0 && data.baremoMonthsOther <= 480
+        && data.baremoCoursesPts is number && data.baremoCoursesPts >= 0 && data.baremoCoursesPts <= 35
+        && isValidLangLevel(data.baremoValenciano)
+        && isValidLangLevel(data.baremoIdiomas)
+        && data.updatedAt is int && data.updatedAt > 0;
+    }
+
+    function isValidTopicProgress(data) {
+      return hasExactFields(data, [
+          'ownerId', 'topicId', 'status', 'confidence',
+          'rounds', 'minutesStudied', 'notes', 'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
+        && isValidTopicId(data.topicId)
+        && data.status is string && data.status in ['pending', 'studying', 'reviewing', 'mastered']
+        && data.confidence is int && data.confidence >= 0 && data.confidence <= 5
+        && data.rounds is int && data.rounds >= 0 && data.rounds <= 99
+        && data.minutesStudied is int && data.minutesStudied >= 0 && data.minutesStudied <= 100000
+        && data.notes is string && data.notes.size() <= 2000
+        && data.updatedAt is int && data.updatedAt > 0;
+    }
+
+    function isValidTestAttempt(data) {
+      return hasExactFields(data, [
+          'ownerId', 'mode', 'label', 'topicId', 'totalQuestions',
+          'correctCount', 'wrongCount', 'blankCount', 'netScore150',
+          'passed', 'durationSeconds', 'wrongQuestionIds', 'createdAt'
+        ])
+        && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
+        && data.mode is string && data.mode in ['simulacro', 'rapido', 'tema', 'bloque', 'refuerzo']
+        && data.label is string && data.label.size() >= 1 && data.label.size() <= 120
+        && data.topicId is int && data.topicId >= 0 && data.topicId <= 33
+        && data.totalQuestions is int && data.totalQuestions >= 1 && data.totalQuestions <= 100
+        && data.correctCount is int && data.correctCount >= 0 && data.correctCount <= 100
+        && data.wrongCount is int && data.wrongCount >= 0 && data.wrongCount <= 100
+        && data.blankCount is int && data.blankCount >= 0 && data.blankCount <= 100
+        && data.correctCount + data.wrongCount + data.blankCount == data.totalQuestions
+        && data.netScore150 is number && data.netScore150 >= 0 && data.netScore150 <= 150
+        && data.passed is bool
+        && data.durationSeconds is int && data.durationSeconds >= 0 && data.durationSeconds <= 14400
+        && data.wrongQuestionIds is list && data.wrongQuestionIds.size() <= 60
+        && data.createdAt is int && data.createdAt > 0;
+    }
+
+    function isValidMistakeCard(data) {
+      return hasExactFields(data, [
+          'ownerId', 'questionId', 'topicId', 'failCount',
+          'consecutiveCorrect', 'box', 'mastered',
+          'lastSelectedOption', 'nextReviewAt', 'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
+        && data.questionId is string && data.questionId.size() >= 1 && data.questionId.size() <= 64
+        && isValidTopicId(data.topicId)
+        && data.failCount is int && data.failCount >= 1 && data.failCount <= 999
+        && data.consecutiveCorrect is int && data.consecutiveCorrect >= 0 && data.consecutiveCorrect <= 50
+        && data.box is int && data.box >= 1 && data.box <= 4
+        && data.mastered is bool
+        && data.lastSelectedOption is int && data.lastSelectedOption >= 0 && data.lastSelectedOption <= 3
+        && data.nextReviewAt is int && data.nextReviewAt >= 0
+        && data.updatedAt is int && data.updatedAt > 0;
+    }
+
+    function isValidFlashcardProgress(data) {
+      return hasExactFields(data, [
+          'ownerId', 'cardId', 'topicId', 'easeFactor',
+          'intervalDays', 'repetitions', 'status', 'nextReviewAt', 'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
+        && data.cardId is string && data.cardId.size() >= 1 && data.cardId.size() <= 64
+        && isValidTopicId(data.topicId)
+        && data.easeFactor is number && data.easeFactor >= 1.3 && data.easeFactor <= 3.5
+        && data.intervalDays is int && data.intervalDays >= 0 && data.intervalDays <= 365
+        && data.repetitions is int && data.repetitions >= 0 && data.repetitions <= 999
+        && data.status is string && data.status in ['new', 'learning', 'mastered']
+        && data.nextReviewAt is int && data.nextReviewAt >= 0
+        && data.updatedAt is int && data.updatedAt > 0;
+    }
+
+    function isValidCustomFlashcard(data) {
+      return hasExactFields(data, [
+          'ownerId', 'topicId', 'front', 'back', 'mnemonic', 'createdAt', 'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
+        && isValidTopicId(data.topicId)
+        && data.front is string && data.front.size() >= 1 && data.front.size() <= 400
+        && data.back is string && data.back.size() >= 1 && data.back.size() <= 1000
+        && data.mnemonic is string && data.mnemonic.size() <= 300
+        && data.createdAt is int && data.createdAt > 0
+        && data.updatedAt is int && data.updatedAt > 0;
+    }
+
+    match /studyProfiles/{userId} {
+      allow get, delete: if isOwner(userId);
+      allow list: if false;
+      allow create: if isOwner(userId)
+        && request.resource.data.ownerId == userId
+        && isValidStudyProfile(request.resource.data);
+      allow update: if isOwner(userId)
+        && areImmutableFieldsUnchanged(['ownerId'])
+        && isValidStudyProfile(request.resource.data);
+    }
+
+    match /topicProgress/{docId} {
+      allow get, list: if isDocOwner();
+      allow create: if isAuthenticated()
+        && request.resource.data.ownerId == request.auth.uid
+        && isValidTopicProgress(request.resource.data)
+        && docId == request.auth.uid + '_t' + string(request.resource.data.topicId);
+      allow update: if isDocOwner()
+        && areImmutableFieldsUnchanged(['ownerId', 'topicId'])
+        && isValidTopicProgress(request.resource.data);
+      allow delete: if isDocOwner();
+    }
+
+    match /testAttempts/{attemptId} {
+      allow get, list: if isDocOwner();
+      allow create: if isAuthenticated()
+        && request.resource.data.ownerId == request.auth.uid
+        && isValidTestAttempt(request.resource.data);
+      allow update: if false;
+      allow delete: if isDocOwner();
+    }
+
+    match /mistakeCards/{docId} {
+      allow get, list: if isDocOwner();
+      allow create: if isAuthenticated()
+        && request.resource.data.ownerId == request.auth.uid
+        && isValidMistakeCard(request.resource.data)
+        && docId == request.auth.uid + '_' + request.resource.data.questionId;
+      allow update: if isDocOwner()
+        && areImmutableFieldsUnchanged(['ownerId', 'questionId', 'topicId'])
+        && isValidMistakeCard(request.resource.data);
+      allow delete: if isDocOwner();
+    }
+
+    match /flashcardProgress/{docId} {
+      allow get, list: if isDocOwner();
+      allow create: if isAuthenticated()
+        && request.resource.data.ownerId == request.auth.uid
+        && isValidFlashcardProgress(request.resource.data)
+        && docId == request.auth.uid + '_' + request.resource.data.cardId;
+      allow update: if isDocOwner()
+        && areImmutableFieldsUnchanged(['ownerId', 'cardId', 'topicId'])
+        && isValidFlashcardProgress(request.resource.data);
+      allow delete: if isDocOwner();
+    }
+
+    match /customFlashcards/{cardId} {
+      allow get, list: if isDocOwner();
+      allow create: if isAuthenticated()
+        && request.resource.data.ownerId == request.auth.uid
+        && isValidCustomFlashcard(request.resource.data);
+      allow update: if isDocOwner()
+        && areImmutableFieldsUnchanged(['ownerId', 'createdAt'])
+        && isValidCustomFlashcard(request.resource.data);
+      allow delete: if isDocOwner();
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
