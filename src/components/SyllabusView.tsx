@@ -3,15 +3,19 @@ import {
   AlertTriangle,
   ArrowLeft,
   BookOpen,
+  Calendar,
   CheckCircle2,
   ChevronDown,
   ChevronUp,
   Clock,
   ExternalLink,
+  Eye,
+  EyeOff,
   FileText,
   Layers,
   PlayCircle,
   Save,
+  Scale,
   Search,
   Sparkles,
   Star,
@@ -79,13 +83,17 @@ export const SyllabusView: React.FC<SyllabusViewProps> = ({
   const [notesTopicId, setNotesTopicId] = useState<number | null>(null);
   const [saving, setSaving] = useState(false);
   const [showBibliography, setShowBibliography] = useState(false);
+  const [hideLawDates, setHideLawDates] = useState(false);
+  const [revealedLawIdxs, setRevealedLawIdxs] = useState<Record<number, boolean>>({});
 
   const selectedTopic = selectedTopicId ? TOPICS_BY_ID[selectedTopicId] : null;
 
-  // Sync local notes draft when opening a topic
+  // Sync local notes draft and reset active-recall law-date state when opening a topic
   if (selectedTopic && notesTopicId !== selectedTopic.id) {
     setNotesTopicId(selectedTopic.id);
     setNotesDraft(topicProgress[selectedTopic.id]?.notes ?? '');
+    setHideLawDates(false);
+    setRevealedLawIdxs({});
   }
 
   const questionCountByTopic = useMemo(() => {
@@ -121,7 +129,14 @@ export const SyllabusView: React.FC<SyllabusViewProps> = ({
         t.title.toLowerCase().includes(q) ||
         t.officialCode.toLowerCase().includes(q) ||
         t.officialDescription.toLowerCase().includes(q) ||
-        t.keyPoints.some((kp) => kp.toLowerCase().includes(q))
+        t.keyPoints.some((kp) => kp.toLowerCase().includes(q)) ||
+        (t.laws?.some(
+          (l) =>
+            l.code.toLowerCase().includes(q) ||
+            l.date.toLowerCase().includes(q) ||
+            l.fullTitle.toLowerCase().includes(q)
+        ) ??
+          false)
       );
     });
   }, [blockFilter, search]);
@@ -219,6 +234,177 @@ export const SyllabusView: React.FC<SyllabusViewProps> = ({
               <strong>Aviso de actualización oficial:</strong> {selectedTopic.updateAlert}
             </div>
           </div>
+        )}
+
+        {/* Dedicated Laws & Decrees Dates Cheat-Sheet with Active Recall */}
+        {selectedTopic.laws && selectedTopic.laws.length > 0 && (
+          <section
+            id="topic-laws-section"
+            className="card"
+            style={{ display: 'flex', flexDirection: 'column', gap: 10 }}
+          >
+            <div
+              style={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'center',
+                gap: 8,
+                flexWrap: 'wrap',
+              }}
+            >
+              <div style={{ display: 'flex', alignItems: 'center', gap: 7 }}>
+                <Scale size={18} color="var(--teal)" style={{ flexShrink: 0 }} />
+                <strong style={{ fontSize: '0.95rem' }}>
+                  Leyes y decretos ({selectedTopic.laws.length})
+                </strong>
+              </div>
+              <button
+                type="button"
+                id="btn-toggle-law-dates"
+                className={`btn btn-sm ${hideLawDates ? 'btn-warm' : 'btn-soft'}`}
+                style={{ padding: '5px 10px', fontSize: '0.75rem' }}
+                onClick={() => {
+                  setHideLawDates((prev) => !prev);
+                  setRevealedLawIdxs({});
+                }}
+              >
+                {hideLawDates ? <Eye size={14} /> : <EyeOff size={14} />}
+                {hideLawDates ? 'Mostrar fechas' : 'Ocultar fechas'}
+              </button>
+            </div>
+
+            <p style={{ margin: 0, fontSize: '0.78rem', color: 'var(--text-secondary)', lineHeight: 1.4 }}>
+              {hideLawDates
+                ? 'Modo repaso activo: intenta recordar el año y fecha de cada norma y toca en cada tarjeta para comprobar.'
+                : 'Chuleta de nombres y fechas exactas (BOE / DOGV / BOP) para memorizar sin confusiones.'}
+            </p>
+
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+              {selectedTopic.laws.map((law, idx) => {
+                const isHidden = hideLawDates && !revealedLawIdxs[idx];
+                return (
+                  <div
+                    key={idx}
+                    role={hideLawDates ? 'button' : undefined}
+                    tabIndex={hideLawDates ? 0 : undefined}
+                    onClick={
+                      hideLawDates
+                        ? () =>
+                            setRevealedLawIdxs((prev) => ({
+                              ...prev,
+                              [idx]: !prev[idx],
+                            }))
+                        : undefined
+                    }
+                    onKeyDown={
+                      hideLawDates
+                        ? (e) => {
+                            if (e.key === 'Enter' || e.key === ' ') {
+                              e.preventDefault();
+                              setRevealedLawIdxs((prev) => ({
+                                ...prev,
+                                [idx]: !prev[idx],
+                              }));
+                            }
+                          }
+                        : undefined
+                    }
+                    style={{
+                      padding: '10px 12px',
+                      borderRadius: 12,
+                      background: 'var(--bg-subtle)',
+                      border: '1px solid var(--border)',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: 5,
+                      cursor: hideLawDates ? 'pointer' : 'default',
+                    }}
+                  >
+                    <div
+                      style={{
+                        display: 'flex',
+                        justifyContent: 'space-between',
+                        alignItems: 'center',
+                        gap: 8,
+                        flexWrap: 'wrap',
+                      }}
+                    >
+                      <span
+                        className="topic-code"
+                        style={{ fontSize: '0.78rem', fontWeight: 800 }}
+                      >
+                        {law.code}
+                      </span>
+                      {isHidden ? (
+                        <span
+                          className="badge badge-warm"
+                          style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}
+                        >
+                          <Eye size={12} /> Toca para ver fecha
+                        </span>
+                      ) : (
+                        <span
+                          className="badge badge-teal mono"
+                          style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}
+                        >
+                          <Calendar size={12} /> {law.date}
+                        </span>
+                      )}
+                    </div>
+
+                    <div
+                      style={{
+                        fontSize: '0.83rem',
+                        fontWeight: 600,
+                        color: 'var(--text)',
+                        lineHeight: 1.38,
+                      }}
+                    >
+                      {law.fullTitle}
+                    </div>
+
+                    {!isHidden && (law.published || law.scope) && (
+                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 1 }}>
+                        {law.published && (
+                          <span
+                            className="mono"
+                            style={{
+                              fontSize: '0.72rem',
+                              color: 'var(--text-secondary)',
+                              fontWeight: 600,
+                            }}
+                          >
+                            Publicado: {law.published}
+                          </span>
+                        )}
+                        {law.scope && (
+                          <span className="badge badge-amber" style={{ fontSize: '0.7rem' }}>
+                            {law.scope}
+                          </span>
+                        )}
+                      </div>
+                    )}
+
+                    {!isHidden && law.memoryHook && (
+                      <div
+                        style={{
+                          marginTop: 2,
+                          paddingTop: 5,
+                          borderTop: '1px dashed var(--border-strong)',
+                          fontSize: '0.76rem',
+                          color: 'var(--teal)',
+                          fontWeight: 600,
+                          lineHeight: 1.38,
+                        }}
+                      >
+                        Truco: {law.memoryHook}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </section>
         )}
 
         {/* Personal Tracking Panel */}
@@ -810,6 +996,12 @@ export const SyllabusView: React.FC<SyllabusViewProps> = ({
                 {hasInsights && (
                   <span className="badge badge-warm">
                     <Sparkles size={11} /> Claves vídeo
+                  </span>
+                )}
+                {topic.laws && topic.laws.length > 0 && (
+                  <span className="badge badge-teal">
+                    <Scale size={11} /> {topic.laws.length}{' '}
+                    {topic.laws.length === 1 ? 'norma' : 'normas'}
                   </span>
                 )}
                 {topic.updateAlert && (

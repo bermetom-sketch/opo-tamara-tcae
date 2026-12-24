@@ -38,6 +38,15 @@ export interface TopicVideoSummary {
   tips: VideoTip[];
 }
 
+export interface TopicLawRef {
+  code: string;
+  date: string;
+  published?: string;
+  fullTitle: string;
+  scope?: string;
+  memoryHook?: string;
+}
+
 export interface TopicDefinition {
   id: number;
   officialCode: string;
@@ -47,6 +56,7 @@ export interface TopicDefinition {
   officialDescription: string;
   priority: 'esencial' | 'alta' | 'media';
   updateAlert?: string;
+  laws?: TopicLawRef[];
   keyPoints: string[];
   examTraps: string[];
 }

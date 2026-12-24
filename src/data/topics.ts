@@ -1,6 +1,7 @@
 import { TopicDefinition } from '../types';
+import { TOPIC_LAWS } from './topicLaws';
 
-export const TOPICS: TopicDefinition[] = [
+const RAW_TOPICS: TopicDefinition[] = [
   // ================= BLOQUE I: TEMARIO GENERAL (Temas 1-7 -> 3 preguntas, 6%) =================
   {
     id: 1,
@@ -726,6 +727,10 @@ export const TOPICS: TopicDefinition[] = [
     ],
   },
 ];
+
+export const TOPICS: TopicDefinition[] = RAW_TOPICS.map((t) =>
+  TOPIC_LAWS[t.id] ? { ...t, laws: TOPIC_LAWS[t.id] } : t
+);
 
 export const TOPICS_BY_ID: Record<number, TopicDefinition> = Object.fromEntries(
   TOPICS.map((t) => [t.id, t])
