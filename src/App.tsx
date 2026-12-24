@@ -545,12 +545,19 @@ export const App: React.FC = () => {
             topicProgress={topicProgress}
             attempts={attempts}
             mistakes={mistakes}
+            flashcardProgress={flashcardProgress}
+            customFlashcardsCount={customFlashcards.length}
             dueFlashcardsCount={dueFlashcardsCount}
             isSignedIn={Boolean(user)}
             onStartSimulacro={() => launchTest({ mode: 'simulacro' })}
             onStartQuickTest={() => launchTest({ mode: 'rapido' })}
             onStartReinforcement={() => launchTest({ mode: 'refuerzo' })}
             onOpenTopic={goTopic}
+            onGoSyllabus={() => {
+              setSelectedTopicId(null);
+              setActiveTab('syllabus');
+            }}
+            onGoTests={() => setActiveTab('tests')}
             onGoFlashcards={() => setActiveTab('flashcards')}
             onSignIn={() => void handleSignIn()}
           />
